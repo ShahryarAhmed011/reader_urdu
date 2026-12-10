@@ -1,0 +1,980 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Home – phone</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+
+body{margin:0}
+a{color:#2A78C2}a:hover{color:#1F5E9C}
+.pip svg *, .illo svg *, .toy svg *{transform-box:view-box}
+.p-jump,.p-wig,.p-breath{transform-origin:100px 216px}
+.p-breath{animation:pipBreath 3.6s ease-in-out infinite}
+.p-sprout{transform-origin:100px 44px;animation:pipSprout 4.6s ease-in-out infinite}
+.p-eyes{transform-box:fill-box !important;transform-origin:center;animation:pipBlink 5.4s infinite}
+.p-armR{transform-origin:166px 132px;transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
+.p-armL{transform-origin:34px 132px;transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
+.eye-happy,.m-open,.m-o{opacity:0}
+.mood-giggle .eye-open,.mood-cheer .eye-open,.mood-shh .eye-open{opacity:0}
+.mood-giggle .eye-happy,.mood-cheer .eye-happy,.mood-shh .eye-happy{opacity:1}
+.mood-giggle .m-smile,.mood-cheer .m-smile,.mood-shh .m-smile{opacity:0}
+.mood-giggle .m-open,.mood-cheer .m-open{opacity:1}
+.mood-shh .m-o{opacity:1}
+.mood-wave .p-armR{animation:pipWave 1.8s ease-in-out 1}
+.mood-giggle .p-wig{animation:pipWig .42s ease-in-out 3}
+.mood-cheer .p-jump{animation:pipJump .7s cubic-bezier(.3,.6,.4,1) 3}
+.mood-cheer .p-armR{transform:rotate(-150deg)}
+.mood-cheer .p-armL{transform:rotate(150deg)}
+.loop.mood-wave .p-armR{animation-iteration-count:infinite}
+.loop.mood-giggle .p-wig{animation:pipWig .42s ease-in-out infinite alternate}
+.loop.mood-cheer .p-jump{animation-iteration-count:infinite}
+@keyframes pipBreath{0%,100%{transform:scale(1,1)}50%{transform:scale(.99,1.025)}}
+@keyframes pipSprout{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes pipBlink{0%,45%,49%,100%{transform:scaleY(1)}47%{transform:scaleY(.08)}}
+@keyframes pipWave{0%{transform:rotate(0)}18%{transform:rotate(-140deg)}34%{transform:rotate(-108deg)}50%{transform:rotate(-145deg)}66%{transform:rotate(-108deg)}82%{transform:rotate(-140deg)}100%{transform:rotate(0)}}
+@keyframes pipWig{0%,100%{transform:rotate(0)}25%{transform:rotate(-5deg)}75%{transform:rotate(5deg)}}
+@keyframes pipJump{0%,100%{transform:translateY(0) scale(1.04,.96)}45%{transform:translateY(-30px) scale(.97,1.04)}}
+
+.b-ball{transform-origin:120px 162px}
+.b-shadow{transform-origin:120px 182px}
+.c-flame{transform-origin:120px 48px;animation:flicker .9s ease-in-out infinite alternate}
+.d-tail{transform-origin:156px 150px}
+.d-head{transform-origin:120px 122px}
+.e-chomp{transform-origin:100px 170px}
+.e-cookie{transform-origin:172px 120px}
+.f-wob{transform-origin:120px 166px}
+.illo.on .b-ball{animation:ballB 3.4s ease-in-out infinite}
+.illo.on .b-shadow{animation:shadowB 3.4s ease-in-out infinite}
+.illo.on .d-tail{animation:tailWag 3.2s ease-in-out infinite}
+.illo.on .d-head{animation:headTilt 3.2s ease-in-out infinite}
+.illo.on .e-chomp{animation:chomp 3s ease-in-out infinite}
+.illo.on .e-cookie{animation:cookie 3s ease-in-out infinite}
+.illo.on .f-wob{animation:wobble 3.6s ease-in-out infinite}
+.illo.on .a-bob{animation:bob 3s ease-in-out infinite}
+.illo.on .a2{animation-delay:.18s}.illo.on .a3{animation-delay:.36s}
+.m-z{opacity:0}
+.illo.on .m-z{animation:zfloat 3s ease-in-out infinite}.illo.on .z2{animation-delay:1.2s}
+@keyframes flicker{0%{transform:scale(1,1)}100%{transform:scale(.9,1.1)}}
+@keyframes ballB{0%{transform:translateY(0) scale(1.06,.94)}10%{transform:translateY(-34px) scale(.97,1.03)}20%{transform:translateY(0) scale(1.06,.94)}28%{transform:translateY(-14px) scale(1)}36%,100%{transform:translateY(0) scale(1)}}
+@keyframes shadowB{0%,20%{transform:scale(1)}10%{transform:scale(.62)}28%{transform:scale(.84)}36%,100%{transform:scale(1)}}
+@keyframes tailWag{0%,36%,100%{transform:rotate(0)}6%,18%,30%{transform:rotate(-16deg)}12%,24%{transform:rotate(14deg)}}
+@keyframes headTilt{0%,30%,100%{transform:rotate(0)}40%,70%{transform:rotate(-6deg)}}
+@keyframes chomp{0%,30%,100%{transform:scale(1)}8%,22%{transform:scale(1.04,.94)}15%{transform:scale(1)}}
+@keyframes cookie{0%,30%,100%{transform:rotate(0)}8%,22%{transform:rotate(-8deg)}}
+@keyframes wobble{0%,40%,100%{transform:rotate(0)}10%{transform:rotate(-6deg)}20%{transform:rotate(5deg)}30%{transform:rotate(-3deg)}}
+@keyframes bob{0%,40%,100%{transform:translateY(0)}20%{transform:translateY(-8px)}}
+@keyframes zfloat{0%{opacity:0;transform:translate(0,6px)}30%{opacity:1}100%{opacity:0;transform:translate(10px,-22px)}}
+@media (prefers-reduced-motion: reduce){.amb,.illo.on *,.pip *{animation:none !important}}
+
+
+.home{--ink:#1F2A44}
+.dev-tablet{--W:1180px;--H:820px;--cardW:500px;--cardH:360px;--cardT:150px;--cardR:34px;--cardPad:26px;--off1:345px;--off2:565px;--illoW:250px;--illoH:208px;--word:92px;--chip:14px;--play:104px;--arrow:84px;--arrowX:64px;--arrowY:288px;--buntL:84px;--buntR:84px;--buntT:6px;--flagW:34px;--flagH:46px;--flagF:21px;--flagHit:52px;--pip:230px;--pipL:34px;--pipB:4px;--bubL:236px;--bubB:220px;--bubW:280px;--bubF:22px;--bubP:14px 20px;--lvl:76px;--lvlF:34px;--trayR:26px;--trayB:22px;--trayGap:12px;--trayP:10px 12px 10px 22px;--ui:20px;--gu:52px;--sun:116px;--sunR:58px;--sunT:96px;--cloud:170px;--flower:70px;--bfly:56px;--bfX:72%;--bfY:62%;--actInset:36px;--actGap:22px;--actIlloW:320px;--actIlloH:266px;--tileW:116px;--tileH:134px;--tileF:96px;--tileGap:14px;--actTitle:34px;--actPip:150px;--btnH:68px;--btnF:24px;--panelInset:40px;--panelP:24px 28px 28px;--panelHP:20px 28px;--panelT:30px;--panelGap:18px;--pF:15px;--pF2:20px;--gateP:30px 30px 34px;--gateT:30px;--gopt:72px;--packChip:28px}
+.dev-phone{--W:844px;--H:390px;--cardW:300px;--cardH:212px;--cardT:58px;--cardR:24px;--cardPad:10px;--off1:212px;--off2:340px;--illoW:150px;--illoH:125px;--word:54px;--chip:11px;--play:64px;--arrow:56px;--arrowX:14px;--arrowY:136px;--buntL:62px;--buntR:14px;--buntT:2px;--flagW:24px;--flagH:34px;--flagF:15px;--flagHit:44px;--pip:112px;--pipL:8px;--pipB:2px;--bubL:112px;--bubB:96px;--bubW:190px;--bubF:14px;--bubP:8px 12px;--lvl:48px;--lvlF:22px;--trayR:10px;--trayB:8px;--trayGap:6px;--trayP:5px 6px 5px 12px;--ui:14px;--gu:44px;--sun:58px;--sunR:20px;--sunT:50px;--cloud:96px;--flower:46px;--bfly:36px;--bfX:70%;--bfY:68%;--actInset:10px;--actGap:10px;--actIlloW:150px;--actIlloH:125px;--tileW:66px;--tileH:76px;--tileF:54px;--tileGap:8px;--actTitle:20px;--actPip:76px;--btnH:46px;--btnF:16px;--panelInset:10px;--panelP:12px 16px 16px;--panelHP:12px 16px;--panelT:20px;--panelGap:10px;--pF:12px;--pF2:15px;--gateP:18px 20px 22px;--gateT:20px;--gopt:52px;--packChip:20px}
+.home button{font-family:inherit;-webkit-tap-highlight-color:transparent}
+.home button:focus-visible{outline:4px solid #2A78C2;outline-offset:3px}
+
+/* ambient world */
+.toy{position:absolute;border:0;padding:0;background:none;cursor:pointer}
+.cloud-a{animation:drift 26s ease-in-out infinite alternate}
+.cloud-b{animation:drift 34s ease-in-out infinite alternate-reverse}
+.sun-rays{transform-origin:60px 60px;animation:spin 48s linear infinite}
+.sun-face{transform-origin:60px 60px}
+.toy.pop .sun-face{animation:toyPop .8s cubic-bezier(.3,1.5,.5,1)}
+.toy.pop .sun-rays{animation:spin 1s cubic-bezier(.2,.8,.3,1)}
+.toy.pop .cloudpuff{animation:puff .8s ease-out}
+.cloudpuff{width:100%;height:100%}
+.fl{width:100%;height:100%;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite}
+.fl2{animation-duration:6.2s;animation-delay:-2s}
+.fh{transform-origin:30px 30px}
+.toy.pop .fh{animation:spinPop .8s cubic-bezier(.3,1.3,.5,1)}
+.toy.pop .fl{animation:toyPop .7s cubic-bezier(.3,1.5,.5,1)}
+.bf{animation:fly 16s ease-in-out infinite}
+.wl{transform-origin:30px 27px;animation:flapL .28s ease-in-out infinite alternate}
+.wr{transform-origin:30px 27px;animation:flapR .28s ease-in-out infinite alternate}
+.toy.pop .bfin{animation:loop 1s ease-in-out}
+.bfin{width:100%;height:100%}
+@keyframes drift{0%{transform:translateX(-18px)}100%{transform:translateX(26px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes toyPop{0%{transform:scale(1)}30%{transform:scale(1.22) rotate(-6deg)}60%{transform:scale(.94) rotate(5deg)}100%{transform:scale(1)}}
+@keyframes spinPop{0%{transform:rotate(0) scale(1)}50%{transform:rotate(200deg) scale(1.25)}100%{transform:rotate(360deg) scale(1)}}
+@keyframes puff{0%{transform:scale(1)}35%{transform:scale(1.18,1.1)}100%{transform:scale(1)}}
+@keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes fly{0%,100%{transform:translate(0,0)}25%{transform:translate(70px,-34px)}50%{transform:translate(130px,6px)}75%{transform:translate(50px,26px)}}
+@keyframes flapL{from{transform:scaleX(1)}to{transform:scaleX(.35)}}
+@keyframes flapR{from{transform:scaleX(1)}to{transform:scaleX(.35)}}
+@keyframes loop{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(0,-40px) rotate(180deg)}100%{transform:translate(0,0) rotate(360deg)}}
+
+/* alphabet bunting */
+.flagbtn{border:0;background:none;padding:0;cursor:pointer;width:100%;height:var(--flagHit);display:flex;justify-content:center;align-items:flex-start;transform-origin:50% 0}
+.flagwrap{position:relative;transform-origin:50% 0;transition:transform .35s cubic-bezier(.3,1.5,.5,1)}
+.flag{width:var(--flagW);height:var(--flagH);clip-path:polygon(0 0,100% 0,100% 74%,50% 100%,0 74%);display:flex;justify-content:center;padding-top:calc(var(--flagH) * .12);box-sizing:border-box;font-family:Andika,Fredoka,sans-serif;font-weight:700;font-size:var(--flagF);line-height:1}
+.flagwrap.cur{transform:scale(1.3);filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -1px 0 #fff) drop-shadow(0 4px 6px rgba(31,42,68,.25));animation:flagSwing 2.6s ease-in-out infinite}
+.flagwrap.open{filter:drop-shadow(0 3px 3px rgba(31,42,68,.18))}
+.flagwrap.locked{opacity:.92}
+.flagbtn:active .flagwrap{transform:scale(1.15)}
+.fdone{position:absolute;left:50%;bottom:-2px;width:calc(var(--flagW) * .5);height:calc(var(--flagW) * .5);margin-left:calc(var(--flagW) * -.25);border-radius:50%;background:#FFB400;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 2px #fff}
+@keyframes flagSwing{0%,100%{transform:scale(1.3) rotate(-5deg)}50%{transform:scale(1.3) rotate(5deg)}}
+
+/* word carousel */
+.wc{position:absolute;left:50%;top:20px;width:var(--cardW);height:var(--cardH);margin-left:calc(var(--cardW) / -2);border:0;padding:0;background:none;color:inherit;cursor:pointer;pointer-events:auto;transition:transform .6s cubic-bezier(.34,1.25,.5,1),opacity .4s,visibility 0s;will-change:transform;transform-style:preserve-3d}
+.pos-c0{transform:translateX(0) scale(1);z-index:5}
+.pos-m1{transform:translateX(calc(var(--off1) * -1)) scale(.74) rotateY(24deg);z-index:4}
+.pos-p1{transform:translateX(var(--off1)) scale(.74) rotateY(-24deg);z-index:4}
+.pos-m2{transform:translateX(calc(var(--off2) * -1)) scale(.56) rotateY(34deg);z-index:3;opacity:.92}
+.pos-p2{transform:translateX(var(--off2)) scale(.56) rotateY(-34deg);z-index:3;opacity:.92}
+.pos-hide{transform:scale(.3);opacity:0;z-index:1;pointer-events:none;visibility:hidden;transition:transform .6s,opacity .3s,visibility 0s .6s}
+.pos-c0 .wc-in{animation:floaty 4.4s ease-in-out infinite}
+.pos-m1 .wc-in,.pos-p1 .wc-in,.pos-m2 .wc-in,.pos-p2 .wc-in{filter:saturate(.8) brightness(.97)}
+.wc:active .wc-in{transform:scale(.97)}
+.sticker{position:absolute;top:-12px;right:-12px;width:calc(var(--cardW) * .1);height:calc(var(--cardW) * .1);border-radius:50%;background:#FFB400;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 4px #fff,0 6px 12px rgba(31,42,68,.2);transform:rotate(12deg)}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+
+/* buttons */
+.round{position:absolute;border:0;border-radius:50%;background:#FFFFFF;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 0 rgba(31,42,68,.14),0 12px 24px rgba(31,42,68,.14);transition:transform .12s,box-shadow .12s}
+.round:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(31,42,68,.14),0 6px 12px rgba(31,42,68,.12)}
+.play{background:#2FA35A;box-shadow:0 0 0 6px #FFFFFF,0 9px 0 6px #1E7A40,0 18px 30px rgba(31,42,68,.25)}
+.play:active{transform:translateY(5px);box-shadow:0 0 0 6px #FFFFFF,0 4px 0 6px #1E7A40,0 10px 18px rgba(31,42,68,.2)}
+.play::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:4px solid #FFFFFF;opacity:0;animation:ring 3.2s ease-out infinite 1s}
+@keyframes ring{0%{transform:scale(1);opacity:.8}45%,100%{transform:scale(1.45);opacity:0}}
+.gu{background:rgba(255,255,255,.72)}
+.lvl{position:relative;width:var(--lvl);height:var(--lvl);border:0;border-radius:50%;background:#FFFFFF;color:#1F2A44;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:700 var(--lvlF)/1 Fredoka,sans-serif;box-shadow:0 5px 0 #D9CFBF;transition:transform .2s cubic-bezier(.3,1.5,.5,1),box-shadow .12s,background .2s}
+.lvl:active{transform:translateY(3px);box-shadow:0 2px 0 #D9CFBF}
+.lvl.on{transform:scale(1.08);box-shadow:0 0 0 4px #FFFFFF,0 6px 0 4px rgba(31,42,68,.18)}
+.lv1.on{background:#5FD0B0}.lv2.on{background:#7DC1F4}.lv3.on{background:#C2ADF3}
+.lvdots{display:flex;gap:3px}
+.lvdot{width:calc(var(--lvl) * .08);height:calc(var(--lvl) * .08);border-radius:50%;background:#1F2A44;opacity:.55}
+.lock{position:absolute;top:-4px;right:-4px;width:calc(var(--lvl) * .36);height:calc(var(--lvl) * .36);border-radius:50%;background:#1F2A44;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px #FFF8EC}
+
+/* Pip + speech */
+.pipbtn{position:absolute;border:0;background:none;padding:0;cursor:pointer}
+.bubble::after{content:"";position:absolute;left:18px;bottom:-9px;width:18px;height:18px;background:#FFFFFF;transform:rotate(45deg);border-radius:3px}
+.ba{animation:bubA .45s cubic-bezier(.3,1.5,.5,1)}
+.bb{animation:bubB .45s cubic-bezier(.3,1.5,.5,1)}
+@keyframes bubA{0%{transform:scale(.5);opacity:0}100%{transform:scale(1);opacity:1}}
+@keyframes bubB{0%{transform:scale(.5);opacity:0}100%{transform:scale(1);opacity:1}}
+
+/* reading activity */
+.act-dim{animation:fadeIn .25s ease-out}
+.act-sheet{animation:sheetIn .5s cubic-bezier(.3,1.25,.5,1)}
+.tile{width:var(--tileW);height:var(--tileH);border:0;border-radius:24px;cursor:pointer;font:700 var(--tileF)/1 Andika,Fredoka,sans-serif;box-shadow:0 7px 0 #D9CFBF,0 14px 24px rgba(31,42,68,.12);transition:transform .15s,background .25s,color .25s}
+.tile:active{transform:translateY(4px)}
+.tile.lit{animation:tileOn .45s cubic-bezier(.3,1.6,.5,1);box-shadow:0 7px 0 rgba(31,42,68,.22),0 14px 24px rgba(31,42,68,.14)}
+.tile.next{animation:nudge 1.6s ease-in-out infinite}
+.tile.win{animation:tileWin .7s cubic-bezier(.3,1.5,.5,1) both}
+.star{position:absolute;left:-11px;top:-11px;width:22px;height:22px;clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);animation:burstNear 1.1s cubic-bezier(.2,.8,.3,1) both}
+.star.far{animation-name:burstFar}
+.dev-phone .star{animation-name:burstNearS}.dev-phone .star.far{animation-name:burstFarS}
+.btn{height:var(--btnH);padding:0 calc(var(--btnH) * .45);border:0;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:10px;font:700 var(--btnF)/1 Fredoka,sans-serif;background:#FFFFFF;color:#1F2A44;box-shadow:0 6px 0 #D9CFBF,0 12px 20px rgba(31,42,68,.12)}
+.btn.primary{background:#2FA35A;color:#FFFFFF;box-shadow:0 6px 0 #1E7A40,0 12px 20px rgba(31,42,68,.16)}
+.btn:active{transform:translateY(4px)}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes sheetIn{0%{transform:translateY(60px) scale(.92);opacity:0}100%{transform:none;opacity:1}}
+@keyframes tileOn{0%{transform:scale(1)}40%{transform:scale(1.18) rotate(-4deg)}100%{transform:scale(1)}}
+@keyframes nudge{0%,70%,100%{transform:translateY(0)}80%{transform:translateY(-8px)}90%{transform:translateY(0)}}
+@keyframes tileWin{0%{transform:translateY(0)}40%{transform:translateY(-22px) rotate(-4deg)}100%{transform:translateY(0)}}
+@keyframes burstNear{0%{transform:translateY(0) scale(.2);opacity:1}70%{transform:translateY(-150px) scale(1.2);opacity:1}100%{transform:translateY(-170px) scale(.6);opacity:0}}
+@keyframes burstFar{0%{transform:translateY(0) scale(.2);opacity:1}70%{transform:translateY(-230px) scale(1);opacity:1}100%{transform:translateY(-250px) scale(.5);opacity:0}}
+@keyframes burstNearS{0%{transform:translateY(0) scale(.2);opacity:1}70%{transform:translateY(-90px) scale(1);opacity:1}100%{transform:translateY(-100px) scale(.5);opacity:0}}
+@keyframes burstFarS{0%{transform:translateY(0) scale(.2);opacity:1}70%{transform:translateY(-140px) scale(.9);opacity:1}100%{transform:translateY(-150px) scale(.4);opacity:0}}
+
+/* grown-ups */
+.gate.shake{animation:shake .45s ease-in-out}
+.gopt{height:var(--gopt);border:0;border-radius:18px;background:#F3EEE4;color:#1F2A44;cursor:pointer;font:700 calc(var(--gopt) * .42)/1 Fredoka,sans-serif;box-shadow:0 4px 0 #D9CFBF}
+.gopt:active{transform:translateY(3px);box-shadow:0 1px 0 #D9CFBF}
+.buy{border:0;border-radius:999px;background:#2FA35A;color:#FFFFFF;cursor:pointer;font:600 var(--pF)/1 Fredoka,sans-serif;padding:calc(var(--pF) * .7) calc(var(--pF) * 1.1);white-space:nowrap;box-shadow:0 3px 0 #1E7A40}
+.buy:active{transform:translateY(2px);box-shadow:0 1px 0 #1E7A40}
+.linkbtn{border:0;background:none;padding:6px 2px;cursor:pointer;font:600 var(--pF)/1.2 Fredoka,sans-serif;color:#2A78C2;text-decoration:underline;text-underline-offset:3px}
+.pchip{width:var(--packChip);height:var(--packChip);border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#FFFFFF;font:700 calc(var(--packChip) * .5)/1 Fredoka,sans-serif}
+.toast{animation:bubA .35s cubic-bezier(.3,1.5,.5,1)}
+@keyframes shake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-10px)}40%,80%{transform:translateX(10px)}}
+
+.calm .amb,.calm .cloud-a,.calm .cloud-b,.calm .fl,.calm .bf,.calm .flagwrap.cur,.calm .pos-c0 .wc-in,.calm .play::after{animation:none !important}
+@media (prefers-reduced-motion: reduce){.cloud-a,.cloud-b,.fl,.bf,.wl,.wr,.flagwrap.cur,.pos-c0 .wc-in,.play::after,.tile.next{animation:none !important}.wc{transition-duration:.01s}}
+
+</style>
+</helmet>
+<div class="home dev-{{device}} {{calmCls}}" style="position: relative; width: var(--W); height: var(--H); overflow: hidden; font-family: Fredoka, system-ui, sans-serif; color: #1F2A44; background: #A9E0EE; user-select: none; -webkit-user-select: none">
+<svg viewBox="0 0 1180 820" preserveAspectRatio="xMidYMax slice" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0; display: block">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FD3EC"></stop><stop offset=".55" stop-color="#CBEEF2"></stop><stop offset="1" stop-color="#FFF4DA"></stop></linearGradient>
+<filter id="paper" x="-5%" y="-30%" width="110%" height="160%"><feDropShadow dx="0" dy="-4" stdDeviation="6" flood-color="#2D5B3A" flood-opacity=".22"></feDropShadow></filter>
+</defs>
+<rect width="1180" height="820" fill="url(#sky)"></rect>
+<path d="M0 470 C140 420 260 440 380 455 C520 470 600 410 760 420 C900 430 1000 470 1180 440 L1180 820 L0 820 Z" fill="#CFEBC4"></path>
+<g filter="url(#paper)">
+<path d="M0 525 C160 475 300 505 420 515 C560 525 640 475 820 485 C960 495 1060 525 1180 505 L1180 820 L0 820 Z" fill="#A9DC9B"></path>
+</g>
+<rect x="246" y="481" width="9" height="32" rx="3" fill="#9A6A48"></rect><circle cx="250" cy="469" r="23" fill="#4FAE62"></circle><circle cx="237" cy="480" r="14" fill="#4FAE62"></circle><circle cx="264" cy="478" r="15" fill="#4FAE62"></circle><circle cx="243" cy="462" r="10" fill="#6CC56F"></circle><rect x="875" y="450" width="10" height="38" rx="3" fill="#9A6A48"></rect><circle cx="880" cy="436" r="27" fill="#4FAE62"></circle><circle cx="865" cy="448" r="17" fill="#4FAE62"></circle><circle cx="896" cy="446" r="18" fill="#4FAE62"></circle><circle cx="872" cy="427" r="12" fill="#6CC56F"></circle><rect x="958" y="468" width="8" height="27" rx="3" fill="#9A6A48"></rect><circle cx="962" cy="458" r="20" fill="#3F9F57"></circle><circle cx="952" cy="467" r="12" fill="#3F9F57"></circle><circle cx="973" cy="466" r="13" fill="#3F9F57"></circle><circle cx="956" cy="452" r="8" fill="#5BBE6A"></circle><rect x="114" y="496" width="7" height="25" rx="3" fill="#9A6A48"></rect><circle cx="118" cy="486" r="18" fill="#3F9F57"></circle><circle cx="108" cy="495" r="11" fill="#3F9F57"></circle><circle cx="128" cy="493" r="12" fill="#3F9F57"></circle><circle cx="112" cy="481" r="8" fill="#5BBE6A"></circle>
+<g filter="url(#paper)">
+<path d="M0 605 C200 545 360 575 520 595 C680 615 820 565 1000 575 C1100 580 1150 595 1180 590 L1180 820 L0 820 Z" fill="#7ECB78"></path>
+</g>
+<path d="M560 820 C580 760 540 700 590 660 C620 636 640 620 628 600 L668 600 C690 626 676 650 650 676 C610 716 690 770 712 820 Z" fill="#F7E2B0"></path>
+<g filter="url(#paper)">
+<path d="M0 694 C180 652 360 682 520 704 C700 726 860 672 1040 682 C1110 686 1150 692 1180 690 L1180 820 L0 820 Z" fill="#5DB467"></path>
+</g>
+<path d="M600 820 C612 790 600 760 616 730 L700 730 C700 760 716 790 724 820 Z" fill="#F2D597"></path>
+<path d="M120 742 q3 -14 6 0 q3 -10 6 0 q3 -12 6 0" fill="none" stroke="#3E9A5A" stroke-width="3" stroke-linecap="round"></path><path d="M300 770 q3 -14 6 0 q3 -10 6 0 q3 -12 6 0" fill="none" stroke="#3E9A5A" stroke-width="3" stroke-linecap="round"></path><path d="M452 728 q3 -14 6 0 q3 -10 6 0 q3 -12 6 0" fill="none" stroke="#3E9A5A" stroke-width="3" stroke-linecap="round"></path><path d="M820 742 q3 -14 6 0 q3 -10 6 0 q3 -12 6 0" fill="none" stroke="#3E9A5A" stroke-width="3" stroke-linecap="round"></path><path d="M980 770 q3 -14 6 0 q3 -10 6 0 q3 -12 6 0" fill="none" stroke="#3E9A5A" stroke-width="3" stroke-linecap="round"></path><path d="M1100 724 q3 -14 6 0 q3 -10 6 0 q3 -12 6 0" fill="none" stroke="#3E9A5A" stroke-width="3" stroke-linecap="round"></path><path d="M220 708 q3 -14 6 0 q3 -10 6 0 q3 -12 6 0" fill="none" stroke="#3E9A5A" stroke-width="3" stroke-linecap="round"></path>
+<circle cx="40" cy="704" r="34" fill="#4AA35C"></circle><circle cx="84" cy="714" r="26" fill="#4AA35C"></circle><circle cx="60" cy="690" r="20" fill="#5DB467"></circle>
+<circle cx="1140" cy="700" r="36" fill="#4AA35C"></circle><circle cx="1096" cy="714" r="24" fill="#4AA35C"></circle>
+</svg>
+<button class="toy {{popC0}}" onClick="{{tapC0}}" aria-label="Cloud" style="left: 5%; top: 14%; width: var(--cloud); height: calc(var(--cloud) * .55); z-index: 1"><div class="cloud-a" style="width: 100%; height: 100%"><div class="cloudpuff"><svg viewBox="0 0 170 94" width="100%" height="100%" aria-hidden="true" style="overflow: visible">
+<path d="M30 88 C10 88 6 64 24 58 C22 38 46 30 58 42 C64 20 98 16 108 38 C120 28 144 34 142 54 C162 54 166 84 146 88 Z" fill="#D5ECF5"></path>
+<path d="M30 80 C10 80 6 56 24 50 C22 30 46 22 58 34 C64 12 98 8 108 30 C120 20 144 26 142 46 C162 46 166 76 146 80 Z" fill="#FFFFFF"></path>
+</svg></div></div></button>
+<button class="toy {{popC1}}" onClick="{{tapC1}}" aria-label="Cloud" style="left: 41%; top: 7%; width: calc(var(--cloud) * .8); height: calc(var(--cloud) * .44); z-index: 1"><div class="cloud-b" style="width: 100%; height: 100%"><div class="cloudpuff"><svg viewBox="0 0 170 94" width="100%" height="100%" aria-hidden="true" style="overflow: visible">
+<path d="M30 88 C10 88 6 64 24 58 C22 38 46 30 58 42 C64 20 98 16 108 38 C120 28 144 34 142 54 C162 54 166 84 146 88 Z" fill="#D5ECF5"></path>
+<path d="M30 80 C10 80 6 56 24 50 C22 30 46 22 58 34 C64 12 98 8 108 30 C120 20 144 26 142 46 C162 46 166 76 146 80 Z" fill="#FFFFFF"></path>
+</svg></div></div></button>
+<button class="toy {{popC2}}" onClick="{{tapC2}}" aria-label="Cloud" style="left: 75%; top: 31%; width: calc(var(--cloud) * .9); height: calc(var(--cloud) * .5); z-index: 1"><div class="cloud-a" style="width: 100%; height: 100%; animation-delay: -9s"><div class="cloudpuff"><svg viewBox="0 0 170 94" width="100%" height="100%" aria-hidden="true" style="overflow: visible">
+<path d="M30 88 C10 88 6 64 24 58 C22 38 46 30 58 42 C64 20 98 16 108 38 C120 28 144 34 142 54 C162 54 166 84 146 88 Z" fill="#D5ECF5"></path>
+<path d="M30 80 C10 80 6 56 24 50 C22 30 46 22 58 34 C64 12 98 8 108 30 C120 20 144 26 142 46 C162 46 166 76 146 80 Z" fill="#FFFFFF"></path>
+</svg></div></div></button>
+<button class="toy {{popSun}}" onClick="{{tapSun}}" aria-label="Sun" style="right: var(--sunR); top: var(--sunT); width: var(--sun); height: var(--sun); z-index: 1"><svg viewBox="0 0 120 120" width="100%" height="100%" aria-hidden="true" style="overflow: visible">
+<g class="sun-rays amb"><path d="M104.0 60.0 L116.0 60.0" stroke="#FFC23D" stroke-width="7" stroke-linecap="round"></path><path d="M98.1 82.0 L108.5 88.0" stroke="#FFC23D" stroke-width="7" stroke-linecap="round"></path><path d="M82.0 98.1 L88.0 108.5" stroke="#FFC23D" stroke-width="7" stroke-linecap="round"></path><path d="M60.0 104.0 L60.0 116.0" stroke="#FFC23D" stroke-width="7" stroke-linecap="round"></path><path d="M38.0 98.1 L32.0 108.5" stroke="#FFC23D" stroke-width="7" stroke-linecap="round"></path><path d="M21.9 82.0 L11.5 88.0" stroke="#FFC23D" stroke-width="7" stroke-linecap="round"></path><path d="M16.0 60.0 L4.0 60.0" stroke="#FFC23D" stroke-width="7" stroke-linecap="round"></path><path d="M21.9 38.0 L11.5 32.0" stroke="#FFC23D" stroke-width="7" stroke-linecap="round"></path><path d="M38.0 21.9 L32.0 11.5" stroke="#FFC23D" stroke-width="7" stroke-linecap="round"></path><path d="M60.0 16.0 L60.0 4.0" stroke="#FFC23D" stroke-width="7" stroke-linecap="round"></path><path d="M82.0 21.9 L88.0 11.5" stroke="#FFC23D" stroke-width="7" stroke-linecap="round"></path><path d="M98.1 38.0 L108.5 32.0" stroke="#FFC23D" stroke-width="7" stroke-linecap="round"></path></g>
+<g class="sun-face"><circle cx="60" cy="60" r="36" fill="#FFD95A"></circle><circle cx="60" cy="60" r="29" fill="#FFE27D"></circle>
+<path d="M45 56 Q50 50 55 56 M65 56 Q70 50 75 56" fill="none" stroke="#1F2A44" stroke-width="3.4" stroke-linecap="round"></path>
+<ellipse cx="44" cy="66" rx="5" ry="3" fill="#FF7A59" opacity=".45"></ellipse><ellipse cx="76" cy="66" rx="5" ry="3" fill="#FF7A59" opacity=".45"></ellipse>
+<path d="M52 68 Q60 76 68 68" fill="none" stroke="#1F2A44" stroke-width="3.4" stroke-linecap="round"></path></g>
+</svg></button>
+<button class="toy {{popBf}}" onClick="{{tapBf}}" aria-label="Butterfly" style="left: var(--bfX); top: var(--bfY); width: var(--bfly); height: calc(var(--bfly) * .84); z-index: 3"><div class="bf" style="width: 100%; height: 100%"><div class="bfin"><svg viewBox="0 0 60 50" width="100%" height="100%" aria-hidden="true" style="overflow: visible">
+<g class="wl"><ellipse cx="20" cy="18" rx="13" ry="11" fill="#FF8FB8"></ellipse><ellipse cx="22" cy="34" rx="9" ry="8" fill="#FFC94A"></ellipse></g>
+<g class="wr"><ellipse cx="40" cy="18" rx="13" ry="11" fill="#FF8FB8"></ellipse><ellipse cx="38" cy="34" rx="9" ry="8" fill="#FFC94A"></ellipse></g>
+<ellipse cx="30" cy="27" rx="3.4" ry="13" fill="#1F2A44"></ellipse>
+<path d="M29 15 Q25 6 21 4 M31 15 Q35 6 39 4" fill="none" stroke="#1F2A44" stroke-width="1.8" stroke-linecap="round"></path>
+</svg></div></div></button>
+<svg width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; opacity: .06; mix-blend-mode: multiply; z-index: 4"><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"></feTurbulence><feColorMatrix type="saturate" values="0"></feColorMatrix></filter><rect width="100%" height="100%" filter="url(#grain)"></rect></svg>
+
+<div style="position: absolute; left: var(--buntL); right: var(--buntR); top: var(--buntT); z-index: 9">
+<svg viewBox="0 0 1000 {{svgH}}" preserveAspectRatio="none" width="100%" height="{{svgH}}" aria-hidden="true" style="position: absolute; left: 0; top: 0; overflow: visible"><path d="M-40 -6 Q-20 2 0 4 Q500 {{qy}} 1000 4 Q1020 2 1040 -6" fill="none" stroke="#8C6A4E" stroke-width="2.5" vector-effect="non-scaling-stroke"></path></svg>
+<nav aria-label="Alphabet" style="position: relative; display: flex">
+<sc-for list="{{flags}}" as="f" hint-placeholder-count="26">
+<div style="flex: 1 1 0; min-width: 0; transform: translateY({{f.y}}px) rotate({{f.rot}}deg); transform-origin: 50% 0">
+<button class="flagbtn" onClick="{{f.tap}}" aria-label="{{f.label}}">
+<div class="flagwrap {{f.cls}}">
+<div class="flag" style="background: {{f.bg}}; color: {{f.fg}}">{{f.ch}}</div>
+<sc-if value="{{f.done}}" hint-placeholder-val="{{ false }}"><div class="fdone" aria-hidden="true"><svg viewBox="0 0 24 24" width="64%" height="64%" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3-4.6-4.5 6.4-.9z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"></path></svg></div></sc-if>
+</div>
+</button>
+</div>
+</sc-for>
+</nav>
+</div>
+
+<button class="round gu" onClick="{{openGate}}" aria-label="Grown-ups" style="left: 14px; top: 12px; width: var(--gu); height: var(--gu); z-index: 10; box-shadow: 0 3px 10px rgba(31,42,68,.12)"><svg viewBox="0 0 24 24" width="54%" height="54%" aria-hidden="true" fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="7" r="3.2"></circle><path d="M3.5 20v-1.2A5.5 5.5 0 0 1 9 13.3a5.5 5.5 0 0 1 5.5 5.5V20"></path><circle cx="17.2" cy="10" r="2.4"></circle><path d="M15.4 20v-.6a3.4 3.4 0 0 1 5.6-2.6"></path></svg></button>
+
+<div class="stage" onPointerDown="{{down}}" onPointerUp="{{up}}" style="position: absolute; left: 0; right: 0; top: calc(var(--cardT) - 20px); height: calc(var(--cardH) + 60px); perspective: 1400px; z-index: 5; pointer-events: none">
+<sc-for list="{{cards}}" as="c" hint-placeholder-count="5">
+<button class="wc pos-{{c.pos}}" onClick="{{c.tap}}" aria-label="{{c.label}}">
+<div class="wc-in" style="position: relative; width: 100%; height: 100%; box-sizing: border-box; border-radius: var(--cardR); background: #FFFBF3; box-shadow: 0 22px 44px rgba(31,42,68,.2), 0 3px 0 rgba(31,42,68,.06), inset 0 0 0 3px #FFFFFF; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: var(--cardPad)">
+<div class="illo {{c.on}}" style="position: relative; width: var(--illoW); height: var(--illoH); flex: none">
+<div style="position: absolute; inset: 6% 9% 0 9%; border-radius: 50%; background: {{c.tint}}"></div>
+<sc-if value="{{c.isAll}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 240 200" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible"><ellipse cx="120" cy="182" rx="80" ry="8" fill="#1F2A44" opacity=".12"></ellipse><g class="a-bob a1">
+<circle cx="64" cy="136" r="32" fill="#49C1A4"></circle>
+<path d="M81.6 110.4 A32 32 0 0 1 64.0 168.0 C83.2 160.0 91.2 136.0 81.6 110.4 Z" fill="#36A98D"></path>
+<circle cx="54.4" cy="130.2" r="4.2" fill="#1F2A44"></circle>
+<circle cx="73.6" cy="130.2" r="4.2" fill="#1F2A44"></circle>
+<path d="M56.0 140.8 Q64.0 148.8 72.0 140.8" fill="none" stroke="#1F2A44" stroke-width="3.5" stroke-linecap="round"></path>
+<ellipse cx="46.4" cy="139.2" rx="5.1" ry="3.2" fill="#FF5E7E" opacity=".35"></ellipse>
+<ellipse cx="81.6" cy="139.2" rx="5.1" ry="3.2" fill="#FF5E7E" opacity=".35"></ellipse>
+</g><g class="a-bob a3">
+<circle cx="176" cy="136" r="32" fill="#A98BEA"></circle>
+<path d="M193.6 110.4 A32 32 0 0 1 176.0 168.0 C195.2 160.0 203.2 136.0 193.6 110.4 Z" fill="#9476DC"></path>
+<circle cx="166.4" cy="130.2" r="4.2" fill="#1F2A44"></circle>
+<circle cx="185.6" cy="130.2" r="4.2" fill="#1F2A44"></circle>
+<path d="M168.0 140.8 Q176.0 148.8 184.0 140.8" fill="none" stroke="#1F2A44" stroke-width="3.5" stroke-linecap="round"></path>
+<ellipse cx="158.4" cy="139.2" rx="5.1" ry="3.2" fill="#FF5E7E" opacity=".35"></ellipse>
+<ellipse cx="193.6" cy="139.2" rx="5.1" ry="3.2" fill="#FF5E7E" opacity=".35"></ellipse>
+</g>
+<g class="a-bob a2">
+<path d="M120 76 Q116 60 106 54" fill="none" stroke="#3E9A5A" stroke-width="4" stroke-linecap="round"></path>
+<path d="M106 54 C98 46 87 50 86 58 C95 63 104 62 106 54 Z" fill="#6CC56F"></path>
+
+<circle cx="120" cy="124" r="42" fill="#FFC94A"></circle>
+<path d="M143.1 90.4 A42 42 0 0 1 120.0 166.0 C145.2 155.5 155.7 124.0 143.1 90.4 Z" fill="#F2B12E"></path>
+<circle cx="107.4" cy="116.4" r="5.5" fill="#1F2A44"></circle>
+<circle cx="132.6" cy="116.4" r="5.5" fill="#1F2A44"></circle>
+<path d="M109.5 130.3 Q120.0 140.8 130.5 130.3" fill="none" stroke="#1F2A44" stroke-width="3.5" stroke-linecap="round"></path>
+<ellipse cx="96.9" cy="128.2" rx="6.7" ry="4.2" fill="#FF5E7E" opacity=".35"></ellipse>
+<ellipse cx="143.1" cy="128.2" rx="6.7" ry="4.2" fill="#FF5E7E" opacity=".35"></ellipse>
+</g>
+<path d="M96 146 Q82 160 66 152" fill="none" stroke="#F2B12E" stroke-width="10" stroke-linecap="round"></path>
+<path d="M144 146 Q158 160 174 152" fill="none" stroke="#F2B12E" stroke-width="10" stroke-linecap="round"></path></svg></sc-if>
+<sc-if value="{{c.isBall}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 240 200" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible"><ellipse class="b-shadow" cx="120" cy="182" rx="46" ry="8" fill="#1F2A44" opacity=".15"></ellipse>
+<g class="b-ball">
+<circle cx="120" cy="104" r="58" fill="#FF7A59"></circle>
+<path d="M120 46 A58 58 0 0 1 120 162 C145 138 145 70 120 46 Z" fill="#4FA7E8"></path>
+<path d="M120 46 C97 70 97 138 120 162 C143 138 143 70 120 46 Z" fill="#FFF7EA"></path>
+<path d="M120 46 C108 70 108 138 120 162" fill="none" stroke="#FFC23D" stroke-width="9"></path>
+<circle cx="120" cy="47" r="7" fill="#FFC23D"></circle>
+<ellipse cx="94" cy="78" rx="13" ry="7" fill="#FFFFFF" opacity=".55" transform="rotate(-38 94 78)"></ellipse>
+</g></svg></sc-if>
+<sc-if value="{{c.isCake}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 240 200" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible"><ellipse cx="120" cy="182" rx="80" ry="8" fill="#1F2A44" opacity=".12"></ellipse>
+<ellipse cx="120" cy="172" rx="84" ry="12" fill="#FFFFFF" stroke="#E8DECB" stroke-width="2"></ellipse>
+<rect x="56" y="116" width="128" height="54" rx="12" fill="#FF9EBB"></rect>
+<path d="M56 128 Q56 116 68 116 L172 116 Q184 116 184 128 L184 133 Q177 143 169 133 Q160 145 151 133 Q141 143 131 133 Q121 146 111 133 Q101 143 91 133 Q81 145 71 133 Q62 142 56 133 Z" fill="#FFF3F6"></path>
+<rect x="78" y="80" width="84" height="40" rx="10" fill="#FFC9D8"></rect>
+<path d="M78 90 Q78 80 88 80 L152 80 Q162 80 162 90 L162 95 Q156 103 150 95 Q142 105 134 95 Q126 103 118 95 Q110 105 102 95 Q94 103 86 95 Q80 101 78 95 Z" fill="#FFFFFF"></path>
+<rect x="70" y="146" width="9" height="3.6" rx="1.8" fill="#4FA7E8" transform="rotate(-20 74 148)"></rect><rect x="96" y="154" width="9" height="3.6" rx="1.8" fill="#FFC23D" transform="rotate(25 100 156)"></rect><rect x="126" y="148" width="9" height="3.6" rx="1.8" fill="#49C1A4" transform="rotate(-10 130 150)"></rect><rect x="152" y="156" width="9" height="3.6" rx="1.8" fill="#A98BEA" transform="rotate(30 156 158)"></rect><rect x="166" y="142" width="9" height="3.6" rx="1.8" fill="#4FA7E8" transform="rotate(10 170 144)"></rect><rect x="84" y="160" width="9" height="3.6" rx="1.8" fill="#A98BEA" transform="rotate(-35 88 162)"></rect><rect x="140" y="162" width="9" height="3.6" rx="1.8" fill="#FF7A59" transform="rotate(15 144 164)"></rect><rect x="98" y="104" width="9" height="3.6" rx="1.8" fill="#4FA7E8" transform="rotate(20 102 106)"></rect><rect x="136" y="106" width="9" height="3.6" rx="1.8" fill="#FFC23D" transform="rotate(-25 140 108)"></rect>
+<rect x="114" y="50" width="12" height="32" rx="4" fill="#4FA7E8"></rect>
+<path d="M114 60 L126 54 M114 71 L126 65" stroke="#FFFFFF" stroke-width="3"></path>
+<g class="c-flame"><path d="M120 22 C129 33 131 42 120 49 C109 42 111 33 120 22 Z" fill="#FFC23D"></path><path d="M120 33 C124 38 124 44 120 47 C116 44 116 38 120 33 Z" fill="#FF7A59"></path></g></svg></sc-if>
+<sc-if value="{{c.isDog}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 240 200" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible"><ellipse cx="120" cy="182" rx="80" ry="8" fill="#1F2A44" opacity=".12"></ellipse>
+<g class="d-tail"><path d="M156 152 Q184 142 188 116" fill="none" stroke="#E3A86C" stroke-width="13" stroke-linecap="round"></path></g>
+<ellipse cx="120" cy="148" rx="45" ry="34" fill="#F4C38F"></ellipse>
+<ellipse cx="120" cy="154" rx="22" ry="20" fill="#FFF4E6"></ellipse>
+<ellipse cx="99" cy="178" rx="15" ry="8" fill="#F9D7AE"></ellipse>
+<ellipse cx="141" cy="178" rx="15" ry="8" fill="#F9D7AE"></ellipse>
+<rect x="93" y="116" width="54" height="9" rx="4.5" fill="#4FA7E8"></rect>
+<circle cx="120" cy="128" r="5.5" fill="#FFC23D"></circle>
+<g class="d-head">
+<circle cx="120" cy="82" r="40" fill="#F4C38F"></circle>
+<path d="M86 62 C68 66 64 98 77 110 C88 104 92 82 90 66 Z" fill="#B9784A"></path>
+<path d="M154 62 C172 66 176 98 163 110 C152 104 148 82 150 66 Z" fill="#B9784A"></path>
+<ellipse cx="137" cy="78" rx="13" ry="12" fill="#E3A86C"></ellipse>
+<circle cx="104" cy="80" r="5.5" fill="#1F2A44"></circle><circle cx="136" cy="80" r="5.5" fill="#1F2A44"></circle>
+<circle cx="106" cy="78" r="1.8" fill="#FFFFFF"></circle><circle cx="138" cy="78" r="1.8" fill="#FFFFFF"></circle>
+<ellipse cx="120" cy="100" rx="18" ry="13" fill="#FFF4E6"></ellipse>
+<ellipse cx="120" cy="93" rx="7" ry="5" fill="#1F2A44"></ellipse>
+<path d="M112 103 Q120 109 128 103" fill="none" stroke="#1F2A44" stroke-width="3" stroke-linecap="round"></path>
+<path d="M116 106 Q120 119 124 106 Z" fill="#FF7A8A"></path>
+</g></svg></sc-if>
+<sc-if value="{{c.isEat}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 240 200" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible"><ellipse cx="120" cy="182" rx="80" ry="8" fill="#1F2A44" opacity=".12"></ellipse>
+<g class="e-chomp">
+<circle cx="100" cy="114" r="56" fill="#49C1A4"></circle>
+<path d="M131 68 A56 56 0 0 1 100 170 C134 162 152 126 131 68 Z" fill="#36A98D"></path>
+<path d="M72 98 Q81 89 90 98" fill="none" stroke="#1F2A44" stroke-width="4.5" stroke-linecap="round"></path>
+<path d="M108 98 Q117 89 126 98" fill="none" stroke="#1F2A44" stroke-width="4.5" stroke-linecap="round"></path>
+<ellipse cx="68" cy="116" rx="9" ry="5.5" fill="#FF5E7E" opacity=".4"></ellipse>
+<path d="M84 118 Q102 148 122 118 Z" fill="#7A2B3A"></path>
+<ellipse cx="103" cy="133" rx="8" ry="4.5" fill="#FF8FA3"></ellipse>
+</g>
+<g class="e-cookie">
+<path d="M174 90 A29 29 0 1 1 146 110 C153 112 157 105 155 99 C161 99 166 93 163 88 C167 88 171 89 174 90 Z" fill="#E3A35E"></path>
+<circle cx="178" cy="112" r="3.6" fill="#7A4A2A"></circle><circle cx="165" cy="126" r="3.2" fill="#7A4A2A"></circle>
+<circle cx="186" cy="128" r="3.4" fill="#7A4A2A"></circle><circle cx="175" cy="138" r="2.8" fill="#7A4A2A"></circle>
+<path d="M160 116 L170 128" stroke="#36A98D" stroke-width="15" stroke-linecap="round"></path>
+</g>
+<circle cx="136" cy="142" r="2.6" fill="#E3A35E"></circle><circle cx="142" cy="152" r="2" fill="#E3A35E"></circle><circle cx="130" cy="156" r="2.2" fill="#E3A35E"></circle></svg></sc-if>
+<sc-if value="{{c.isFunny}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 240 200" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible"><ellipse cx="120" cy="182" rx="80" ry="8" fill="#1F2A44" opacity=".12"></ellipse>
+<g class="f-wob">
+<circle cx="120" cy="108" r="58" fill="#A98BEA"></circle>
+<path d="M152 60 A58 58 0 0 1 120 166 C156 158 176 120 152 60 Z" fill="#9476DC"></path>
+<path d="M102 54 L120 18 L138 54 Z" fill="#FFC23D"></path>
+<path d="M108 42 L132 42 M113 31 L127 31" stroke="#FF7A59" stroke-width="4"></path>
+<circle cx="120" cy="17" r="7" fill="#FF7A59"></circle>
+<circle cx="98" cy="94" r="18" fill="#FFFFFF"></circle><circle cx="102" cy="98" r="8.5" fill="#1F2A44"></circle><circle cx="105" cy="94" r="2.6" fill="#FFFFFF"></circle>
+<path d="M128 96 Q140 84 154 98" fill="none" stroke="#1F2A44" stroke-width="5" stroke-linecap="round"></path>
+<path d="M88 120 Q120 166 152 120 Z" fill="#5B2140"></path>
+<rect x="104" y="120" width="14" height="8" rx="2" fill="#FFFFFF"></rect><rect x="122" y="120" width="14" height="8" rx="2" fill="#FFFFFF"></rect>
+<ellipse cx="124" cy="142" rx="13" ry="7" fill="#FF8FA3"></ellipse>
+<path d="M160 104 C164 112 162 118 157 118 C152 118 151 112 160 104 Z" fill="#7DC1F4"></path>
+</g>
+<path d="M186 70 L198 62 M190 84 L204 82 M184 56 L190 44" stroke="#9476DC" stroke-width="5" stroke-linecap="round"></path></svg></sc-if>
+<sc-if value="{{c.isMore}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 240 200" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible"><ellipse cx="120" cy="180" rx="74" ry="8" fill="#1F2A44" opacity=".12"></ellipse>
+<rect x="64" y="64" width="112" height="108" rx="12" fill="#7C9CF0"></rect>
+<rect x="68" y="156" width="104" height="12" rx="4" fill="#FFF3DE"></rect>
+<rect x="64" y="64" width="16" height="108" rx="6" fill="#5F7FDB"></rect>
+<path d="M104 112 Q112 120 120 112 M132 112 Q140 120 148 112" fill="none" stroke="#1F2A44" stroke-width="4" stroke-linecap="round"></path>
+<path d="M118 134 Q126 140 134 134" fill="none" stroke="#1F2A44" stroke-width="3.5" stroke-linecap="round"></path>
+<ellipse cx="100" cy="126" rx="7" ry="4" fill="#FF8FB8" opacity=".6"></ellipse><ellipse cx="152" cy="126" rx="7" ry="4" fill="#FF8FB8" opacity=".6"></ellipse>
+<path d="M176 30 A20 20 0 1 0 196 54 A16 16 0 1 1 176 30 Z" fill="#FFC94A"></path>
+<g class="m-z z1"><text x="150" y="58" font-family="Fredoka, sans-serif" font-weight="700" font-size="20" fill="#1F2A44">z</text></g>
+<g class="m-z z2"><text x="162" y="40" font-family="Fredoka, sans-serif" font-weight="700" font-size="15" fill="#1F2A44">z</text></g></svg></sc-if>
+</div>
+<sc-if value="{{c.isWord}}" hint-placeholder-val="{{ true }}"><div style="font-family: Andika, Fredoka, sans-serif; font-weight: 700; font-size: var(--word); line-height: 1.05; color: #1F2A44; letter-spacing: .02em"><span style="color: {{c.accent}}">{{c.first}}</span>{{c.rest}}</div></sc-if>
+<sc-if value="{{c.isMore}}" hint-placeholder-val="{{ false }}"><div style="text-align: center"><div style="font: 700 calc(var(--word) * .48)/1.1 Fredoka, sans-serif; color: #1F2A44">{{c.lvl}}</div><div style="font: 500 calc(var(--word) * .26)/1.3 Fredoka, sans-serif; color: #4B5468">is still sleeping… zzz</div></div></sc-if>
+<div style="position: absolute; right: 14px; bottom: 12px; font: 600 var(--chip)/1 Fredoka, sans-serif; color: #4B5468; background: #F1ECE2; padding: 5px 10px; border-radius: 999px">{{c.lvl}}</div>
+<sc-if value="{{c.done}}" hint-placeholder-val="{{ false }}"><div class="sticker" aria-hidden="true"><svg viewBox="0 0 24 24" width="64%" height="64%" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3-4.6-4.5 6.4-.9z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"></path></svg></div></sc-if>
+</div>
+</button>
+</sc-for>
+</div>
+
+<button class="round" onClick="{{prev}}" aria-label="Previous word" style="left: var(--arrowX); top: var(--arrowY); width: var(--arrow); height: var(--arrow); z-index: 8"><svg viewBox="0 0 24 24" width="46%" height="46%" aria-hidden="true"><path d="M15 4.5 L7.5 12 L15 19.5" fill="none" stroke="#E8553A" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+<button class="round" onClick="{{next}}" aria-label="Next word" style="right: var(--arrowX); top: var(--arrowY); width: var(--arrow); height: var(--arrow); z-index: 8"><svg viewBox="0 0 24 24" width="46%" height="46%" aria-hidden="true"><path d="M9 4.5 L16.5 12 L9 19.5" fill="none" stroke="#E8553A" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+<sc-if value="{{showPlay}}" hint-placeholder-val="{{ true }}"><button class="round play" onClick="{{play}}" aria-label="Read the word {{curWord}}" style="left: 50%; margin-left: calc(var(--play) / -2); top: calc(var(--cardT) + var(--cardH) - var(--play) * .42); width: var(--play); height: var(--play); z-index: 9"><svg viewBox="0 0 24 24" width="44%" height="44%" aria-hidden="true" style="margin-left: 6%"><path d="M8 5.5 L18.5 12 L8 18.5 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round"></path></svg></button></sc-if>
+
+<button class="toy {{popF0}}" onClick="{{tapF0}}" aria-label="Flower" style="left: 29%; bottom: 1%; width: var(--flower); height: calc(var(--flower) * 1.5); z-index: 6"><div class="fl "><svg viewBox="0 0 60 92" width="100%" height="100%" aria-hidden="true" style="overflow: visible">
+<path d="M30 90 Q27 64 30 40" fill="none" stroke="#3E9A5A" stroke-width="4.5" stroke-linecap="round"></path>
+<path d="M29 72 C18 70 12 60 14 54 C22 56 28 62 29 72 Z" fill="#59B86B"></path>
+<path d="M31 64 C42 62 48 52 46 46 C38 48 32 54 31 64 Z" fill="#59B86B"></path>
+<g class="fh"><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FFFFFF" transform="rotate(0 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FFFFFF" transform="rotate(45 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FFFFFF" transform="rotate(90 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FFFFFF" transform="rotate(135 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FFFFFF" transform="rotate(180 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FFFFFF" transform="rotate(225 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FFFFFF" transform="rotate(270 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FFFFFF" transform="rotate(315 30 30)"></ellipse><circle cx="30" cy="30" r="8" fill="#FFC23D"></circle></g>
+</svg></div></button>
+<button class="toy {{popF1}}" onClick="{{tapF1}}" aria-label="Flower" style="left: 36%; bottom: 5%; width: var(--flower); height: calc(var(--flower) * 1.5); z-index: 6"><div class="fl fl2"><svg viewBox="0 0 60 92" width="100%" height="100%" aria-hidden="true" style="overflow: visible">
+<path d="M30 90 Q27 64 30 40" fill="none" stroke="#3E9A5A" stroke-width="4.5" stroke-linecap="round"></path>
+<path d="M29 72 C18 70 12 60 14 54 C22 56 28 62 29 72 Z" fill="#59B86B"></path>
+<path d="M31 64 C42 62 48 52 46 46 C38 48 32 54 31 64 Z" fill="#59B86B"></path>
+<g class="fh"><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FF9EC4" transform="rotate(0 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FF9EC4" transform="rotate(45 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FF9EC4" transform="rotate(90 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FF9EC4" transform="rotate(135 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FF9EC4" transform="rotate(180 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FF9EC4" transform="rotate(225 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FF9EC4" transform="rotate(270 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FF9EC4" transform="rotate(315 30 30)"></ellipse><circle cx="30" cy="30" r="8" fill="#FFD95A"></circle></g>
+</svg></div></button>
+<button class="toy {{popF2}}" onClick="{{tapF2}}" aria-label="Flower" style="left: 55.5%; bottom: 2%; width: var(--flower); height: calc(var(--flower) * 1.5); z-index: 6"><div class="fl fl2"><svg viewBox="0 0 60 92" width="100%" height="100%" aria-hidden="true" style="overflow: visible">
+<path d="M30 90 Q27 64 30 40" fill="none" stroke="#3E9A5A" stroke-width="4.5" stroke-linecap="round"></path>
+<path d="M29 72 C18 70 12 60 14 54 C22 56 28 62 29 72 Z" fill="#59B86B"></path>
+<path d="M31 64 C42 62 48 52 46 46 C38 48 32 54 31 64 Z" fill="#59B86B"></path>
+<g class="fh"><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#C2ADF3" transform="rotate(0 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#C2ADF3" transform="rotate(45 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#C2ADF3" transform="rotate(90 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#C2ADF3" transform="rotate(135 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#C2ADF3" transform="rotate(180 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#C2ADF3" transform="rotate(225 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#C2ADF3" transform="rotate(270 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#C2ADF3" transform="rotate(315 30 30)"></ellipse><circle cx="30" cy="30" r="8" fill="#FFC23D"></circle></g>
+</svg></div></button>
+<button class="toy {{popF3}}" onClick="{{tapF3}}" aria-label="Flower" style="left: 61.5%; bottom: 6%; width: var(--flower); height: calc(var(--flower) * 1.5); z-index: 6"><div class="fl "><svg viewBox="0 0 60 92" width="100%" height="100%" aria-hidden="true" style="overflow: visible">
+<path d="M30 90 Q27 64 30 40" fill="none" stroke="#3E9A5A" stroke-width="4.5" stroke-linecap="round"></path>
+<path d="M29 72 C18 70 12 60 14 54 C22 56 28 62 29 72 Z" fill="#59B86B"></path>
+<path d="M31 64 C42 62 48 52 46 46 C38 48 32 54 31 64 Z" fill="#59B86B"></path>
+<g class="fh"><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FFFFFF" transform="rotate(0 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FFFFFF" transform="rotate(45 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FFFFFF" transform="rotate(90 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FFFFFF" transform="rotate(135 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FFFFFF" transform="rotate(180 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FFFFFF" transform="rotate(225 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FFFFFF" transform="rotate(270 30 30)"></ellipse><ellipse cx="30" cy="16" rx="6.5" ry="12" fill="#FFFFFF" transform="rotate(315 30 30)"></ellipse><circle cx="30" cy="30" r="8" fill="#FF8A65"></circle></g>
+</svg></div></button>
+
+<button class="pipbtn" onClick="{{tapPip}}" aria-label="Pip, your reading buddy" style="left: var(--pipL); bottom: var(--pipB); width: var(--pip); height: calc(var(--pip) * 1.15); z-index: 10">
+<div class="pip mood-{{pipMood}}" style="width: 100%; height: 100%">
+<svg viewBox="0 0 200 230" width="100%" height="100%" aria-hidden="true" style="display: block; overflow: visible">
+<ellipse cx="100" cy="221" rx="64" ry="8" fill="#1F2A44" opacity=".14"></ellipse>
+<g class="p-jump"><g class="p-wig"><g class="p-breath amb">
+<g class="p-sprout amb">
+<path d="M93 44 Q86 24 72 15" fill="none" stroke="#3E9A5A" stroke-width="5" stroke-linecap="round"></path>
+<path d="M72 15 C60 3 44 9 42 20 C55 27 68 26 72 15 Z" fill="#6CC56F"></path>
+<path d="M107 44 Q116 22 132 14" fill="none" stroke="#3E9A5A" stroke-width="5" stroke-linecap="round"></path>
+<path d="M132 14 C145 2 161 8 162 20 C149 27 136 26 132 14 Z" fill="#6CC56F"></path>
+</g>
+<path d="M100 40 C152 40 182 88 182 140 C182 190 148 212 100 212 C52 212 18 190 18 140 C18 88 48 40 100 40 Z" fill="#FF8A65"></path>
+<path d="M150 62 C172 84 182 112 182 140 C182 190 148 212 100 212 C132 204 160 182 164 142 C167 112 162 84 150 62 Z" fill="#F2734F"></path>
+<ellipse cx="62" cy="80" rx="15" ry="9" fill="#FFB49B" opacity=".75" transform="rotate(-35 62 80)"></ellipse>
+<ellipse cx="100" cy="168" rx="46" ry="36" fill="#FFD9C2"></ellipse>
+<ellipse cx="74" cy="211" rx="21" ry="10" fill="#E05E40"></ellipse>
+<ellipse cx="126" cy="211" rx="21" ry="10" fill="#E05E40"></ellipse>
+<g class="p-armL"><path d="M34 132 L16 168" stroke="#EE6C4C" stroke-width="21" stroke-linecap="round"></path></g>
+<g class="p-armR"><path d="M166 132 L184 168" stroke="#EE6C4C" stroke-width="21" stroke-linecap="round"></path></g>
+<ellipse cx="56" cy="130" rx="12" ry="7" fill="#FF5E7E" opacity=".42"></ellipse>
+<ellipse cx="144" cy="130" rx="12" ry="7" fill="#FF5E7E" opacity=".42"></ellipse>
+<g class="p-eyes">
+<g class="eye-open">
+<ellipse cx="76" cy="106" rx="19" ry="22" fill="#FFFFFF"></ellipse>
+<ellipse cx="124" cy="106" rx="19" ry="22" fill="#FFFFFF"></ellipse>
+<g style="transform: translate({{pipLookX}}px, 1px); transition: transform .4s">
+<circle cx="77" cy="109" r="10" fill="#1F2A44"></circle>
+<circle cx="125" cy="109" r="10" fill="#1F2A44"></circle>
+<circle cx="81" cy="104" r="3.6" fill="#FFFFFF"></circle>
+<circle cx="129" cy="104" r="3.6" fill="#FFFFFF"></circle>
+</g>
+</g>
+<g class="eye-happy">
+<path d="M62 110 Q76 95 90 110" fill="none" stroke="#1F2A44" stroke-width="5" stroke-linecap="round"></path>
+<path d="M110 110 Q124 95 138 110" fill="none" stroke="#1F2A44" stroke-width="5" stroke-linecap="round"></path>
+</g>
+</g>
+<path class="m-smile" d="M86 140 Q100 155 114 140" fill="none" stroke="#1F2A44" stroke-width="4.5" stroke-linecap="round"></path>
+<g class="m-open"><path d="M83 136 Q100 168 117 136 Z" fill="#7A2B3A"></path><ellipse cx="100" cy="153" rx="8" ry="5" fill="#FF8FA3"></ellipse></g>
+<ellipse class="m-o" cx="100" cy="145" rx="6" ry="7" fill="#7A2B3A"></ellipse>
+</g></g></g>
+</svg>
+</div>
+</button>
+<sc-if value="{{sayOn}}" hint-placeholder-val="{{ true }}"><div class="bubble {{sayCls}}" role="status" style="position: absolute; left: var(--bubL); bottom: var(--bubB); max-width: var(--bubW); background: #FFFFFF; color: #1F2A44; font: 600 var(--bubF)/1.25 Fredoka, sans-serif; padding: var(--bubP); border-radius: 22px; box-shadow: 0 8px 20px rgba(31,42,68,.16); z-index: 12; transform-origin: 0 100%">{{say}}</div></sc-if>
+
+<div style="position: absolute; right: var(--trayR); bottom: var(--trayB); z-index: 9; display: flex; align-items: center; gap: var(--trayGap); padding: var(--trayP); background: #FFF8EC; border-radius: 999px; box-shadow: 0 6px 0 rgba(31,42,68,.1), 0 14px 28px rgba(31,42,68,.16)">
+<div style="font: 700 var(--ui)/1 Fredoka, sans-serif; color: #1F2A44; padding-right: 4px">Level</div>
+<sc-for list="{{levels}}" as="lv" hint-placeholder-count="3">
+<button class="lvl {{lv.cls}}" onClick="{{lv.pick}}" aria-label="{{lv.label}}" aria-pressed="{{lv.on}}">
+<span>{{lv.n}}</span>
+<span class="lvdots"><sc-for list="{{lv.dots}}" as="d" hint-placeholder-count="1"><span class="lvdot"></span></sc-for></span>
+<sc-if value="{{lv.locked}}" hint-placeholder-val="{{ false }}"><span class="lock" aria-hidden="true"><svg viewBox="0 0 24 24" width="62%" height="62%" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5" fill="#FFFFFF"></rect><path d="M8 11 V8 a4 4 0 0 1 8 0 V11" fill="none" stroke="#FFFFFF" stroke-width="2.6"></path></svg></span></sc-if>
+</button>
+</sc-for>
+</div>
+
+<sc-if value="{{reading}}" hint-placeholder-val="{{ false }}">
+<div class="act-dim" style="position: absolute; inset: 0; z-index: 30; background: rgba(31,42,68,.38)">
+<div class="act-sheet" role="dialog" aria-label="Read the word {{curWord}}" style="position: absolute; inset: var(--actInset); border-radius: 36px; background: #FFFBF3; box-shadow: 0 30px 60px rgba(31,42,68,.3); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--actGap); overflow: hidden">
+<button class="round" onClick="{{closeRead}}" aria-label="Back home" style="top: 18px; left: 18px; width: var(--arrow); height: var(--arrow)"><svg viewBox="0 0 24 24" width="48%" height="48%" aria-hidden="true"><path d="M4 11 L12 4 L20 11 V20 H14.5 V14.5 H9.5 V20 H4 Z" fill="none" stroke="#E8553A" stroke-width="2.8" stroke-linejoin="round"></path></svg></button>
+<div class="illo on" style="position: relative; width: var(--actIlloW); height: var(--actIlloH); flex: none">
+<div style="position: absolute; inset: 6% 9% 0 9%; border-radius: 50%; background: {{actTint}}"></div>
+<sc-if value="{{act.isAll}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 240 200" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible"><ellipse cx="120" cy="182" rx="80" ry="8" fill="#1F2A44" opacity=".12"></ellipse><g class="a-bob a1">
+<circle cx="64" cy="136" r="32" fill="#49C1A4"></circle>
+<path d="M81.6 110.4 A32 32 0 0 1 64.0 168.0 C83.2 160.0 91.2 136.0 81.6 110.4 Z" fill="#36A98D"></path>
+<circle cx="54.4" cy="130.2" r="4.2" fill="#1F2A44"></circle>
+<circle cx="73.6" cy="130.2" r="4.2" fill="#1F2A44"></circle>
+<path d="M56.0 140.8 Q64.0 148.8 72.0 140.8" fill="none" stroke="#1F2A44" stroke-width="3.5" stroke-linecap="round"></path>
+<ellipse cx="46.4" cy="139.2" rx="5.1" ry="3.2" fill="#FF5E7E" opacity=".35"></ellipse>
+<ellipse cx="81.6" cy="139.2" rx="5.1" ry="3.2" fill="#FF5E7E" opacity=".35"></ellipse>
+</g><g class="a-bob a3">
+<circle cx="176" cy="136" r="32" fill="#A98BEA"></circle>
+<path d="M193.6 110.4 A32 32 0 0 1 176.0 168.0 C195.2 160.0 203.2 136.0 193.6 110.4 Z" fill="#9476DC"></path>
+<circle cx="166.4" cy="130.2" r="4.2" fill="#1F2A44"></circle>
+<circle cx="185.6" cy="130.2" r="4.2" fill="#1F2A44"></circle>
+<path d="M168.0 140.8 Q176.0 148.8 184.0 140.8" fill="none" stroke="#1F2A44" stroke-width="3.5" stroke-linecap="round"></path>
+<ellipse cx="158.4" cy="139.2" rx="5.1" ry="3.2" fill="#FF5E7E" opacity=".35"></ellipse>
+<ellipse cx="193.6" cy="139.2" rx="5.1" ry="3.2" fill="#FF5E7E" opacity=".35"></ellipse>
+</g>
+<g class="a-bob a2">
+<path d="M120 76 Q116 60 106 54" fill="none" stroke="#3E9A5A" stroke-width="4" stroke-linecap="round"></path>
+<path d="M106 54 C98 46 87 50 86 58 C95 63 104 62 106 54 Z" fill="#6CC56F"></path>
+
+<circle cx="120" cy="124" r="42" fill="#FFC94A"></circle>
+<path d="M143.1 90.4 A42 42 0 0 1 120.0 166.0 C145.2 155.5 155.7 124.0 143.1 90.4 Z" fill="#F2B12E"></path>
+<circle cx="107.4" cy="116.4" r="5.5" fill="#1F2A44"></circle>
+<circle cx="132.6" cy="116.4" r="5.5" fill="#1F2A44"></circle>
+<path d="M109.5 130.3 Q120.0 140.8 130.5 130.3" fill="none" stroke="#1F2A44" stroke-width="3.5" stroke-linecap="round"></path>
+<ellipse cx="96.9" cy="128.2" rx="6.7" ry="4.2" fill="#FF5E7E" opacity=".35"></ellipse>
+<ellipse cx="143.1" cy="128.2" rx="6.7" ry="4.2" fill="#FF5E7E" opacity=".35"></ellipse>
+</g>
+<path d="M96 146 Q82 160 66 152" fill="none" stroke="#F2B12E" stroke-width="10" stroke-linecap="round"></path>
+<path d="M144 146 Q158 160 174 152" fill="none" stroke="#F2B12E" stroke-width="10" stroke-linecap="round"></path></svg></sc-if>
+<sc-if value="{{act.isBall}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 240 200" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible"><ellipse class="b-shadow" cx="120" cy="182" rx="46" ry="8" fill="#1F2A44" opacity=".15"></ellipse>
+<g class="b-ball">
+<circle cx="120" cy="104" r="58" fill="#FF7A59"></circle>
+<path d="M120 46 A58 58 0 0 1 120 162 C145 138 145 70 120 46 Z" fill="#4FA7E8"></path>
+<path d="M120 46 C97 70 97 138 120 162 C143 138 143 70 120 46 Z" fill="#FFF7EA"></path>
+<path d="M120 46 C108 70 108 138 120 162" fill="none" stroke="#FFC23D" stroke-width="9"></path>
+<circle cx="120" cy="47" r="7" fill="#FFC23D"></circle>
+<ellipse cx="94" cy="78" rx="13" ry="7" fill="#FFFFFF" opacity=".55" transform="rotate(-38 94 78)"></ellipse>
+</g></svg></sc-if>
+<sc-if value="{{act.isCake}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 240 200" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible"><ellipse cx="120" cy="182" rx="80" ry="8" fill="#1F2A44" opacity=".12"></ellipse>
+<ellipse cx="120" cy="172" rx="84" ry="12" fill="#FFFFFF" stroke="#E8DECB" stroke-width="2"></ellipse>
+<rect x="56" y="116" width="128" height="54" rx="12" fill="#FF9EBB"></rect>
+<path d="M56 128 Q56 116 68 116 L172 116 Q184 116 184 128 L184 133 Q177 143 169 133 Q160 145 151 133 Q141 143 131 133 Q121 146 111 133 Q101 143 91 133 Q81 145 71 133 Q62 142 56 133 Z" fill="#FFF3F6"></path>
+<rect x="78" y="80" width="84" height="40" rx="10" fill="#FFC9D8"></rect>
+<path d="M78 90 Q78 80 88 80 L152 80 Q162 80 162 90 L162 95 Q156 103 150 95 Q142 105 134 95 Q126 103 118 95 Q110 105 102 95 Q94 103 86 95 Q80 101 78 95 Z" fill="#FFFFFF"></path>
+<rect x="70" y="146" width="9" height="3.6" rx="1.8" fill="#4FA7E8" transform="rotate(-20 74 148)"></rect><rect x="96" y="154" width="9" height="3.6" rx="1.8" fill="#FFC23D" transform="rotate(25 100 156)"></rect><rect x="126" y="148" width="9" height="3.6" rx="1.8" fill="#49C1A4" transform="rotate(-10 130 150)"></rect><rect x="152" y="156" width="9" height="3.6" rx="1.8" fill="#A98BEA" transform="rotate(30 156 158)"></rect><rect x="166" y="142" width="9" height="3.6" rx="1.8" fill="#4FA7E8" transform="rotate(10 170 144)"></rect><rect x="84" y="160" width="9" height="3.6" rx="1.8" fill="#A98BEA" transform="rotate(-35 88 162)"></rect><rect x="140" y="162" width="9" height="3.6" rx="1.8" fill="#FF7A59" transform="rotate(15 144 164)"></rect><rect x="98" y="104" width="9" height="3.6" rx="1.8" fill="#4FA7E8" transform="rotate(20 102 106)"></rect><rect x="136" y="106" width="9" height="3.6" rx="1.8" fill="#FFC23D" transform="rotate(-25 140 108)"></rect>
+<rect x="114" y="50" width="12" height="32" rx="4" fill="#4FA7E8"></rect>
+<path d="M114 60 L126 54 M114 71 L126 65" stroke="#FFFFFF" stroke-width="3"></path>
+<g class="c-flame"><path d="M120 22 C129 33 131 42 120 49 C109 42 111 33 120 22 Z" fill="#FFC23D"></path><path d="M120 33 C124 38 124 44 120 47 C116 44 116 38 120 33 Z" fill="#FF7A59"></path></g></svg></sc-if>
+<sc-if value="{{act.isDog}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 240 200" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible"><ellipse cx="120" cy="182" rx="80" ry="8" fill="#1F2A44" opacity=".12"></ellipse>
+<g class="d-tail"><path d="M156 152 Q184 142 188 116" fill="none" stroke="#E3A86C" stroke-width="13" stroke-linecap="round"></path></g>
+<ellipse cx="120" cy="148" rx="45" ry="34" fill="#F4C38F"></ellipse>
+<ellipse cx="120" cy="154" rx="22" ry="20" fill="#FFF4E6"></ellipse>
+<ellipse cx="99" cy="178" rx="15" ry="8" fill="#F9D7AE"></ellipse>
+<ellipse cx="141" cy="178" rx="15" ry="8" fill="#F9D7AE"></ellipse>
+<rect x="93" y="116" width="54" height="9" rx="4.5" fill="#4FA7E8"></rect>
+<circle cx="120" cy="128" r="5.5" fill="#FFC23D"></circle>
+<g class="d-head">
+<circle cx="120" cy="82" r="40" fill="#F4C38F"></circle>
+<path d="M86 62 C68 66 64 98 77 110 C88 104 92 82 90 66 Z" fill="#B9784A"></path>
+<path d="M154 62 C172 66 176 98 163 110 C152 104 148 82 150 66 Z" fill="#B9784A"></path>
+<ellipse cx="137" cy="78" rx="13" ry="12" fill="#E3A86C"></ellipse>
+<circle cx="104" cy="80" r="5.5" fill="#1F2A44"></circle><circle cx="136" cy="80" r="5.5" fill="#1F2A44"></circle>
+<circle cx="106" cy="78" r="1.8" fill="#FFFFFF"></circle><circle cx="138" cy="78" r="1.8" fill="#FFFFFF"></circle>
+<ellipse cx="120" cy="100" rx="18" ry="13" fill="#FFF4E6"></ellipse>
+<ellipse cx="120" cy="93" rx="7" ry="5" fill="#1F2A44"></ellipse>
+<path d="M112 103 Q120 109 128 103" fill="none" stroke="#1F2A44" stroke-width="3" stroke-linecap="round"></path>
+<path d="M116 106 Q120 119 124 106 Z" fill="#FF7A8A"></path>
+</g></svg></sc-if>
+<sc-if value="{{act.isEat}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 240 200" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible"><ellipse cx="120" cy="182" rx="80" ry="8" fill="#1F2A44" opacity=".12"></ellipse>
+<g class="e-chomp">
+<circle cx="100" cy="114" r="56" fill="#49C1A4"></circle>
+<path d="M131 68 A56 56 0 0 1 100 170 C134 162 152 126 131 68 Z" fill="#36A98D"></path>
+<path d="M72 98 Q81 89 90 98" fill="none" stroke="#1F2A44" stroke-width="4.5" stroke-linecap="round"></path>
+<path d="M108 98 Q117 89 126 98" fill="none" stroke="#1F2A44" stroke-width="4.5" stroke-linecap="round"></path>
+<ellipse cx="68" cy="116" rx="9" ry="5.5" fill="#FF5E7E" opacity=".4"></ellipse>
+<path d="M84 118 Q102 148 122 118 Z" fill="#7A2B3A"></path>
+<ellipse cx="103" cy="133" rx="8" ry="4.5" fill="#FF8FA3"></ellipse>
+</g>
+<g class="e-cookie">
+<path d="M174 90 A29 29 0 1 1 146 110 C153 112 157 105 155 99 C161 99 166 93 163 88 C167 88 171 89 174 90 Z" fill="#E3A35E"></path>
+<circle cx="178" cy="112" r="3.6" fill="#7A4A2A"></circle><circle cx="165" cy="126" r="3.2" fill="#7A4A2A"></circle>
+<circle cx="186" cy="128" r="3.4" fill="#7A4A2A"></circle><circle cx="175" cy="138" r="2.8" fill="#7A4A2A"></circle>
+<path d="M160 116 L170 128" stroke="#36A98D" stroke-width="15" stroke-linecap="round"></path>
+</g>
+<circle cx="136" cy="142" r="2.6" fill="#E3A35E"></circle><circle cx="142" cy="152" r="2" fill="#E3A35E"></circle><circle cx="130" cy="156" r="2.2" fill="#E3A35E"></circle></svg></sc-if>
+<sc-if value="{{act.isFunny}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 240 200" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible"><ellipse cx="120" cy="182" rx="80" ry="8" fill="#1F2A44" opacity=".12"></ellipse>
+<g class="f-wob">
+<circle cx="120" cy="108" r="58" fill="#A98BEA"></circle>
+<path d="M152 60 A58 58 0 0 1 120 166 C156 158 176 120 152 60 Z" fill="#9476DC"></path>
+<path d="M102 54 L120 18 L138 54 Z" fill="#FFC23D"></path>
+<path d="M108 42 L132 42 M113 31 L127 31" stroke="#FF7A59" stroke-width="4"></path>
+<circle cx="120" cy="17" r="7" fill="#FF7A59"></circle>
+<circle cx="98" cy="94" r="18" fill="#FFFFFF"></circle><circle cx="102" cy="98" r="8.5" fill="#1F2A44"></circle><circle cx="105" cy="94" r="2.6" fill="#FFFFFF"></circle>
+<path d="M128 96 Q140 84 154 98" fill="none" stroke="#1F2A44" stroke-width="5" stroke-linecap="round"></path>
+<path d="M88 120 Q120 166 152 120 Z" fill="#5B2140"></path>
+<rect x="104" y="120" width="14" height="8" rx="2" fill="#FFFFFF"></rect><rect x="122" y="120" width="14" height="8" rx="2" fill="#FFFFFF"></rect>
+<ellipse cx="124" cy="142" rx="13" ry="7" fill="#FF8FA3"></ellipse>
+<path d="M160 104 C164 112 162 118 157 118 C152 118 151 112 160 104 Z" fill="#7DC1F4"></path>
+</g>
+<path d="M186 70 L198 62 M190 84 L204 82 M184 56 L190 44" stroke="#9476DC" stroke-width="5" stroke-linecap="round"></path></svg></sc-if>
+<sc-if value="{{act.isMore}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 240 200" width="100%" height="100%" aria-hidden="true" style="position: absolute; inset: 0; overflow: visible"><ellipse cx="120" cy="180" rx="74" ry="8" fill="#1F2A44" opacity=".12"></ellipse>
+<rect x="64" y="64" width="112" height="108" rx="12" fill="#7C9CF0"></rect>
+<rect x="68" y="156" width="104" height="12" rx="4" fill="#FFF3DE"></rect>
+<rect x="64" y="64" width="16" height="108" rx="6" fill="#5F7FDB"></rect>
+<path d="M104 112 Q112 120 120 112 M132 112 Q140 120 148 112" fill="none" stroke="#1F2A44" stroke-width="4" stroke-linecap="round"></path>
+<path d="M118 134 Q126 140 134 134" fill="none" stroke="#1F2A44" stroke-width="3.5" stroke-linecap="round"></path>
+<ellipse cx="100" cy="126" rx="7" ry="4" fill="#FF8FB8" opacity=".6"></ellipse><ellipse cx="152" cy="126" rx="7" ry="4" fill="#FF8FB8" opacity=".6"></ellipse>
+<path d="M176 30 A20 20 0 1 0 196 54 A16 16 0 1 1 176 30 Z" fill="#FFC94A"></path>
+<g class="m-z z1"><text x="150" y="58" font-family="Fredoka, sans-serif" font-weight="700" font-size="20" fill="#1F2A44">z</text></g>
+<g class="m-z z2"><text x="162" y="40" font-family="Fredoka, sans-serif" font-weight="700" font-size="15" fill="#1F2A44">z</text></g></svg></sc-if>
+</div>
+<div style="position: relative; display: flex; gap: var(--tileGap)">
+<sc-for list="{{tiles}}" as="t" hint-placeholder-count="3"><button class="tile {{t.cls}}" onClick="{{t.tap}}" aria-label="{{t.label}}" style="background: {{t.bg}}; color: {{t.fg}}; animation-delay: {{t.dl}}ms">{{t.ch}}</button></sc-for>
+<sc-if value="{{celebrate}}" hint-placeholder-val="{{ false }}"><div aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 0; height: 0; pointer-events: none"><sc-for list="{{stars}}" as="s" hint-placeholder-count="0"><div style="position: absolute; left: 0; top: 0; transform: rotate({{s.a}}deg)"><div class="star {{s.cls}}" style="background: {{s.col}}; animation-delay: {{s.dl}}ms"></div></div></sc-for></div></sc-if>
+</div>
+<div role="status" style="font: 700 var(--actTitle)/1.1 Fredoka, sans-serif; color: #1F2A44; text-align: center">{{actTitle}}</div>
+<sc-if value="{{celebrate}}" hint-placeholder-val="{{ false }}"><div style="display: flex; gap: 14px"><button class="btn primary" onClick="{{nextWord}}">Next word <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12 H18 M13 6.5 L18.5 12 L13 17.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></button><button class="btn" onClick="{{closeRead}}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 11 L12 4 L20 11 V20 H14.5 V14.5 H9.5 V20 H4 Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"></path></svg> Home</button></div></sc-if>
+<div aria-hidden="true" style="position: absolute; left: 22px; bottom: 6px; width: var(--actPip); height: calc(var(--actPip) * 1.15)"><div class="pip mood-{{actMood}}" style="width: 100%; height: 100%">
+<svg viewBox="0 0 200 230" width="100%" height="100%" aria-hidden="true" style="display: block; overflow: visible">
+<ellipse cx="100" cy="221" rx="64" ry="8" fill="#1F2A44" opacity=".14"></ellipse>
+<g class="p-jump"><g class="p-wig"><g class="p-breath amb">
+<g class="p-sprout amb">
+<path d="M93 44 Q86 24 72 15" fill="none" stroke="#3E9A5A" stroke-width="5" stroke-linecap="round"></path>
+<path d="M72 15 C60 3 44 9 42 20 C55 27 68 26 72 15 Z" fill="#6CC56F"></path>
+<path d="M107 44 Q116 22 132 14" fill="none" stroke="#3E9A5A" stroke-width="5" stroke-linecap="round"></path>
+<path d="M132 14 C145 2 161 8 162 20 C149 27 136 26 132 14 Z" fill="#6CC56F"></path>
+</g>
+<path d="M100 40 C152 40 182 88 182 140 C182 190 148 212 100 212 C52 212 18 190 18 140 C18 88 48 40 100 40 Z" fill="#FF8A65"></path>
+<path d="M150 62 C172 84 182 112 182 140 C182 190 148 212 100 212 C132 204 160 182 164 142 C167 112 162 84 150 62 Z" fill="#F2734F"></path>
+<ellipse cx="62" cy="80" rx="15" ry="9" fill="#FFB49B" opacity=".75" transform="rotate(-35 62 80)"></ellipse>
+<ellipse cx="100" cy="168" rx="46" ry="36" fill="#FFD9C2"></ellipse>
+<ellipse cx="74" cy="211" rx="21" ry="10" fill="#E05E40"></ellipse>
+<ellipse cx="126" cy="211" rx="21" ry="10" fill="#E05E40"></ellipse>
+<g class="p-armL"><path d="M34 132 L16 168" stroke="#EE6C4C" stroke-width="21" stroke-linecap="round"></path></g>
+<g class="p-armR"><path d="M166 132 L184 168" stroke="#EE6C4C" stroke-width="21" stroke-linecap="round"></path></g>
+<ellipse cx="56" cy="130" rx="12" ry="7" fill="#FF5E7E" opacity=".42"></ellipse>
+<ellipse cx="144" cy="130" rx="12" ry="7" fill="#FF5E7E" opacity=".42"></ellipse>
+<g class="p-eyes">
+<g class="eye-open">
+<ellipse cx="76" cy="106" rx="19" ry="22" fill="#FFFFFF"></ellipse>
+<ellipse cx="124" cy="106" rx="19" ry="22" fill="#FFFFFF"></ellipse>
+<g style="transform: translate(4px, 1px); transition: transform .4s">
+<circle cx="77" cy="109" r="10" fill="#1F2A44"></circle>
+<circle cx="125" cy="109" r="10" fill="#1F2A44"></circle>
+<circle cx="81" cy="104" r="3.6" fill="#FFFFFF"></circle>
+<circle cx="129" cy="104" r="3.6" fill="#FFFFFF"></circle>
+</g>
+</g>
+<g class="eye-happy">
+<path d="M62 110 Q76 95 90 110" fill="none" stroke="#1F2A44" stroke-width="5" stroke-linecap="round"></path>
+<path d="M110 110 Q124 95 138 110" fill="none" stroke="#1F2A44" stroke-width="5" stroke-linecap="round"></path>
+</g>
+</g>
+<path class="m-smile" d="M86 140 Q100 155 114 140" fill="none" stroke="#1F2A44" stroke-width="4.5" stroke-linecap="round"></path>
+<g class="m-open"><path d="M83 136 Q100 168 117 136 Z" fill="#7A2B3A"></path><ellipse cx="100" cy="153" rx="8" ry="5" fill="#FF8FA3"></ellipse></g>
+<ellipse class="m-o" cx="100" cy="145" rx="6" ry="7" fill="#7A2B3A"></ellipse>
+</g></g></g>
+</svg>
+</div></div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{gate}}">
+<div class="act-dim" style="position: absolute; inset: 0; z-index: 40; background: rgba(31,42,68,.55); display: flex; align-items: center; justify-content: center">
+<div class="gate {{gateCls}}" role="dialog" aria-label="Grown-ups check" style="position: relative; width: min(520px, 86%); box-sizing: border-box; background: #FFFFFF; border-radius: 28px; padding: var(--gateP); text-align: center; box-shadow: 0 30px 60px rgba(31,42,68,.3)">
+<button class="round" onClick="{{closeGate}}" aria-label="Close" style="top: 12px; right: 12px; width: 44px; height: 44px; box-shadow: none; background: #F3EEE4"><svg viewBox="0 0 24 24" width="50%" height="50%" aria-hidden="true"><path d="M6 6 L18 18 M18 6 L6 18" stroke="#1F2A44" stroke-width="2.6" stroke-linecap="round"></path></svg></button>
+<div style="font: 700 var(--gateT)/1.2 Fredoka, sans-serif; color: #1F2A44">For grown-ups</div>
+<div style="font: 500 var(--pF2)/1.4 Fredoka, sans-serif; color: #4B5468; margin: 6px 0 18px">Solve this to continue: <b style="color: #1F2A44">{{gateQ}}</b></div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px">
+<sc-for list="{{gateOpts}}" as="g" hint-placeholder-count="4"><button class="gopt" onClick="{{g.pick}}">{{g.o}}</button></sc-for>
+</div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{parent}}">
+<div class="act-dim" style="position: absolute; inset: 0; z-index: 40; background: rgba(31,42,68,.55)">
+<div class="act-sheet" role="dialog" aria-label="Grown-ups corner" style="position: absolute; inset: var(--panelInset); background: #FFFBF3; border-radius: 28px; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 30px 60px rgba(31,42,68,.3)">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: var(--panelHP); border-bottom: 1px solid #ECE4D6">
+<div><div style="font: 700 var(--panelT)/1.1 Fredoka, sans-serif; color: #1F2A44">Grown-ups corner</div><div style="font: 500 var(--pF)/1.4 Fredoka, sans-serif; color: #4B5468">Reader Packs · 315 sight words across 3 reading levels</div></div>
+<button class="round" onClick="{{closeParent}}" aria-label="Close grown-ups corner" style="position: relative; width: 48px; height: 48px; flex: none"><svg viewBox="0 0 24 24" width="50%" height="50%" aria-hidden="true"><path d="M6 6 L18 18 M18 6 L6 18" stroke="#1F2A44" stroke-width="2.6" stroke-linecap="round"></path></svg></button>
+</div>
+<div style="flex: 1; overflow-y: auto; padding: var(--panelP); display: flex; flex-direction: column; gap: var(--panelGap)">
+<div style="background: #FFFFFF; border-radius: 20px; padding: 16px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; box-shadow: 0 0 0 3px #FFB400">
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 8px"><span style="font: 700 calc(var(--pF) * .8)/1 Fredoka, sans-serif; color: #1F2A44; background: #FFC94A; padding: 4px 9px; border-radius: 999px">BEST DEAL</span><span style="font: 700 calc(var(--pF) * 1.3)/1.1 Fredoka, sans-serif; color: #1F2A44">All 12 Reader Packs</span></div>
+<div style="font: 500 var(--pF)/1.3 Fredoka, sans-serif; color: #4B5468">315 sight words in all 3 Reader Pack levels</div>
+<div style="display: flex; gap: 6px; flex-wrap: wrap"><div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="pchip" style="background: #2A78C2" aria-label="Pack 1 owned">✓</span><span class="pchip" style="background: #2A78C2" aria-label="Pack 2">2</span><span class="pchip" style="background: #2A78C2" aria-label="Pack 3">3</span><span class="pchip" style="background: #2A78C2" aria-label="Pack 4">4</span></div><div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="pchip" style="background: #7C5BD6" aria-label="Pack 5">5</span><span class="pchip" style="background: #7C5BD6" aria-label="Pack 6">6</span><span class="pchip" style="background: #7C5BD6" aria-label="Pack 7">7</span><span class="pchip" style="background: #7C5BD6" aria-label="Pack 8">8</span></div><div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="pchip" style="background: #C42E64" aria-label="Pack 9">9</span><span class="pchip" style="background: #C42E64" aria-label="Pack 10">10</span><span class="pchip" style="background: #C42E64" aria-label="Pack 11">11</span><span class="pchip" style="background: #C42E64" aria-label="Pack 12">12</span></div></div>
+</div>
+<div style="display: flex; align-items: center; gap: 14px"><div style="font: 700 calc(var(--pF) * 1.4)/1 Fredoka, sans-serif; color: #1F2A44">Rs 3,150.00</div><button class="buy" onClick="{{buyTap}}">Buy all packs</button></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--panelGap)">
+<div style="background: #FFFFFF; border-radius: 20px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 2px 0 #ECE4D6; border-top: 6px solid #2A78C2">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><div style="font: 700 calc(var(--pF) * 1.3)/1.1 Fredoka, sans-serif; color: #1F2A44">Level 1</div></div>
+<div style="font: 500 var(--pF)/1.3 Fredoka, sans-serif; color: #4B5468">Packs 1–4 · 99 words</div>
+<div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="pchip" style="background: #2A78C2" aria-label="Pack 1 owned">✓</span><span class="pchip" style="background: #2A78C2" aria-label="Pack 2">2</span><span class="pchip" style="background: #2A78C2" aria-label="Pack 3">3</span><span class="pchip" style="background: #2A78C2" aria-label="Pack 4">4</span></div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 10px; border-top: 1px dashed #E3D9C6">
+<div style="min-width: 0"><div style="font: 600 var(--pF)/1.25 Fredoka, sans-serif; color: #1F2A44">Reader Pack 2</div><div style="font: 500 calc(var(--pF) * .9)/1.3 Fredoka, sans-serif; color: #4B5468">23 more Level 1 words · <b style="color: #1F2A44">Rs 620.00</b></div></div>
+<button class="buy" onClick="{{buyTap}}">Buy pack 2</button>
+</div><div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 10px; border-top: 1px dashed #E3D9C6">
+<div style="min-width: 0"><div style="font: 600 var(--pF)/1.25 Fredoka, sans-serif; color: #1F2A44">Packs 1–4<span style="font: 700 calc(var(--pF) * .8)/1 Fredoka, sans-serif; color: #FFFFFF; background: #C42E64; padding: 3px 7px; border-radius: 999px; margin-left: 6px">SAVE</span></div><div style="font: 500 calc(var(--pF) * .9)/1.3 Fredoka, sans-serif; color: #4B5468">All 99 Level 1 words · <b style="color: #1F2A44">Rs 1,250.00</b></div></div>
+<button class="buy" onClick="{{buyTap}}">Buy packs 1–4</button>
+</div>
+</div>
+<div style="background: #FFFFFF; border-radius: 20px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 2px 0 #ECE4D6; border-top: 6px solid #7C5BD6">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><div style="font: 700 calc(var(--pF) * 1.3)/1.1 Fredoka, sans-serif; color: #1F2A44">Level 2</div><span style="font: 700 calc(var(--pF) * .8)/1 Fredoka, sans-serif; color: #FFFFFF; background: #7C5BD6; padding: 4px 8px; border-radius: 999px">NEW · AVAILABLE NOW</span></div>
+<div style="font: 500 var(--pF)/1.3 Fredoka, sans-serif; color: #4B5468">Packs 5–8 · 100 words</div>
+<div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="pchip" style="background: #7C5BD6" aria-label="Pack 5">5</span><span class="pchip" style="background: #7C5BD6" aria-label="Pack 6">6</span><span class="pchip" style="background: #7C5BD6" aria-label="Pack 7">7</span><span class="pchip" style="background: #7C5BD6" aria-label="Pack 8">8</span></div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 10px; border-top: 1px dashed #E3D9C6">
+<div style="min-width: 0"><div style="font: 600 var(--pF)/1.25 Fredoka, sans-serif; color: #1F2A44">Reader Pack 5</div><div style="font: 500 calc(var(--pF) * .9)/1.3 Fredoka, sans-serif; color: #4B5468">Level 2 words · <b style="color: #1F2A44">Rs 620.00</b></div></div>
+<button class="buy" onClick="{{buyTap}}">Buy pack 5</button>
+</div><div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 10px; border-top: 1px dashed #E3D9C6">
+<div style="min-width: 0"><div style="font: 600 var(--pF)/1.25 Fredoka, sans-serif; color: #1F2A44">Packs 5–8<span style="font: 700 calc(var(--pF) * .8)/1 Fredoka, sans-serif; color: #FFFFFF; background: #C42E64; padding: 3px 7px; border-radius: 999px; margin-left: 6px">SAVE</span></div><div style="font: 500 calc(var(--pF) * .9)/1.3 Fredoka, sans-serif; color: #4B5468">All 100 Level 2 words · <b style="color: #1F2A44">Rs 1,250.00</b></div></div>
+<button class="buy" onClick="{{buyTap}}">Buy packs 5–8</button>
+</div>
+</div>
+<div style="background: #FFFFFF; border-radius: 20px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 2px 0 #ECE4D6; border-top: 6px solid #C42E64">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><div style="font: 700 calc(var(--pF) * 1.3)/1.1 Fredoka, sans-serif; color: #1F2A44">Level 3</div></div>
+<div style="font: 500 var(--pF)/1.3 Fredoka, sans-serif; color: #4B5468">Packs 9–12 · 116 words</div>
+<div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="pchip" style="background: #C42E64" aria-label="Pack 9">9</span><span class="pchip" style="background: #C42E64" aria-label="Pack 10">10</span><span class="pchip" style="background: #C42E64" aria-label="Pack 11">11</span><span class="pchip" style="background: #C42E64" aria-label="Pack 12">12</span></div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 10px; border-top: 1px dashed #E3D9C6">
+<div style="min-width: 0"><div style="font: 600 var(--pF)/1.25 Fredoka, sans-serif; color: #1F2A44">Reader Pack 9</div><div style="font: 500 calc(var(--pF) * .9)/1.3 Fredoka, sans-serif; color: #4B5468">Level 3 words · <b style="color: #1F2A44">Rs 620.00</b></div></div>
+<button class="buy" onClick="{{buyTap}}">Buy pack 9</button>
+</div><div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 10px; border-top: 1px dashed #E3D9C6">
+<div style="min-width: 0"><div style="font: 600 var(--pF)/1.25 Fredoka, sans-serif; color: #1F2A44">Packs 9–12<span style="font: 700 calc(var(--pF) * .8)/1 Fredoka, sans-serif; color: #FFFFFF; background: #C42E64; padding: 3px 7px; border-radius: 999px; margin-left: 6px">SAVE</span></div><div style="font: 500 calc(var(--pF) * .9)/1.3 Fredoka, sans-serif; color: #4B5468">All 116 Level 3 words · <b style="color: #1F2A44">[PRICE]</b></div></div>
+<button class="buy" onClick="{{buyTap}}">Buy packs 9–12</button>
+</div>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center">
+<button class="linkbtn" onClick="{{infoTap}}">What is a Reader Level?</button>
+<button class="linkbtn" onClick="{{infoTap}}">About this app</button>
+<button class="linkbtn" onClick="{{calmTap}}">Calm mode: {{calmLabel}}</button>
+</div>
+</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{hasToast}}" hint-placeholder-val="{{ false }}"><div class="toast" role="status" style="position: absolute; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 60; background: #1F2A44; color: #FFFFFF; font: 600 var(--pF2)/1.3 Fredoka, sans-serif; padding: 12px 22px; border-radius: 999px; white-space: nowrap; box-shadow: 0 10px 24px rgba(31,42,68,.3)">{{toast}}</div></sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"device": {"editor": "enum", "options": ["tablet", "phone"], "default": "phone"}, "calm": {"editor": "boolean", "default": false}, "$preview": {"width": 844, "height": 390}}'>
+
+var WORDS = {
+  1: [
+    { w: 'all',   tint: '#DDF4EC', accent: '#13866B' },
+    { w: 'ball',  tint: '#DCEEFB', accent: '#2A78C2' },
+    { w: 'cake',  tint: '#FFE3EC', accent: '#D63A72' },
+    { w: 'dog',   tint: '#FFF0CC', accent: '#B86A00' },
+    { w: 'eat',   tint: '#FFE6DA', accent: '#D9472B' },
+    { w: 'funny', tint: '#ECE4FB', accent: '#6F4FD0' }
+  ],
+  2: null,
+  3: null
+};
+var FLAG_COLORS = ['#FF9A7A', '#FFCF5C', '#6FD6B8', '#7DC1F4', '#C2ADF3', '#FFAACB'];
+var STAR_COLORS = ['#FFC23D', '#FF7A59', '#49C1A4', '#4FA7E8', '#A98BEA', '#FF8FB8'];
+var GATES = [
+  { q: 'What is 6 × 3?', a: 18, opts: [12, 18, 21, 15] },
+  { q: 'What is 4 × 7?', a: 28, opts: [24, 32, 28, 21] },
+  { q: 'What is 9 × 2?', a: 18, opts: [16, 11, 18, 27] }
+];
+function art(word) {
+  return { isAll: word === 'all', isBall: word === 'ball', isCake: word === 'cake', isDog: word === 'dog', isEat: word === 'eat', isFunny: word === 'funny', isMore: word === '' };
+}
+
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = {
+      level: 1, idx: 1, done: { all: true },
+      pipMood: 'wave', say: 'Hi! Let’s read a word!', sayOn: true, sayAlt: false,
+      reading: false, tiles: [], celebrate: false, actMood: 'idle',
+      gate: false, gateQ: 0, gateShake: false, parent: false, toast: '', calm: null,
+      pops: {}
+    };
+    this.timers = [];
+    this.sx = null;
+    this.swiped = false;
+  }
+  componentDidMount() {
+    this.moodT = this.later(() => this.setState({ pipMood: 'idle' }), 1900);
+    this.sayT = this.later(() => this.setState({ sayOn: false }), 3800);
+  }
+  componentWillUnmount() { this.timers.forEach(clearTimeout); }
+  later(fn, ms) { var t = setTimeout(fn, ms); this.timers.push(t); return t; }
+  list() { return WORDS[this.state.level]; }
+  say(text, ms) {
+    clearTimeout(this.sayT);
+    this.setState(st => ({ say: text, sayOn: true, sayAlt: !st.sayAlt }));
+    this.sayT = this.later(() => this.setState({ sayOn: false }), ms || 2400);
+  }
+  mood(m, ms) {
+    clearTimeout(this.moodT);
+    this.setState({ pipMood: m });
+    this.moodT = this.later(() => this.setState({ pipMood: 'idle' }), ms || 1400);
+  }
+  go(i) {
+    var list = this.list();
+    if (!list) return;
+    var n = list.length;
+    var j = ((i % n) + n) % n;
+    this.setState({ idx: j });
+    this.say(list[j].w + '!', 1600);
+  }
+  step(dir) { this.go(this.state.idx + dir); }
+  sleepy() {
+    this.mood('shh', 2400);
+    this.say('Shh… Level ' + this.state.level + ' is still sleeping.', 2600);
+  }
+  tapCard(i) {
+    if (this.swiped) return;
+    if (!this.list()) { this.sleepy(); return; }
+    if (i === this.state.idx) this.openRead(); else this.go(i);
+  }
+  openRead() {
+    var w = this.list()[this.state.idx].w;
+    clearTimeout(this.sayT);
+    this.setState({ reading: true, sayOn: false, tiles: w.split('').map(() => false), celebrate: false, actMood: 'wave' });
+    this.later(() => this.setState(st => (st.actMood === 'wave' ? { actMood: 'idle' } : null)), 1800);
+  }
+  tapTile(k) {
+    if (this.state.celebrate) return;
+    var tiles = this.state.tiles.slice();
+    tiles[k] = true;
+    var all = tiles.every(Boolean);
+    var w = this.list()[this.state.idx].w;
+    var done = this.state.done;
+    if (all) { done = Object.assign({}, done); done[w] = true; }
+    this.setState({ tiles: tiles, celebrate: all, done: done, actMood: all ? 'cheer' : this.state.actMood });
+  }
+  closeRead() {
+    this.setState({ reading: false, celebrate: false });
+    this.mood('wave', 1800);
+    this.say('Yay! Pick another word!', 2200);
+  }
+  nextWord() {
+    this.setState({ reading: false, celebrate: false });
+    this.step(1);
+  }
+  pickLevel(n) {
+    this.setState({ level: n });
+    if (WORDS[n]) { this.mood('wave', 1800); this.say('Level ' + n + '!', 1600); }
+    else { this.mood('shh', 2400); this.say('Shh… Level ' + n + ' is still sleeping.', 2600); }
+  }
+  tapFlag(L) {
+    var list = this.list();
+    var i = list ? list.findIndex(function (x) { return x.w[0] === L; }) : -1;
+    if (i >= 0) this.go(i); else this.say('“' + L + '” words are coming soon!', 2000);
+  }
+  pop(key) {
+    this.setState(st => { var p = Object.assign({}, st.pops); p[key] = true; return { pops: p }; });
+    this.later(() => this.setState(st => { var p = Object.assign({}, st.pops); p[key] = false; return { pops: p }; }), 950);
+  }
+  down(e) { this.sx = e.clientX; this.swiped = false; }
+  up(e) {
+    if (this.sx == null) return;
+    var dx = e.clientX - this.sx;
+    this.sx = null;
+    if (Math.abs(dx) > 40 && this.list()) {
+      this.swiped = true;
+      this.step(dx < 0 ? 1 : -1);
+      this.later(() => { this.swiped = false; }, 80);
+    }
+  }
+  answer(o) {
+    var g = GATES[this.state.gateQ];
+    if (o === g.a) { this.setState({ gate: false, parent: true }); return; }
+    this.setState({ gateShake: true, gateQ: (this.state.gateQ + 1) % GATES.length });
+    this.later(() => this.setState({ gateShake: false }), 500);
+  }
+  toast(text) {
+    clearTimeout(this.toastT);
+    this.setState({ toast: text });
+    this.toastT = this.later(() => this.setState({ toast: '' }), 2400);
+  }
+  renderVals() {
+    var s = this.state;
+    var self = this;
+    var device = this.props.device ?? 'phone';
+    var phone = device === 'phone';
+    var calm = s.calm == null ? !!this.props.calm : s.calm;
+    var list = WORDS[s.level];
+    var locked = !list;
+    var items = locked ? [{ w: '', tint: '#E6EBF8', accent: '#1F2A44' }] : list;
+    var n = items.length;
+    var idx = locked ? 0 : s.idx % n;
+    var lvlName = 'Level ' + s.level;
+
+    var cards = items.map(function (it, i) {
+      var d = i - idx;
+      if (d > n / 2) d -= n;
+      if (d < -n / 2) d += n;
+      var pos = d === 0 ? 'c0' : d === -1 ? 'm1' : d === 1 ? 'p1' : d === -2 ? 'm2' : d === 2 ? 'p2' : 'hide';
+      return Object.assign(art(it.w), {
+        pos: pos, on: d === 0 ? 'on' : '', tint: it.tint, accent: it.accent, lvl: lvlName,
+        first: it.w.slice(0, 1), rest: it.w.slice(1), isWord: !!it.w, done: !!s.done[it.w],
+        label: !it.w ? lvlName + ' is still sleeping' : (d === 0 ? 'Read the word ' + it.w : 'Show the word ' + it.w),
+        tap: function () { self.tapCard(i); }
+      });
+    });
+
+    var sag = phone ? 9 : 16;
+    var bw = phone ? 768 : 1012;
+    var curL = locked ? '' : items[idx].w[0];
+    var flags = 'abcdefghijklmnopqrstuvwxyz'.split('').map(function (L, i) {
+      var t = (i + 0.5) / 26;
+      var wi = locked ? -1 : list.findIndex(function (x) { return x.w[0] === L; });
+      var open = wi >= 0;
+      var isDone = open && !!s.done[list[wi].w];
+      return {
+        ch: L,
+        y: (4 + 4 * sag * t * (1 - t) - 2).toFixed(1),
+        rot: (Math.atan(4 * sag * (1 - 2 * t) / bw) * 180 / Math.PI).toFixed(2),
+        bg: open ? FLAG_COLORS[i % 6] : '#F3EEE4',
+        fg: open ? '#1F2A44' : '#6B7280',
+        cls: L === curL ? 'cur' : open ? 'open' : 'locked',
+        done: isDone,
+        label: open ? 'Letter ' + L + ', ' + list[wi].w + (isDone ? ', read' : '') : 'Letter ' + L + ', coming soon',
+        tap: function () { self.tapFlag(L); }
+      };
+    });
+
+    var levels = [1, 2, 3].map(function (k) {
+      var lk = !WORDS[k];
+      return {
+        n: k, on: s.level === k, locked: lk, cls: 'lv' + k + (s.level === k ? ' on' : ''),
+        label: 'Level ' + k + (lk ? ', not unlocked yet' : ''),
+        dots: Array.from({ length: k }, function (_, j) { return { j: j }; }),
+        pick: function () { self.pickLevel(k); }
+      };
+    });
+
+    var cur = items[idx];
+    var w = cur.w;
+    var nextK = (s.tiles || []).indexOf(false);
+    var tiles = (s.tiles || []).map(function (lit, k) {
+      return {
+        ch: w[k], label: 'Letter ' + w[k],
+        cls: (lit ? 'lit' : (k === nextK ? 'next' : '')) + (s.celebrate ? ' win' : ''),
+        bg: lit ? cur.accent : '#FFFFFF', fg: lit ? '#FFFFFF' : '#1F2A44',
+        dl: s.celebrate ? k * 90 : 0,
+        tap: function () { self.tapTile(k); }
+      };
+    });
+    var stars = [];
+    for (var k = 0; k < 16; k++) stars.push({ a: Math.round(k * 22.5 + (k % 2 ? 8 : -6)), col: STAR_COLORS[k % 6], cls: k % 2 ? 'far' : 'near', dl: (k % 4) * 40 });
+
+    var g = GATES[s.gateQ];
+    var gateOpts = g.opts.map(function (o) { return { o: o, pick: function () { self.answer(o); } }; });
+    var pop = function (key) { return s.pops[key] ? 'pop' : ''; };
+    var tap = function (key) { return function () { self.pop(key); }; };
+
+    return {
+      device: device, calmCls: calm ? 'calm' : '', calmLabel: calm ? 'On' : 'Off',
+      cards: cards, flags: flags, levels: levels, tiles: tiles, stars: stars,
+      svgH: sag + 10, qy: 4 + 2 * sag,
+      showPlay: !locked, curWord: w, act: art(w), actTint: cur.tint,
+      pipMood: s.pipMood, actMood: s.actMood, pipLookX: 4,
+      say: s.say, sayOn: s.sayOn, sayCls: s.sayAlt ? 'ba' : 'bb',
+      reading: s.reading, celebrate: s.celebrate,
+      actTitle: s.celebrate ? 'You read “' + w + '”!' : 'Tap each letter!',
+      gate: s.gate, gateQ: g.q, gateOpts: gateOpts, gateCls: s.gateShake ? 'shake' : '',
+      parent: s.parent, toast: s.toast, hasToast: !!s.toast,
+      popSun: pop('sun'), popBf: pop('bf'), popC0: pop('c0'), popC1: pop('c1'), popC2: pop('c2'),
+      popF0: pop('f0'), popF1: pop('f1'), popF2: pop('f2'), popF3: pop('f3'),
+      tapSun: tap('sun'), tapBf: tap('bf'), tapC0: tap('c0'), tapC1: tap('c1'), tapC2: tap('c2'),
+      tapF0: tap('f0'), tapF1: tap('f1'), tapF2: tap('f2'), tapF3: tap('f3'),
+      prev: () => this.step(-1), next: () => this.step(1), play: () => this.openRead(),
+      down: (e) => this.down(e), up: (e) => this.up(e),
+      tapPip: () => { this.mood('giggle', 1300); this.say('Hee hee! That tickles!', 1800); },
+      closeRead: () => this.closeRead(), nextWord: () => this.nextWord(),
+      openGate: () => this.setState({ gate: true, gateShake: false }),
+      closeGate: () => this.setState({ gate: false }),
+      closeParent: () => this.setState({ parent: false }),
+      buyTap: () => this.toast('Opens the store purchase sheet'),
+      infoTap: () => this.toast('Opens the parent info page'),
+      calmTap: () => this.setState({ calm: !calm })
+    };
+  }
+}
+
+</script>
+</body>
+</html>

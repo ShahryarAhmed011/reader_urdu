@@ -1,0 +1,78 @@
+{
+  "concept": "Puppet theatre",
+  "folder": "home/",
+  "files": [
+    {
+      "file": "NOTES.md",
+      "description": "Design notes and open questions"
+    },
+    {
+      "file": "dial.svg",
+      "description": "Level dial, 400x400"
+    },
+    {
+      "file": "dial_pointer.svg",
+      "description": "Dial pointer, 400x400, turns about (200,200), points right at rest"
+    },
+    {
+      "file": "home.json",
+      "description": "Animation and layout manifest"
+    },
+    {
+      "file": "home_background.svg",
+      "description": "Background, 2400x1080, opaque"
+    },
+    {
+      "file": "home_frame.svg",
+      "description": "Puppet theatre frame, 2400x1080, transparent window hole"
+    },
+    {
+      "file": "home_preview_phone.svg",
+      "description": "Review preview, phone 2400x1080"
+    },
+    {
+      "file": "home_preview_tablet.svg",
+      "description": "Review preview, tablet 1440x1080"
+    },
+    {
+      "file": "part_birds.svg",
+      "description": "Moving part (see home.json)"
+    },
+    {
+      "file": "part_cloud_a.svg",
+      "description": "Moving part (see home.json)"
+    },
+    {
+      "file": "part_cloud_b.svg",
+      "description": "Moving part (see home.json)"
+    },
+    {
+      "file": "part_crown_star.svg",
+      "description": "Moving part (see home.json)"
+    },
+    {
+      "file": "part_flag_left.svg",
+      "description": "Moving part (see home.json)"
+    },
+    {
+      "file": "part_flag_right.svg",
+      "description": "Moving part (see home.json)"
+    },
+    {
+      "file": "part_owl_eyes.svg",
+      "description": "Moving part (see home.json)"
+    },
+    {
+      "file": "part_penguin_wing.svg",
+      "description": "Moving part (see home.json)"
+    },
+    {
+      "file": "part_rabbit_peek.svg",
+      "description": "Moving part (see home.json)"
+    },
+    {
+      "file": "part_sun.svg",
+      "description": "Moving part (see home.json)"
+    }
+  ]
+}

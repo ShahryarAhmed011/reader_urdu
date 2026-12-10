@@ -1,0 +1,60 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-17T06:23:12Z"
+ },
+ "title": "Endless Reader home screen redesign",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1180,
+   "h": 820,
+   "title": "Home · tablet landscape",
+   "is_interactive": true
+  },
+  "Phone.dc.html": {
+   "x": 1260,
+   "y": 0,
+   "w": 844,
+   "h": 390,
+   "title": "Home · phone landscape",
+   "is_interactive": true
+  },
+  "Characters.dc.html": {
+   "x": 0,
+   "y": 940,
+   "w": 1180,
+   "h": 760,
+   "title": "Pip & word art"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Phone.dc.html",
+  "Characters.dc.html"
+ ],
+ "notes": {
+  "title": {
+   "x": 0,
+   "y": -300,
+   "text": "Home screen redesign: Word Meadow",
+   "kind": "title1",
+   "maxW": 2104
+  },
+  "howto": {
+   "x": 1260,
+   "y": 470,
+   "w": 520,
+   "size": "m",
+   "fill": "teal",
+   "text": "Press Play on an artboard to try it.\n• Swipe or use the arrows to browse words; tap a letter flag to jump.\n• Tap the big green button, then tap each letter to read the word.\n• Tap Pip, the sun, clouds, flowers or the butterfly.\n• Grown-ups button (top left): answer 6 × 3 = 18 to open the Reader Packs."
+  }
+ },
+ "designSystems": []
+}

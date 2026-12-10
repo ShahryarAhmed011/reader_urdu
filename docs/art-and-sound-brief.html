@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reader Art Brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbfaf6; --panel: #ffffff; --ink: #1f2a44; --soft: #4b5468; --line: #e4e0d6;
+    --accent: #2f7fb7; --green: #2fa35a; --amber: #f0a500; --red: #e2463a; --purple: #8e3fa8;
+    --chip: #f1ece2; --code: #f4f1ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #151a24; --panel: #1d2431; --ink: #eef1f6; --soft: #b3bccb; --line: #2e3748;
+      --chip: #2a3242; --code: #232b39;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #151a24; --panel: #1d2431; --ink: #eef1f6; --soft: #b3bccb; --line: #2e3748;
+    --chip: #2a3242; --code: #232b39;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 32px 16px 80px; }
+  h1, h2, h3 { font-family: Fredoka, -apple-system, sans-serif; line-height: 1.2; }
+  h1 { font-size: 40px; margin: 0 0 6px; }
+  h2 { font-size: 28px; margin: 48px 0 10px; padding-top: 12px; border-top: 2px solid var(--line); }
+  h3 { font-size: 20px; margin: 26px 0 8px; }
+  p { margin: 8px 0; }
+  .lead { color: var(--soft); font-size: 18px; max-width: 760px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 16px 0; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+  .card b { display: block; font-family: Fredoka, sans-serif; font-size: 18px; margin-bottom: 4px; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+    background: var(--chip); color: var(--soft); margin-right: 4px; vertical-align: 2px; }
+  .p1 { background: #fde3df; color: #a1271c; } .p2 { background: #fff1cc; color: #8a5a00; } .p3 { background: #e0f0ff; color: #1f5f8f; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .p1 { background:#4a2320; color:#ffb4aa; }
+    :root:not([data-theme="light"]) .p2 { background:#433413; color:#ffd77a; } :root:not([data-theme="light"]) .p3 { background:#1d3449; color:#a9d3ff; } }
+  :root[data-theme="dark"] .p1 { background:#4a2320; color:#ffb4aa; } :root[data-theme="dark"] .p2 { background:#433413; color:#ffd77a; } :root[data-theme="dark"] .p3 { background:#1d3449; color:#a9d3ff; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; background: var(--panel);
+    border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: block; overflow-x: auto; }
+  th, td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--line); }
+  th { background: var(--chip); font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--soft); white-space: nowrap; }
+  tr:last-child td { border-bottom: 0; }
+  td.word { font-family: Fredoka, sans-serif; font-size: 20px; font-weight: 700; white-space: nowrap; }
+  code, .file { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13.5px; background: var(--code);
+    padding: 1px 6px; border-radius: 6px; word-break: break-word; }
+  pre { background: var(--code); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px;
+    white-space: pre-wrap; font: 14px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
+  ul { padding-left: 22px; } li { margin: 4px 0; }
+  .swatches { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+  .sw { display: flex; align-items: center; gap: 8px; background: var(--panel); border: 1px solid var(--line);
+    border-radius: 10px; padding: 6px 10px; font-size: 13px; }
+  .sw i { width: 22px; height: 22px; border-radius: 6px; display: inline-block; }
+  .note { border-left: 4px solid var(--amber); background: var(--panel); padding: 10px 14px; border-radius: 0 10px 10px 0; margin: 14px 0; }
+  .rule { border-left: 4px solid var(--red); }
+  .toc { columns: 2; column-gap: 24px; } @media (max-width: 640px) { .toc { columns: 1; } h1 { font-size: 32px; } }
+  .toc a { color: var(--accent); text-decoration: none; } .toc a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Reader: art &amp; sound brief</h1>
+<p class="lead">Everything the app needs for its first release (MVP) to look and sound as good as the best children's reading apps: 30 words, each one turning into the thing it spells; animal characters with many faces and moves; celebrations; and the cheers, pops and music that go with them.</p>
+
+<div class="grid">
+  <div class="card"><b>30 words</b>A "word art" drawing for each word: the word itself, made of the thing it spells.</div>
+  <div class="card"><b>8 characters</b>Built from parts, with 8 faces and 10 moves each, so every animal moves in its own way.</div>
+  <div class="card"><b>Celebrations</b>Burst, stars, confetti, balloons, and a gift that opens when the app is unlocked.</div>
+  <div class="card"><b>Sounds &amp; music</b>Cheers, pops, hops, a voice for each animal, and calm music loops.</div>
+</div>
+
+<div class="toc card">
+  <a href="#about">1. About the app</a><br>
+  <a href="#style">2. Style guide</a><br>
+  <a href="#wordart">3. Word art (30 words)</a><br>
+  <a href="#characters">4. Characters: faces and moves</a><br>
+  <a href="#letters">5. Letter faces</a><br>
+  <a href="#celebrate">6. Celebration art</a><br>
+  <a href="#premium">7. Premium and shop art</a><br>
+  <a href="#sounds">8. Sounds and music</a><br>
+  <a href="#voice">9. Voice (optional)</a><br>
+  <a href="#extras">10. Extras that make it shine</a><br>
+  <a href="#prompts">11. Prompts to paste</a><br>
+  <a href="#delivery">12. Formats, names and delivery</a><br>
+  <a href="#order">13. Order of work</a>
+</div>
+
+<h2 id="about">1. About the app</h2>
+<p><b>Reader</b> teaches children aged 2 to 6 to read. A word appears, a parade of animals knocks its letters away, and the child drags each letter back into place, hearing its sound. When the word is complete, it is celebrated, then the child fills in a sentence with it.</p>
+<p>When a word is finished, a yellow puff bursts over it, and <b>under the puff the word turns into the thing it spells</b>: "cake" becomes cake letters with candles on top, "dog" grows floppy ears and a wagging tail. Stars rain down, a voice says "Great job!", and the word goes up to the top of the screen for its sentence. Most of what this brief asks for serves that moment.</p>
+<div class="note rule"><b>Original work only.</b> We admire Endless Reader's style. Use it as inspiration, but never copy, trace or closely imitate its characters, monsters, drawings or sounds. Everything must be new, and we must own it or hold a licence for commercial use in a paid app.</div>
+
+<h2 id="style">2. Style guide</h2>
+<ul>
+  <li><b>Look:</b> bright, flat, friendly vector art, like the current word pictures and the eight party-hat animals (see <span class="file">design/assets_preview.png</span>). Rounded shapes, no thin fiddly detail, readable at small sizes on a phone.</li>
+  <li><b>Shading:</b> flat shapes only. A lighter or darker shape for highlights and shadows is fine. No blur, glow filters, masks or photos.</li>
+  <li><b>Faces:</b> big eyes, simple mouths, rosy cheeks. Kind and funny, never scary.</li>
+  <li><b>Letters:</b> the app's letters use <b>Fredoka Bold</b> (free on Google Fonts). Word art must use exactly this font, so the drawing lines up with the letters the child has just placed.</li>
+  <li><b>Background:</b> the app's paper is warm off-white (#FBFAF6). Art goes on a transparent background.</li>
+</ul>
+<p>The app's colours (letters use these, in this order):</p>
+<div class="swatches">
+  <span class="sw"><i style="background:#E8452C"></i>Red #E8452C</span>
+  <span class="sw"><i style="background:#2B6FD6"></i>Blue #2B6FD6</span>
+  <span class="sw"><i style="background:#F0A500"></i>Amber #F0A500</span>
+  <span class="sw"><i style="background:#2E9E6B"></i>Green #2E9E6B</span>
+  <span class="sw"><i style="background:#7B3FA0"></i>Purple #7B3FA0</span>
+  <span class="sw"><i style="background:#B01479"></i>Magenta #B01479</span>
+  <span class="sw"><i style="background:#7CB342"></i>Lime #7CB342</span>
+  <span class="sw"><i style="background:#28346A"></i>Navy #28346A</span>
+  <span class="sw"><i style="background:#F7C531"></i>Star yellow #F7C531</span>
+  <span class="sw"><i style="background:#FBFAF6;border:1px solid #ccc"></i>Paper #FBFAF6</span>
+</div>
+
+<h2 id="wordart">3. Word art: the word becomes the thing <span class="tag p1">Must have</span></h2>
+<p>One drawing per word: <b>the word itself</b>, in lowercase, with every letter <b>made of the thing it spells</b>, and decorations on and around the letters. This is the heart of the celebration.</p>
+<h3>How to make each one</h3>
+<ol>
+  <li>Type the word in <b>Fredoka Bold, 300 px</b>, lowercase. Leave a gap of <b>15 px</b> between letters (that's how the app spaces them). Thin letters (i, j, l, t, f) take up at least <b>135 px</b> each in the app, centred in that space, so give them that room too.</li>
+  <li>Make the artboard as wide as the word, plus 40 px each side. Make it <b>480 px</b> tall: 180 px of space above the letters for decorations (candles, ears, leaves), then the 300 px line of letters.</li>
+  <li>Draw the letter art <b>exactly over those letter shapes</b>: same outline, same size, same place. The child must still read the word easily. Then delete the typed text.</li>
+  <li>Add decorations above and around the letters. Small things may poke out at the sides, but stay inside the artboard.</li>
+  <li>Put the parts that should move (flames, tails, steam, bubbles) in a group with <code>id="mover"</code>. The app will make that group wiggle, the way the current scenes already work.</li>
+  <li>Export as SVG, to <span class="file">words/&lt;word&gt;/word.svg</span>. Also send a PNG preview at 2×.</li>
+</ol>
+<h3>The 30 MVP words, with an idea for each</h3>
+<p>These are only starting ideas. Better ones are welcome, as long as the word stays easy to read.</p>
+<table>
+<thead><tr><th>Word</th><th>Letters made of…</th><th>Decorations</th><th>Moves (<code>mover</code>)</th></tr></thead>
+<tbody>
+<tr><td class="word">cat</td><td>Orange tabby fur with stripes</td><td>Pointy ears on the c, whiskers</td><td>Tail curling from the t</td></tr>
+<tr><td class="word">dog</td><td>Golden fur, red collar band across the middle</td><td>Floppy ears on the d, a name tag</td><td>Wagging tail on the g</td></tr>
+<tr><td class="word">sun</td><td>Warm yellow-orange glow</td><td>Rays around the word, a smiley face in the u</td><td>Rays turning slowly</td></tr>
+<tr><td class="word">hat</td><td>Striped party-hat fabric</td><td>Pompoms on the h and t</td><td>Bouncing pompoms</td></tr>
+<tr><td class="word">bed</td><td>Patchwork quilt</td><td>Pillow on the b, teddy peeking</td><td>Floating "z z z" shapes (drawn, no font)</td></tr>
+<tr><td class="word">box</td><td>Cardboard with a tape stripe</td><td>Flaps open on top, a surprise peeking out</td><td>Flaps flapping</td></tr>
+<tr><td class="word">cup</td><td>Shiny ceramic, a coloured band</td><td>Handle on the p</td><td>Steam curls rising</td></tr>
+<tr><td class="word">bus</td><td>Yellow bus with a band of windows</td><td>Wheels under the b and s, headlight</td><td>Turning wheels</td></tr>
+<tr><td class="word">pig</td><td>Pink, with soft spots</td><td>Ears on top, snout in the o-shape of the g</td><td>Curly tail</td></tr>
+<tr><td class="word">hen</td><td>White and brown feathers</td><td>Red comb on the h, a chick by the n</td><td>Chick hopping</td></tr>
+<tr><td class="word">ball</td><td>Red and white beach-ball stripes, a shine</td><td>A small ball on each l</td><td>Balls bouncing</td></tr>
+<tr><td class="word">cake</td><td>Sponge layers, cream band, icing drips on top</td><td>A candle on every letter</td><td>Flickering flames</td></tr>
+<tr><td class="word">fish</td><td>Blue scales</td><td>Fin on the f, tail fin from the h</td><td>Bubbles rising</td></tr>
+<tr><td class="word">kite</td><td>Diamond kite fabric</td><td>String from the k, bow tail from the e</td><td>Bow tail fluttering</td></tr>
+<tr><td class="word">moon</td><td>Pale silver-yellow with craters</td><td>Small stars, a sleepy cap on the m</td><td>Twinkling stars</td></tr>
+<tr><td class="word">frog</td><td>Green with spots, pale belly band</td><td>Big eyes on top of the o</td><td>Blinking eyes, tongue flick</td></tr>
+<tr><td class="word">duck</td><td>Yellow feathers</td><td>Orange beak on the d, water splash below</td><td>Splash drops</td></tr>
+<tr><td class="word">star</td><td>Gold, glowing</td><td>Sparkles at the tips</td><td>Twinkling sparkles</td></tr>
+<tr><td class="word">tree</td><td>Leafy canopy on top, bark below</td><td>Apples, a bird on the t</td><td>Leaves swaying</td></tr>
+<tr><td class="word">book</td><td>Open pages (two-tone stripes)</td><td>Ribbon bookmark on the k</td><td>A page turning</td></tr>
+<tr><td class="word">happy</td><td>Rainbow colours, each letter a different one</td><td>Smiley faces in the a and p's</td><td>Confetti falling</td></tr>
+<tr><td class="word">water</td><td>Clear blue water with wavy lines</td><td>Droplets, a wave over the top</td><td>Dripping drops</td></tr>
+<tr><td class="word">green</td><td>Made of leaves and grass</td><td>Sprouts growing on top</td><td>Sprouts waving</td></tr>
+<tr><td class="word">funny</td><td>Clown polka dots</td><td>Red noses on the u and n's, a tiny party hat</td><td>Bouncing noses</td></tr>
+<tr><td class="word">yellow</td><td>Sunny yellow, lemon texture</td><td>A duckling on the w</td><td>Duckling hopping</td></tr>
+<tr><td class="word">garden</td><td>Soil at the bottom</td><td>Flowers growing from the letters</td><td>Flowers swaying</td></tr>
+<tr><td class="word">animal</td><td>A different animal print on each letter (zebra, leopard, giraffe…)</td><td>Little ears on top</td><td>Ears twitching</td></tr>
+<tr><td class="word">school</td><td>Red brick</td><td>A bell on top of the h, a pencil</td><td>Bell ringing</td></tr>
+<tr><td class="word">light</td><td>Glowing warm yellow</td><td>The i as a light bulb, rays</td><td>Glow pulsing</td></tr>
+<tr><td class="word">sleep</td><td>Soft night blue with stars</td><td>Nightcap on the s, "z z z" shapes</td><td>Floating z's</td></tr>
+</tbody>
+</table>
+<div class="note"><b>Product note:</b> with these 30, children aged 2 to 5 have enough words, but age 6 only plays words of 5 letters or more, and there are 10 of those. All 10 are free, so a 6-year-old has nothing to unlock. Add 5 to 10 more long words (for example: friend, little, mother, father, rain…) or change which words are free for that age.</div>
+<h3>Also for each word <span class="tag p3">Nice to have</span></h3>
+<p>Every word already has a card picture (<span class="file">card.svg</span>, 400×400), a picture (<span class="file">picture.svg</span>, 800×500) and a sentence scene (<span class="file">scene.svg</span>, 1600×600, with a moving <code>mover</code> group). If budget allows, redraw them for the 30 MVP words in the same polished style as the word art, so everything matches. Keep the same sizes and names.</p>
+
+<h2 id="characters">4. Characters: different faces and moves <span class="tag p1">Must have</span></h2>
+<p>The eight party-hat animals (bear, elephant, fox, owl, penguin, rabbit, snail, turtle) run across the screen, cheer, and peek in from the corner. Today each has one face and a few still poses. For them to come alive, each one needs <b>many faces</b> and <b>its own way of moving</b>.</p>
+<h3>Built from parts (one file per animal, 400×400 SVG)</h3>
+<p>Each part in its own group, with these exact ids, so the app can move and swap them:</p>
+<p><code>body</code> <code>head</code> <code>hat</code> <code>ear_left</code> <code>ear_right</code> <code>eye_left</code> <code>eye_right</code> <code>brows</code> <code>mouth</code> <code>cheeks</code> <code>arm_left</code> <code>arm_right</code> <code>leg_left</code> <code>leg_right</code> <code>tail</code> (as fits the animal). For each part, mark its pivot point (shoulder, neck, tail base) with a small circle named <code>pivot_&lt;part&gt;</code>.</p>
+<h3>8 faces for each animal (eyes + mouth + brows, as swap-in parts)</h3>
+<table>
+<thead><tr><th>Face</th><th>Used when</th></tr></thead>
+<tbody>
+<tr><td><b>Happy</b> (default)</td><td>Waiting, playing</td></tr>
+<tr><td><b>Big laugh</b> (eyes closed ^ ^, open mouth)</td><td>A word is finished, the child taps it</td></tr>
+<tr><td><b>Wow</b> (wide eyes, round "o" mouth)</td><td>A letter is picked up, the puff bursts</td></tr>
+<tr><td><b>Wink</b></td><td>Peeking in from the corner</td></tr>
+<tr><td><b>Blink</b> (eyes closed)</td><td>Every few seconds, so they feel alive</td></tr>
+<tr><td><b>Oops</b> (worried brows, wobbly mouth)</td><td>A letter is dropped in the wrong place (gentle, never sad)</td></tr>
+<tr><td><b>Sleepy</b> (half-closed eyes)</td><td>No touch for a while</td></tr>
+<tr><td><b>Talking</b> (3 mouth shapes: a, o, ee)</td><td>When the animal "says" something</td></tr>
+</tbody>
+</table>
+<h3>Moves for each animal</h3>
+<p>Already done: still, cheer, run1/run2. New: <b>idle</b> (breathing), <b>wave</b>, <b>jump</b>, <b>dance</b>, <b>peek</b> (head and paws over the bottom edge), <b>sit</b>, <b>clap</b>, <b>oops</b>, <b>sleep</b>, and one <b>signature move</b> that only that animal does:</p>
+<table>
+<thead><tr><th>Animal</th><th>Personality</th><th>Signature move</th></tr></thead>
+<tbody>
+<tr><td><b>Bear</b></td><td>Warm, a big hugger</td><td>Big bear hug, then a belly drum</td></tr>
+<tr><td><b>Elephant</b></td><td>Gentle, proud</td><td>Trumpets with its trunk raised high</td></tr>
+<tr><td><b>Fox</b></td><td>Clever, cheeky</td><td>Spins chasing its own tail</td></tr>
+<tr><td><b>Owl</b></td><td>Wise, calm</td><td>Turns its head all the way round, slow blink</td></tr>
+<tr><td><b>Penguin</b></td><td>Clumsy, funny</td><td>Waddles, slips and slides on its belly</td></tr>
+<tr><td><b>Rabbit</b></td><td>Bouncy, fast</td><td>Three quick hops, ears flopping</td></tr>
+<tr><td><b>Snail</b></td><td>Slow, kind</td><td>Slow wave, then a shell spin</td></tr>
+<tr><td><b>Turtle</b></td><td>Shy, sweet</td><td>Hides in its shell, then pops out with a grin</td></tr>
+</tbody>
+</table>
+<p>For each move, also send a short animation reference (GIF or MP4, a few seconds) showing the timing. The app will rebuild the move from the parts. If the animator prefers, the moves can be delivered as <b>Rive</b> (.riv) files with a state machine (idle, wave, jump, cheer, laugh, oops) instead. Tell us first: that needs a small change in the app.</p>
+
+<h2 id="letters">5. Letter faces <span class="tag p2">Should have</span></h2>
+<p>A letter shows a face (eyes and mouth) while the child drags it. There is one face set today (<span class="file">faces/</span>, 200×200: eyes open, half, closed, left, right; mouth small, big, closed). For variety, add <b>3 more face styles</b> (for example googly, cheeky, shy), each with the same parts on the same 200×200 canvas, placed the same way. Add reactions to each style:</p>
+<ul>
+  <li><b>Picked up:</b> surprised, wide eyes.</li>
+  <li><b>Talking while dragged:</b> mouth shapes for "a", "o" and closed.</li>
+  <li><b>Placed correctly:</b> happy closed eyes, big smile.</li>
+  <li><b>Dropped in the wrong place:</b> dizzy eyes (spirals), a wobbly mouth.</li>
+  <li><b>Waiting:</b> a blink and a look around.</li>
+</ul>
+
+<h2 id="celebrate">6. Celebration art <span class="tag p1">Must have</span></h2>
+<table>
+<thead><tr><th>Piece</th><th>What</th><th>File</th></tr></thead>
+<tbody>
+<tr><td><b>Puff</b></td><td>The pale yellow "poof" that bursts over a finished word: a soft, crumpled-paper star shape in 3 layers (dark, mid, light yellow), 3 frames (small, full, bursting).</td><td><span class="file">fx/puff_1.svg … puff_3.svg</span> 400×400</td></tr>
+<tr><td><b>Stars</b></td><td>5 star shapes in 3 soft yellows, with a light edge, for the star shower.</td><td><span class="file">fx/star_1.svg … star_5.svg</span> 120×120</td></tr>
+<tr><td><b>Sparkles</b></td><td>3 small twinkle shapes.</td><td><span class="file">fx/sparkle_1.svg …</span> 120×120</td></tr>
+<tr><td><b>Confetti</b></td><td>12 small confetti pieces (strips, circles, curls) in the app colours, for finished sentences.</td><td><span class="file">fx/confetti_01.svg …</span> 80×80</td></tr>
+<tr><td><b>Balloons</b></td><td>4 balloons in different colours, with the string as a <code>mover</code>, floating up at the end of a sentence.</td><td><span class="file">fx/balloon_1.svg …</span> 200×400</td></tr>
+<tr><td><b>Banner</b></td><td>A ribbon banner with no text (the app writes "Hooray!" or "Great job!" on it).</td><td><span class="file">fx/banner.svg</span> 800×240</td></tr>
+<tr><td><b>Sticker</b></td><td>A shiny "done" sticker for finished cards, to replace the plain star: a smiling star badge.</td><td><span class="file">fx/sticker_done.svg</span> 160×160</td></tr>
+</tbody>
+</table>
+
+<h2 id="premium">7. Premium and shop art <span class="tag p2">Should have</span></h2>
+<ul>
+  <li><b>Premium emblem</b> for the "Get Premium" card: a treasure chest with stars spilling out (closed and open versions). <span class="file">premium/chest_closed.svg</span>, <span class="file">chest_open.svg</span>, 400×400.</li>
+  <li><b>Sleeping padlock</b> for locked words: a cute padlock character with closed eyes and "z z z" shapes; plus an awake, happy version for the moment it unlocks. <span class="file">premium/lock_sleeping.svg</span>, <span class="file">lock_awake.svg</span>, 160×160.</li>
+  <li><b>Unlock celebration:</b> a gift box in 3 frames (closed, lid popping, open with stars bursting out). <span class="file">premium/gift_1.svg … gift_3.svg</span>, 600×600.</li>
+</ul>
+
+<h2 id="sounds">8. Sounds and music</h2>
+<p>All sounds must be <b>original or licensed for commercial use in a paid app</b>, never taken from another app. They should be happy, soft and never startling: children often play with headphones on.</p>
+<table>
+<thead><tr><th>Sound</th><th>Description</th><th>Length</th><th>File</th><th>Priority</th></tr></thead>
+<tbody>
+<tr><td><b>Word cheer</b></td><td>A small group of children cheering "Yaaay!", with a little giggle at the end</td><td>2–2.5 s</td><td><span class="file">sfx/word_cheer.wav</span></td><td><span class="tag p1">Must</span></td></tr>
+<tr><td><b>Sentence cheer</b></td><td>A bigger cheer ("Hooray!") over a short, bright fanfare (glockenspiel and horns)</td><td>3–4 s</td><td><span class="file">sfx/sentence_cheer.wav</span></td><td><span class="tag p1">Must</span></td></tr>
+<tr><td><b>Puff</b></td><td>A soft, fluffy "poof" as the yellow puff bursts</td><td>0.3–0.5 s</td><td><span class="file">sfx/puff.wav</span></td><td><span class="tag p1">Must</span></td></tr>
+<tr><td><b>Star shower</b></td><td>A cascade of twinkles that fades away</td><td>2 s</td><td><span class="file">sfx/star_shower.wav</span></td><td><span class="tag p1">Must</span></td></tr>
+<tr><td><b>Letter hop</b></td><td>A short, rubbery "boing", in 4 rising pitches (one per letter as they hop)</td><td>0.2 s each</td><td><span class="file">sfx/hop_1.wav … hop_4.wav</span></td><td><span class="tag p1">Must</span></td></tr>
+<tr><td><b>Wrong drop</b></td><td>A gentle, funny "bonk" or "nuh-uh" that says "try again" (not sad, not a buzzer)</td><td>0.4 s</td><td><span class="file">sfx/oops.wav</span></td><td><span class="tag p1">Must</span></td></tr>
+<tr><td><b>Unlock fanfare</b></td><td>A "ta-da!" with a cheer, for when the app is unlocked</td><td>3 s</td><td><span class="file">sfx/unlock_fanfare.wav</span></td><td><span class="tag p1">Must</span></td></tr>
+<tr><td><b>Word goes up</b></td><td>A light, rising whoosh as the word moves to the top</td><td>0.5 s</td><td><span class="file">sfx/rise.wav</span></td><td><span class="tag p2">Should</span></td></tr>
+<tr><td><b>Character jump / land</b></td><td>A springy jump and a soft landing thump</td><td>0.3 s each</td><td><span class="file">sfx/jump.wav</span>, <span class="file">land.wav</span></td><td><span class="tag p2">Should</span></td></tr>
+<tr><td><b>Premium shimmer</b></td><td>A magical shimmer when the Get Premium card comes to the middle</td><td>1 s</td><td><span class="file">sfx/premium.wav</span></td><td><span class="tag p2">Should</span></td></tr>
+<tr><td><b>Animal voices</b></td><td>For each of the 8 animals, 5 short wordless sounds in its own voice (bear low and warm, snail slow, rabbit quick and high): <i>yay</i>, <i>giggle</i>, <i>wow</i>, <i>oops</i>, <i>hmm?</i></td><td>0.5–1.5 s</td><td><span class="file">voices/&lt;animal&gt;_yay.wav</span> … (40 files)</td><td><span class="tag p2">Should</span></td></tr>
+<tr><td><b>Home music</b></td><td>Calm, happy loop for the home screen: ukulele, glockenspiel, soft claps, about 95 BPM; must loop seamlessly</td><td>60–90 s</td><td><span class="file">music/home_loop.wav</span></td><td><span class="tag p2">Should</span></td></tr>
+<tr><td><b>Play music</b></td><td>A very soft, slow background bed for the puzzles (never covering the voice)</td><td>60–90 s</td><td><span class="file">music/play_loop.wav</span></td><td><span class="tag p3">Nice</span></td></tr>
+<tr><td><b>Menu sounds</b></td><td>Refresh the taps, swipe ticks, pick-up, drop and snap in the same style: soft wooden and marimba sounds</td><td>0.1–0.3 s</td><td><span class="file">sfx/tap.wav</span>, <span class="file">tick.wav</span>, <span class="file">pickup.wav</span>, <span class="file">drop.wav</span>, <span class="file">snap.wav</span></td><td><span class="tag p3">Nice</span></td></tr>
+</tbody>
+</table>
+
+<h2 id="voice">9. Voice <span class="tag p3">Optional</span></h2>
+<p>The app speaks with a generated studio voice. A real voice actor (warm, clear, American English, friendly with children) would make it sound much better. If one is booked, they record, in one session:</p>
+<ul>
+  <li><b>Praise</b> (said after every word and sentence; more lines give more variety): "Great job!", "You did it!", "Well done!", "Amazing!", "Super reader!", "Hooray!", "Wow!", "Fantastic!", "You're a star!", "Way to go!", "Brilliant!", "Yes!"</li>
+  <li><b>Premium line:</b> "Get premium! Unlock every word, sentence and number. One time payment."</li>
+  <li><b>Instructions</b>, letter names A–Z, the 30 words, their sentences, and numbers. The full list with file names is in <span class="file">design/content/voice_files.csv</span>.</li>
+  <li><b>Letter sounds as little performances</b> (each sound played with for 4–6 seconds, high and silly, for while a letter is dragged). A separate brief for this already exists.</li>
+</ul>
+
+<h2 id="extras">10. Extras that make it shine <span class="tag p3">Nice to have</span></h2>
+<ul>
+  <li><b>Pip</b>, the reading buddy on the home screen: 4 more faces (laugh, wow, wink, sleepy) and a dance move, in the same parts as now (<span class="file">meadow/pip_*.svg</span>).</li>
+  <li><b>Home meadow</b>: a few small moving extras (a bee, a ladybird, a hopping bird) in the same flat style.</li>
+  <li><b>Intro video</b>: the opening animation still uses old monster art. Redo it with the eight animals and the new word art.</li>
+  <li><b>Store art</b>: a feature graphic (1024×500) and 6 screenshot frames, showing the word art and the animals.</li>
+  <li><b>App icon</b> refresh in the new polished style (1024×1024).</li>
+</ul>
+
+<h2 id="prompts">11. Prompts to paste</h2>
+<p>For an illustrator, or for an AI image tool to make first drafts. AI tools give flat pictures, not layered SVG, so an illustrator must still redraw the final art as clean vectors with the group ids above.</p>
+<h3>Word art</h3>
+<pre>The lowercase word "cake" in chunky, rounded letters (font: Fredoka Bold), each letter made of cake: soft sponge layers with a cream band across the middle, pink icing dripping over the tops, and a striped birthday candle with a flame standing on every letter. Flat vector illustration for a preschool reading app, bright cheerful colours, simple rounded shapes, no outlines, no gradients or blur, transparent background, centred, the word easy to read. Original style, not copying any existing app.</pre>
+<p>For the other words, change the word and the "made of / decorations" part using the table in section 3.</p>
+<h3>Character face sheet</h3>
+<pre>Character sheet for a friendly cartoon bear wearing a small party hat, for a preschool reading app. Same pose, 8 faces in a grid: happy, big laugh with eyes closed, wow with wide eyes and round mouth, wink, blink, oops with worried brows, sleepy, talking. Flat vector style, bright warm colours, rounded shapes, big eyes, rosy cheeks, kind and funny, never scary. Transparent background. Original design.</pre>
+<h3>Character move sheet</h3>
+<pre>Animation pose sheet for a friendly cartoon penguin in a party hat, for a preschool app: idle, wave, jump, dance, peek over an edge, sit, clap, oops, sleep, and a signature move: waddling then sliding on its belly. Flat vector, consistent proportions in every pose, each body part clearly separate (head, body, flippers, feet), transparent background. Original design.</pre>
+<h3>Celebration puff</h3>
+<pre>A soft, fluffy burst shape like a crumpled paper star, in three layered pale yellows (darker outside, lighter inside), slightly irregular points, flat vector, transparent background, for a children's app celebration. Three versions: small, full, bursting apart into little stars.</pre>
+<h3>Sounds (for a sound designer or an AI sound tool)</h3>
+<pre>Word cheer: a small group of happy young children cheering "Yaaay!" together with a little giggle at the end, bright and close, no music, 2 seconds, dry, no reverb.
+Sentence cheer: a bigger group of children cheering "Hooray!" over a short bright fanfare of glockenspiel and soft horns, joyful, 3.5 seconds.
+Puff: a soft fluffy "poof", like a cloud popping, gentle, 0.4 seconds.
+Star shower: a cascade of tiny magical twinkles that slowly fades away, 2 seconds.
+Letter hop: a short rubbery cartoon "boing", playful, 0.2 seconds; make 4 versions rising in pitch.
+Oops: a gentle, funny cartoon "bonk" that says "try again", not sad, not a buzzer, 0.4 seconds.
+Unlock fanfare: a magical "ta-da!" with chimes and a happy children's cheer, 3 seconds.
+Home music: calm, happy loop for a preschool app, ukulele, glockenspiel and soft claps, 95 BPM, loops seamlessly, 75 seconds, no vocals.</pre>
+
+<h2 id="delivery">12. Formats, names and delivery</h2>
+<h3>Art</h3>
+<ul>
+  <li><b>SVG</b>, flat shapes only: no filters, blur, masks, embedded images or live text (turn text into shapes). Plain colours in hex. Transparent background. The sizes given above (as the <code>viewBox</code>).</li>
+  <li>Moving parts as groups with the exact ids given (<code>mover</code>, <code>head</code>, <code>eye_left</code>…).</li>
+  <li>A PNG preview at 2× of every file, plus one overview sheet per section.</li>
+  <li>The working files (Illustrator, Figma or Affinity) too, so changes can be made later.</li>
+</ul>
+<h3>Sound</h3>
+<ul>
+  <li><b>WAV</b>, 48 kHz, 24-bit (or 44.1 kHz, 16-bit). Mono for sounds and voices; stereo for music.</li>
+  <li>Loudness: sounds and voices about −16 LUFS, peaks no higher than −1 dBTP; music about −20 LUFS.</li>
+  <li>Trimmed: the sound starts within 10 ms; no long silent tails. Dry (no added reverb) for voices.</li>
+  <li>Music loops cut so they repeat with no click or gap.</li>
+</ul>
+<h3>Folder layout</h3>
+<pre>delivery/
+  words/cake/word.svg          (+ word@2x.png)      … one folder per word
+  characters/bear/bear_parts.svg  faces/*.svg  moves/*.gif
+  faces/style2/*.svg …
+  fx/puff_1.svg … star_*.svg  confetti_*.svg  balloon_*.svg  banner.svg  sticker_done.svg
+  premium/chest_*.svg  lock_*.svg  gift_*.svg
+  sfx/*.wav   voices/*.wav   music/*.wav
+  LICENSE.txt   (states that all of it is original and the rights are transferred or licensed for commercial use)</pre>
+
+<h2 id="order">13. Order of work</h2>
+<ol>
+  <li><b>Test batch</b> (to agree on the style before doing everything): word art for <b>cake, dog, ball, sun, fish</b>; the puff and stars; one animal (the bear) with its 8 faces and 3 moves; the word cheer, puff, star shower and hop sounds.</li>
+  <li><b>MVP</b>: word art for the other 25 words; the 7 remaining animals; all the "Must have" sounds; the unlock fanfare.</li>
+  <li><b>Polish</b>: letter faces, premium and shop art, animal voices, music, confetti and balloons.</li>
+  <li><b>Extras</b>: refreshed cards and scenes, Pip, meadow extras, intro video, store art, icon.</li>
+</ol>
+<p>Send the test batch first. We'll put it in the app and send back screen recordings before the rest is drawn.</p>
+
+</main>
+</body>
+</html>

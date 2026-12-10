@@ -1,0 +1,154 @@
+{
+  "canvas": [
+    2400,
+    1080
+  ],
+  "window": [
+    700,
+    290,
+    1000,
+    540
+  ],
+  "parts": [
+    {
+      "file": "part_sun.svg",
+      "x": 2150,
+      "y": 104,
+      "layer": "behind",
+      "pivot": [
+        120,
+        120
+      ],
+      "motion": "spin",
+      "amount": 4,
+      "period": 90,
+      "delay": 0
+    },
+    {
+      "file": "part_cloud_a.svg",
+      "x": 180,
+      "y": 116,
+      "layer": "behind",
+      "pivot": [
+        130,
+        54
+      ],
+      "motion": "drift",
+      "amount": 10,
+      "period": 240,
+      "delay": 0
+    },
+    {
+      "file": "part_cloud_b.svg",
+      "x": 1500,
+      "y": 170,
+      "layer": "behind",
+      "pivot": [
+        95,
+        40
+      ],
+      "motion": "drift",
+      "amount": 6,
+      "period": 400,
+      "delay": 4
+    },
+    {
+      "file": "part_birds.svg",
+      "x": 900,
+      "y": 128,
+      "layer": "behind",
+      "pivot": [
+        65,
+        28
+      ],
+      "motion": "drift",
+      "amount": 16,
+      "period": 150,
+      "delay": 9
+    },
+    {
+      "file": "part_owl_eyes.svg",
+      "x": 225,
+      "y": 414,
+      "layer": "behind",
+      "pivot": [
+        40,
+        20
+      ],
+      "motion": "blink",
+      "amount": 0,
+      "period": 4.5,
+      "delay": 1.2
+    },
+    {
+      "file": "part_penguin_wing.svg",
+      "x": 2320,
+      "y": 612,
+      "layer": "behind",
+      "pivot": [
+        16,
+        82
+      ],
+      "motion": "sway",
+      "amount": 16,
+      "period": 2.4,
+      "delay": 0.6
+    },
+    {
+      "file": "part_rabbit_peek.svg",
+      "x": 478,
+      "y": 922,
+      "layer": "behind",
+      "pivot": [
+        57,
+        90
+      ],
+      "motion": "peek",
+      "amount": 200,
+      "period": 11,
+      "delay": 3
+    },
+    {
+      "file": "part_flag_left.svg",
+      "x": 638,
+      "y": 112,
+      "layer": "front",
+      "pivot": [
+        0,
+        23
+      ],
+      "motion": "sway",
+      "amount": 8,
+      "period": 2.6,
+      "delay": 0.2
+    },
+    {
+      "file": "part_flag_right.svg",
+      "x": 1766,
+      "y": 112,
+      "layer": "front",
+      "pivot": [
+        0,
+        23
+      ],
+      "motion": "sway",
+      "amount": 8,
+      "period": 3.0,
+      "delay": 1.1
+    },
+    {
+      "file": "part_crown_star.svg",
+      "x": 1158,
+      "y": 146,
+      "layer": "front",
+      "pivot": [
+        42,
+        44
+      ],
+      "motion": "pulse",
+      "amount": 5,
+      "period": 3.2,
+      "delay": 0.5
+    }
+  ]
+}

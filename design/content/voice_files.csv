@@ -1,0 +1,830 @@
+folder,file,say,notes
+assets/voice,ball.mp3,ball,word
+assets/voice,cake.mp3,cake,word
+assets/voice,dog.mp3,dog,word
+assets/voice,eat.mp3,eat,word
+assets/voice,fish.mp3,fish,word
+assets/voice,sun.mp3,sun,word
+assets/voice,jump.mp3,jump,word
+assets/voice,kite.mp3,kite,word
+assets/voice,moon.mp3,moon,word
+assets/voice,big.mp3,big,word
+assets/voice,red.mp3,red,word
+assets/voice,run.mp3,run,word
+assets/voice,play.mp3,play,word
+assets/voice,look.mp3,look,word
+assets/voice,cat.mp3,cat,word
+assets/voice,hat.mp3,hat,word
+assets/voice,bed.mp3,bed,word
+assets/voice,box.mp3,box,word
+assets/voice,cup.mp3,cup,word
+assets/voice,bus.mp3,bus,word
+assets/voice,pig.mp3,pig,word
+assets/voice,hen.mp3,hen,word
+assets/voice,tree.mp3,tree,word
+assets/voice,book.mp3,book,word
+assets/voice,milk.mp3,milk,word
+assets/voice,frog.mp3,frog,word
+assets/voice,duck.mp3,duck,word
+assets/voice,star.mp3,star,word
+assets/voice,rain.mp3,rain,word
+assets/voice,bird.mp3,bird,word
+assets/voice,happy.mp3,happy,word
+assets/voice,friend.mp3,friend,word
+assets/voice,because.mp3,because,word
+assets/voice,little.mp3,little,word
+assets/voice,water.mp3,water,word
+assets/voice,green.mp3,green,word
+assets/voice,yellow.mp3,yellow,word
+assets/voice,funny.mp3,funny,word
+assets/voice,under.mp3,under,word
+assets/voice,again.mp3,again,word
+assets/voice,school.mp3,school,word
+assets/voice,mother.mp3,mother,word
+assets/voice,father.mp3,father,word
+assets/voice,always.mp3,always,word
+assets/voice,animal.mp3,animal,word
+assets/voice,garden.mp3,garden,word
+assets/voice,open.mp3,open,word
+assets/voice,sleep.mp3,sleep,word
+assets/voice,laugh.mp3,laugh,word
+assets/voice,round.mp3,round,word
+assets/voice,people.mp3,people,word
+assets/voice,family.mp3,family,word
+assets/voice,every.mp3,every,word
+assets/voice,around.mp3,around,word
+assets/voice,better.mp3,better,word
+assets/voice,light.mp3,light,word
+assets/voice,night.mp3,night,word
+assets/voice,thank.mp3,thank,word
+assets/voice,together.mp3,together,word
+assets/voice,write.mp3,write,word
+assets/voice,ant.mp3,ant,word
+assets/voice,bag.mp3,bag,word
+assets/voice,bug.mp3,bug,word
+assets/voice,fox.mp3,fox,word
+assets/voice,jet.mp3,jet,word
+assets/voice,map.mp3,map,word
+assets/voice,jam.mp3,jam,word
+assets/voice,pen.mp3,pen,word
+assets/voice,van.mp3,van,word
+assets/voice,web.mp3,web,word
+assets/voice,nut.mp3,nut,word
+assets/voice,egg.mp3,egg,word
+assets/voice,bee.mp3,bee,word
+assets/voice,car.mp3,car,word
+assets/voice,cow.mp3,cow,word
+assets/voice,owl.mp3,owl,word
+assets/voice,bell.mp3,bell,word
+assets/voice,boat.mp3,boat,word
+assets/voice,goat.mp3,goat,word
+assets/voice,ship.mp3,ship,word
+assets/voice,sock.mp3,sock,word
+assets/voice,leaf.mp3,leaf,word
+assets/voice,snow.mp3,snow,word
+assets/voice,bike.mp3,bike,word
+assets/voice,crab.mp3,crab,word
+assets/voice,drum.mp3,drum,word
+assets/voice,gift.mp3,gift,word
+assets/voice,hand.mp3,hand,word
+assets/voice,lamp.mp3,lamp,word
+assets/voice,nest.mp3,nest,word
+assets/voice,tent.mp3,tent,word
+assets/voice,apple.mp3,apple,word
+assets/voice,bread.mp3,bread,word
+assets/voice,clock.mp3,clock,word
+assets/voice,cloud.mp3,cloud,word
+assets/voice,house.mp3,house,word
+assets/voice,mouse.mp3,mouse,word
+assets/voice,plant.mp3,plant,word
+assets/voice,sheep.mp3,sheep,word
+assets/voice,snake.mp3,snake,word
+assets/voice,train.mp3,train,word
+assets/voice,truck.mp3,truck,word
+assets/voice,tiger.mp3,tiger,word
+assets/voice,zebra.mp3,zebra,word
+assets/voice,rabbit.mp3,rabbit,word
+assets/voice,monkey.mp3,monkey,word
+assets/voice,rocket.mp3,rocket,word
+assets/voice,flower.mp3,flower,word
+assets/voice,turtle.mp3,turtle,word
+assets/voice,carrot.mp3,carrot,word
+assets/voice,rainbow.mp3,rainbow,word
+assets/voice,picnic.mp3,picnic,word
+assets/voice,birthday.mp3,birthday,word
+assets/voice,banana.mp3,banana,word
+assets/voice,window.mp3,window,word
+assets/voice,giraffe.mp3,giraffe,word
+assets/voice,can.mp3,can,word used in a sentence
+assets/voice,like.mp3,like,word used in a sentence
+assets/voice,up.mp3,up,word used in a sentence
+assets/voice,sky.mp3,sky,word used in a sentence
+assets/voice,you.mp3,you,word used in a sentence
+assets/voice,over.mp3,over,word used in a sentence
+assets/voice,out.mp3,out,word used in a sentence
+assets/voice,bear.mp3,bear,word used in a sentence
+assets/voice,she.mp3,she,word used in a sentence
+assets/voice,park.mp3,park,word used in a sentence
+assets/voice,back.mp3,back,word used in a sentence
+assets/voice,come.mp3,come,word used in a sentence
+assets/voice,game.mp3,game,word used in a sentence
+assets/voice,naps.mp3,naps,word used in a sentence
+assets/voice,soft.mp3,soft,word used in a sentence
+assets/voice,off.mp3,off,word used in a sentence
+assets/voice,wind.mp3,wind,word used in a sentence
+assets/voice,go.mp3,go,word used in a sentence
+assets/voice,dark.mp3,dark,word used in a sentence
+assets/voice,what.mp3,what,word used in a sentence
+assets/voice,blue.mp3,blue,word used in a sentence
+assets/voice,full.mp3,full,word used in a sentence
+assets/voice,stops.mp3,stops,word used in a sentence
+assets/voice,pink.mp3,pink,word used in a sentence
+assets/voice,mud.mp3,mud,word used in a sentence
+assets/voice,six.mp3,six,word used in a sentence
+assets/voice,eggs.mp3,eggs,word used in a sentence
+assets/voice,reads.mp3,reads,word used in a sentence
+assets/voice,good.mp3,good,word used in a sentence
+assets/voice,kitten.mp3,kitten,word used in a sentence
+assets/voice,warm.mp3,warm,word used in a sentence
+assets/voice,pond.mp3,pond,word used in a sentence
+assets/voice,swims.mp3,swims,word used in a sentence
+assets/voice,babies.mp3,babies,word used in a sentence
+assets/voice,one.mp3,one,word used in a sentence
+assets/voice,bright.mp3,bright,word used in a sentence
+assets/voice,splash.mp3,splash,word used in a sentence
+assets/voice,down.mp3,down,word used in a sentence
+assets/voice,small.mp3,small,word used in a sentence
+assets/voice,song.mp3,song,word used in a sentence
+assets/voice,came.mp3,came,word used in a sentence
+assets/voice,gave.mp3,gave,word used in a sentence
+assets/voice,stay.mp3,stay,word used in a sentence
+assets/voice,wet.mp3,wet,word used in a sentence
+assets/voice,hides.mp3,hides,word used in a sentence
+assets/voice,chair.mp3,chair,word used in a sentence
+assets/voice,need.mp3,need,word used in a sentence
+assets/voice,grow.mp3,grow,word used in a sentence
+assets/voice,leaves.mp3,leaves,word used in a sentence
+assets/voice,brown.mp3,brown,word used in a sentence
+assets/voice,picked.mp3,picked,word used in a sentence
+assets/voice,clown.mp3,clown,word used in a sentence
+assets/voice,rolled.mp3,rolled,word used in a sentence
+assets/voice,table.mp3,table,word used in a sentence
+assets/voice,read.mp3,read,word used in a sentence
+assets/voice,story.mp3,story,word used in a sentence
+assets/voice,walk.mp3,walk,word used in a sentence
+assets/voice,morning.mp3,morning,word used in a sentence
+assets/voice,bakes.mp3,bakes,word used in a sentence
+assets/voice,fixes.mp3,fixes,word used in a sentence
+assets/voice,brush.mp3,brush,word used in a sentence
+assets/voice,teeth.mp3,teeth,word used in a sentence
+assets/voice,long.mp3,long,word used in a sentence
+assets/voice,neck.mp3,neck,word used in a sentence
+assets/voice,grows.mp3,grows,word used in a sentence
+assets/voice,beans.mp3,beans,word used in a sentence
+assets/voice,door.mp3,door,word used in a sentence
+assets/voice,puppy.mp3,puppy,word used in a sentence
+assets/voice,cave.mp3,cave,word used in a sentence
+assets/voice,winter.mp3,winter,word used in a sentence
+assets/voice,baby.mp3,baby,word used in a sentence
+assets/voice,faces.mp3,faces,word used in a sentence
+assets/voice,wheel.mp3,wheel,word used in a sentence
+assets/voice,spins.mp3,spins,word used in a sentence
+assets/voice,wait.mp3,wait,word used in a sentence
+assets/voice,dinner.mp3,dinner,word used in a sentence
+assets/voice,snows.mp3,snows,word used in a sentence
+assets/voice,runs.mp3,runs,word used in a sentence
+assets/voice,yard.mp3,yard,word used in a sentence
+assets/voice,feel.mp3,feel,word used in a sentence
+assets/voice,nap.mp3,nap,word used in a sentence
+assets/voice,we.mp3,we,word used in a sentence
+assets/voice,see.mp3,see,word used in a sentence
+assets/voice,hunt.mp3,hunt,word used in a sentence
+assets/voice,quiet.mp3,quiet,word used in a sentence
+assets/voice,driver.mp3,driver,word used in a sentence
+assets/voice,wave.mp3,wave,word used in a sentence
+assets/voice,build.mp3,build,word used in a sentence
+assets/voice,tower.mp3,tower,word used in a sentence
+assets/voice,name.mp3,name,word used in a sentence
+assets/voice,pencil.mp3,pencil,word used in a sentence
+assets/voice,carry.mp3,carry,word used in a sentence
+assets/voice,tiny.mp3,tiny,word used in a sentence
+assets/voice,rose.mp3,rose,word used in a sentence
+assets/voice,hid.mp3,hid,word used in a sentence
+assets/voice,grass.mp3,grass,word used in a sentence
+assets/voice,high.mp3,high,word used in a sentence
+assets/voice,town.mp3,town,word used in a sentence
+assets/voice,find.mp3,find,word used in a sentence
+assets/voice,puts.mp3,puts,word used in a sentence
+assets/voice,toast.mp3,toast,word used in a sentence
+assets/voice,draw.mp3,draw,word used in a sentence
+assets/voice,takes.mp3,takes,word used in a sentence
+assets/voice,beach.mp3,beach,word used in a sentence
+assets/voice,spider.mp3,spider,word used in a sentence
+assets/voice,squirrel.mp3,squirrel,word used in a sentence
+assets/voice,breakfast.mp3,breakfast,word used in a sentence
+assets/voice,busy.mp3,busy,word used in a sentence
+assets/voice,honey.mp3,honey,word used in a sentence
+assets/voice,drives.mp3,drives,word used in a sentence
+assets/voice,work.mp3,work,word used in a sentence
+assets/voice,farm.mp3,farm,word used in a sentence
+assets/voice,branch.mp3,branch,word used in a sentence
+assets/voice,ring.mp3,ring,word used in a sentence
+assets/voice,home.mp3,home,word used in a sentence
+assets/voice,sail.mp3,sail,word used in a sentence
+assets/voice,lake.mp3,lake,word used in a sentence
+assets/voice,climbs.mp3,climbs,word used in a sentence
+assets/voice,rock.mp3,rock,word used in a sentence
+assets/voice,sails.mp3,sails,word used in a sentence
+assets/voice,sea.mp3,sea,word used in a sentence
+assets/voice,found.mp3,found,word used in a sentence
+assets/voice,falls.mp3,falls,word used in a sentence
+assets/voice,white.mp3,white,word used in a sentence
+assets/voice,ride.mp3,ride,word used in a sentence
+assets/voice,walks.mp3,walks,word used in a sentence
+assets/voice,sand.mp3,sand,word used in a sentence
+assets/voice,bangs.mp3,bangs,word used in a sentence
+assets/voice,loud.mp3,loud,word used in a sentence
+assets/voice,made.mp3,made,word used in a sentence
+assets/voice,hello.mp3,hello,word used in a sentence
+assets/voice,turn.mp3,turn,word used in a sentence
+assets/voice,three.mp3,three,word used in a sentence
+assets/voice,birds.mp3,birds,word used in a sentence
+assets/voice,woods.mp3,woods,word used in a sentence
+assets/voice,pick.mp3,pick,word used in a sentence
+assets/voice,share.mp3,share,word used in a sentence
+assets/voice,lunch.mp3,lunch,word used in a sentence
+assets/voice,wall.mp3,wall,word used in a sentence
+assets/voice,time.mp3,time,word used in a sentence
+assets/voice,fluffy.mp3,fluffy,word used in a sentence
+assets/voice,our.mp3,our,word used in a sentence
+assets/voice,cheese.mp3,cheese,word used in a sentence
+assets/voice,give.mp3,give,word used in a sentence
+assets/voice,wool.mp3,wool,word used in a sentence
+assets/voice,fast.mp3,fast,word used in a sentence
+assets/voice,track.mp3,track,word used in a sentence
+assets/voice,carries.mp3,carries,word used in a sentence
+assets/voice,rocks.mp3,rocks,word used in a sentence
+assets/voice,orange.mp3,orange,word used in a sentence
+assets/voice,stripes.mp3,stripes,word used in a sentence
+assets/voice,field.mp3,field,word used in a sentence
+assets/voice,hops.mp3,hops,word used in a sentence
+assets/voice,swings.mp3,swings,word used in a sentence
+assets/voice,vine.mp3,vine,word used in a sentence
+assets/voice,blasts.mp3,blasts,word used in a sentence
+assets/voice,pretty.mp3,pretty,word used in a sentence
+assets/voice,slowly.mp3,slowly,word used in a sentence
+assets/voice,pull.mp3,pull,word used in a sentence
+assets/voice,ground.mp3,ground,word used in a sentence
+assets/voice,have.mp3,have,word used in a sentence
+assets/voice,today.mp3,today,word used in a sentence
+assets/voice,party.mp3,party,word used in a sentence
+assets/voice,swim.mp3,swim,word used in a sentence
+assets/voice,sing.mp3,sing,word used in a sentence
+assets/voice,buzz.mp3,buzz,word used in a sentence
+assets/voice,moo.mp3,moo,word used in a sentence
+assets/voice,hoot.mp3,hoot,word used in a sentence
+assets/voice,float.mp3,float,word used in a sentence
+assets/voice,climb.mp3,climb,word used in a sentence
+assets/voice,where.mp3,where,word used in a sentence
+assets/voice,cold.mp3,cold,word used in a sentence
+assets/voice,bang.mp3,bang,word used in a sentence
+assets/voice,on.mp3,on,word used in a sentence
+assets/voice,outside.mp3,outside,word used in a sentence
+assets/voice,safe.mp3,safe,word used in a sentence
+assets/voice,strong.mp3,strong,word used in a sentence
+assets/voice,clap.mp3,clap,word used in a sentence
+assets/voice,reach.mp3,reach,word used in a sentence
+assets/voice,bags.mp3,bags,word used in a sentence
+assets/voice,trees.mp3,trees,word used in a sentence
+assets/voice,spring.mp3,spring,word used in a sentence
+assets/voice,snowman.mp3,snowman,word used in a sentence
+assets/voice,asleep.mp3,asleep,word used in a sentence
+assets/voice,bite.mp3,bite,word used in a sentence
+assets/voice,butter.mp3,butter,word used in a sentence
+assets/voice,across.mp3,across,word used in a sentence
+assets/voice,front.mp3,front,word used in a sentence
+assets/voice,sneaks.mp3,sneaks,word used in a sentence
+assets/voice,slides.mp3,slides,word used in a sentence
+assets/voice,whistle.mp3,whistle,word used in a sentence
+assets/voice,road.mp3,road,word used in a sentence
+assets/voice,fur.mp3,fur,word used in a sentence
+assets/voice,space.mp3,space,word used in a sentence
+assets/voice,sandwiches.mp3,sandwiches,word used in a sentence
+assets/voice,friends.mp3,friends,word used in a sentence
+assets/voice,peels.mp3,peels,word used in a sentence
+assets/voice,watch.mp3,watch,word used in a sentence
+assets/voice,the_dog_can_kick_the_red_ball_far.mp3,The dog can kick the red ball far!,"sentence, read slowly and clearly"
+assets/voice,we_will_eat_the_big_cake_now.mp3,We will eat the big cake now.,"sentence, read slowly and clearly"
+assets/voice,my_dog_likes_to_run_and_play.mp3,My dog likes to run and play.,"sentence, read slowly and clearly"
+assets/voice,i_like_to_eat_a_green_apple.mp3,I like to eat a green apple.,"sentence, read slowly and clearly"
+assets/voice,the_little_fish_can_swim_fast.mp3,The little fish can swim fast.,"sentence, read slowly and clearly"
+assets/voice,the_sun_is_up_in_the_sky.mp3,The sun is up in the sky.,"sentence, read slowly and clearly"
+assets/voice,can_you_jump_over_the_box.mp3,Can you jump over the box?,"sentence, read slowly and clearly"
+assets/voice,look_at_my_kite_go_up.mp3,Look at my kite go up!,"sentence, read slowly and clearly"
+assets/voice,the_moon_is_out_at_night.mp3,The moon is out at night.,"sentence, read slowly and clearly"
+assets/voice,a_big_bear_sat_on_my_bed.mp3,A big bear sat on my bed.,"sentence, read slowly and clearly"
+assets/voice,she_has_a_red_hat_on.mp3,She has a red hat on.,"sentence, read slowly and clearly"
+assets/voice,we_run_to_the_park_and_back.mp3,We run to the park and back.,"sentence, read slowly and clearly"
+assets/voice,come_and_play_a_game_with_me.mp3,Come and play a game with me.,"sentence, read slowly and clearly"
+assets/voice,please_look_at_the_funny_cat.mp3,Please look at the funny cat.,"sentence, read slowly and clearly"
+assets/voice,the_cat_naps_on_a_soft_rug.mp3,The cat naps on a soft rug.,"sentence, read slowly and clearly"
+assets/voice,his_hat_blew_off_in_the_wind.mp3,His hat blew off in the wind.,"sentence, read slowly and clearly"
+assets/voice,i_go_to_bed_when_it_is_dark.mp3,I go to bed when it is dark.,"sentence, read slowly and clearly"
+assets/voice,what_is_in_the_blue_box.mp3,What is in the blue box?,"sentence, read slowly and clearly"
+assets/voice,my_cup_is_full_of_cold_milk.mp3,My cup is full of cold milk.,"sentence, read slowly and clearly"
+assets/voice,the_yellow_bus_stops_for_us.mp3,The yellow bus stops for us.,"sentence, read slowly and clearly"
+assets/voice,a_pink_pig_rolls_in_the_mud.mp3,A pink pig rolls in the mud.,"sentence, read slowly and clearly"
+assets/voice,the_hen_sat_on_six_eggs.mp3,The hen sat on six eggs.,"sentence, read slowly and clearly"
+assets/voice,a_bird_made_a_nest_in_the_tree.mp3,A bird made a nest in the tree.,"sentence, read slowly and clearly"
+assets/voice,dad_reads_a_good_book_to_me.mp3,Dad reads a good book to me.,"sentence, read slowly and clearly"
+assets/voice,the_kitten_drinks_warm_milk.mp3,The kitten drinks warm milk.,"sentence, read slowly and clearly"
+assets/voice,a_green_frog_hops_into_the_pond.mp3,A green frog hops into the pond.,"sentence, read slowly and clearly"
+assets/voice,the_duck_swims_with_her_babies.mp3,The duck swims with her babies.,"sentence, read slowly and clearly"
+assets/voice,i_see_one_bright_star_tonight.mp3,I see one bright star tonight.,"sentence, read slowly and clearly"
+assets/voice,we_splash_when_the_rain_comes_down.mp3,We splash when the rain comes down.,"sentence, read slowly and clearly"
+assets/voice,that_small_bird_can_sing_a_song.mp3,That small bird can sing a song.,"sentence, read slowly and clearly"
+assets/voice,i_am_happy_because_you_came.mp3,I am happy because you came.,"sentence, read slowly and clearly"
+assets/voice,my_friend_gave_me_a_blue_hat.mp3,My friend gave me a blue hat.,"sentence, read slowly and clearly"
+assets/voice,we_stay_inside_because_it_is_wet.mp3,We stay inside because it is wet.,"sentence, read slowly and clearly"
+assets/voice,a_little_mouse_hides_under_the_chair.mp3,A little mouse hides under the chair.,"sentence, read slowly and clearly"
+assets/voice,plants_need_water_and_sun_to_grow.mp3,Plants need water and sun to grow.,"sentence, read slowly and clearly"
+assets/voice,the_green_leaves_turn_brown_in_fall.mp3,The green leaves turn brown in fall.,"sentence, read slowly and clearly"
+assets/voice,she_picked_a_yellow_flower_for_mom.mp3,She picked a yellow flower for Mom.,"sentence, read slowly and clearly"
+assets/voice,the_funny_clown_made_us_all_laugh.mp3,The funny clown made us all laugh.,"sentence, read slowly and clearly"
+assets/voice,the_ball_rolled_under_the_big_table.mp3,The ball rolled under the big table.,"sentence, read slowly and clearly"
+assets/voice,please_read_that_story_to_me_again.mp3,Please read that story to me again.,"sentence, read slowly and clearly"
+assets/voice,we_walk_to_school_every_morning.mp3,We walk to school every morning.,"sentence, read slowly and clearly"
+assets/voice,my_mother_bakes_bread_on_sunday.mp3,My mother bakes bread on Sunday.,"sentence, read slowly and clearly"
+assets/voice,my_father_fixes_the_old_bike.mp3,My father fixes the old bike.,"sentence, read slowly and clearly"
+assets/voice,i_always_brush_my_teeth_at_night.mp3,I always brush my teeth at night.,"sentence, read slowly and clearly"
+assets/voice,which_animal_has_a_very_long_neck.mp3,Which animal has a very long neck?,"sentence, read slowly and clearly"
+assets/voice,grandma_grows_beans_in_her_garden.mp3,Grandma grows beans in her garden.,"sentence, read slowly and clearly"
+assets/voice,please_open_the_door_for_the_puppy.mp3,Please open the door for the puppy.,"sentence, read slowly and clearly"
+assets/voice,bears_sleep_in_a_cave_all_winter.mp3,Bears sleep in a cave all winter.,"sentence, read slowly and clearly"
+assets/voice,we_laugh_when_the_baby_makes_faces.mp3,We laugh when the baby makes faces.,"sentence, read slowly and clearly"
+assets/voice,the_wheel_is_round_and_it_spins.mp3,The wheel is round and it spins.,"sentence, read slowly and clearly"
+assets/voice,many_people_wait_for_the_train.mp3,Many people wait for the train.,"sentence, read slowly and clearly"
+assets/voice,my_family_eats_dinner_at_six.mp3,My family eats dinner at six.,"sentence, read slowly and clearly"
+assets/voice,it_snows_here_every_single_winter.mp3,It snows here every single winter.,"sentence, read slowly and clearly"
+assets/voice,the_dog_runs_around_the_yard.mp3,The dog runs around the yard.,"sentence, read slowly and clearly"
+assets/voice,i_feel_better_after_a_long_nap.mp3,I feel better after a long nap.,"sentence, read slowly and clearly"
+assets/voice,turn_on_the_light_so_we_can_see.mp3,Turn on the light so we can see.,"sentence, read slowly and clearly"
+assets/voice,owls_hunt_at_night_when_it_is_quiet.mp3,Owls hunt at night when it is quiet.,"sentence, read slowly and clearly"
+assets/voice,we_thank_the_driver_and_wave_goodbye.mp3,We thank the driver and wave goodbye.,"sentence, read slowly and clearly"
+assets/voice,we_build_a_tall_tower_together.mp3,We build a tall tower together.,"sentence, read slowly and clearly"
+assets/voice,i_write_my_name_with_a_pencil.mp3,I write my name with a pencil.,"sentence, read slowly and clearly"
+assets/voice,the_ant_can_carry_a_big_leaf.mp3,The ant can carry a big leaf.,"sentence, read slowly and clearly"
+assets/voice,put_your_book_in_the_red_bag.mp3,Put your book in the red bag.,"sentence, read slowly and clearly"
+assets/voice,a_tiny_bug_sat_on_the_rose.mp3,A tiny bug sat on the rose.,"sentence, read slowly and clearly"
+assets/voice,the_fox_hid_in_the_tall_grass.mp3,The fox hid in the tall grass.,"sentence, read slowly and clearly"
+assets/voice,the_jet_flies_high_over_the_town.mp3,The jet flies high over the town.,"sentence, read slowly and clearly"
+assets/voice,we_use_a_map_to_find_the_park.mp3,We use a map to find the park.,"sentence, read slowly and clearly"
+assets/voice,mom_puts_jam_on_my_toast.mp3,Mom puts jam on my toast.,"sentence, read slowly and clearly"
+assets/voice,i_draw_a_cat_with_my_blue_pen.mp3,I draw a cat with my blue pen.,"sentence, read slowly and clearly"
+assets/voice,the_van_takes_us_to_the_beach.mp3,The van takes us to the beach.,"sentence, read slowly and clearly"
+assets/voice,a_little_spider_spins_a_shiny_web.mp3,A little spider spins a shiny web.,"sentence, read slowly and clearly"
+assets/voice,the_squirrel_hides_a_nut_in_the_tree.mp3,The squirrel hides a nut in the tree.,"sentence, read slowly and clearly"
+assets/voice,i_eat_an_egg_for_my_breakfast.mp3,I eat an egg for my breakfast.,"sentence, read slowly and clearly"
+assets/voice,a_busy_bee_makes_sweet_honey.mp3,A busy bee makes sweet honey.,"sentence, read slowly and clearly"
+assets/voice,dad_drives_the_green_car_to_work.mp3,Dad drives the green car to work.,"sentence, read slowly and clearly"
+assets/voice,the_cow_eats_grass_on_the_farm.mp3,The cow eats grass on the farm.,"sentence, read slowly and clearly"
+assets/voice,the_owl_sits_on_a_branch_at_night.mp3,The owl sits on a branch at night.,"sentence, read slowly and clearly"
+assets/voice,ring_the_bell_when_you_get_home.mp3,Ring the bell when you get home.,"sentence, read slowly and clearly"
+assets/voice,we_sail_a_little_boat_on_the_lake.mp3,We sail a little boat on the lake.,"sentence, read slowly and clearly"
+assets/voice,the_goat_climbs_up_the_big_rock.mp3,The goat climbs up the big rock.,"sentence, read slowly and clearly"
+assets/voice,a_big_ship_sails_across_the_sea.mp3,A big ship sails across the sea.,"sentence, read slowly and clearly"
+assets/voice,i_found_my_red_sock_under_the_bed.mp3,I found my red sock under the bed.,"sentence, read slowly and clearly"
+assets/voice,a_yellow_leaf_falls_from_the_tree.mp3,A yellow leaf falls from the tree.,"sentence, read slowly and clearly"
+assets/voice,we_play_in_the_soft_white_snow.mp3,We play in the soft white snow.,"sentence, read slowly and clearly"
+assets/voice,i_ride_my_bike_to_the_park.mp3,I ride my bike to the park.,"sentence, read slowly and clearly"
+assets/voice,a_red_crab_walks_on_the_sand.mp3,A red crab walks on the sand.,"sentence, read slowly and clearly"
+assets/voice,bear_bangs_his_drum_very_loud.mp3,Bear bangs his drum very loud.,"sentence, read slowly and clearly"
+assets/voice,i_made_a_gift_for_my_best_friend.mp3,I made a gift for my best friend.,"sentence, read slowly and clearly"
+assets/voice,wave_your_hand_to_say_hello.mp3,Wave your hand to say hello.,"sentence, read slowly and clearly"
+assets/voice,turn_on_the_lamp_so_i_can_read.mp3,Turn on the lamp so I can read.,"sentence, read slowly and clearly"
+assets/voice,three_baby_birds_sleep_in_the_nest.mp3,Three baby birds sleep in the nest.,"sentence, read slowly and clearly"
+assets/voice,we_sleep_in_a_tent_in_the_woods.mp3,We sleep in a tent in the woods.,"sentence, read slowly and clearly"
+assets/voice,i_pick_a_red_apple_from_the_tree.mp3,I pick a red apple from the tree.,"sentence, read slowly and clearly"
+assets/voice,we_share_warm_bread_at_lunch.mp3,We share warm bread at lunch.,"sentence, read slowly and clearly"
+assets/voice,the_clock_on_the_wall_says_it_is_time.mp3,The clock on the wall says it is time.,"sentence, read slowly and clearly"
+assets/voice,a_fluffy_cloud_floats_in_the_sky.mp3,A fluffy cloud floats in the sky.,"sentence, read slowly and clearly"
+assets/voice,our_house_has_a_red_door.mp3,Our house has a red door.,"sentence, read slowly and clearly"
+assets/voice,a_small_mouse_eats_a_bit_of_cheese.mp3,A small mouse eats a bit of cheese.,"sentence, read slowly and clearly"
+assets/voice,i_give_my_plant_some_water.mp3,I give my plant some water.,"sentence, read slowly and clearly"
+assets/voice,the_sheep_has_soft_white_wool.mp3,The sheep has soft white wool.,"sentence, read slowly and clearly"
+assets/voice,the_long_snake_hides_in_the_grass.mp3,The long snake hides in the grass.,"sentence, read slowly and clearly"
+assets/voice,the_train_goes_fast_down_the_track.mp3,The train goes fast down the track.,"sentence, read slowly and clearly"
+assets/voice,the_big_truck_carries_heavy_rocks.mp3,The big truck carries heavy rocks.,"sentence, read slowly and clearly"
+assets/voice,the_tiger_has_orange_and_black_stripes.mp3,The tiger has orange and black stripes.,"sentence, read slowly and clearly"
+assets/voice,a_zebra_runs_across_the_field.mp3,A zebra runs across the field.,"sentence, read slowly and clearly"
+assets/voice,the_rabbit_hops_into_the_garden.mp3,The rabbit hops into the garden.,"sentence, read slowly and clearly"
+assets/voice,the_monkey_swings_from_a_long_vine.mp3,The monkey swings from a long vine.,"sentence, read slowly and clearly"
+assets/voice,the_rocket_blasts_up_to_the_moon.mp3,The rocket blasts up to the moon.,"sentence, read slowly and clearly"
+assets/voice,a_pretty_flower_grows_in_the_sun.mp3,A pretty flower grows in the sun.,"sentence, read slowly and clearly"
+assets/voice,the_turtle_walks_very_slowly.mp3,The turtle walks very slowly.,"sentence, read slowly and clearly"
+assets/voice,i_pull_a_carrot_out_of_the_ground.mp3,I pull a carrot out of the ground.,"sentence, read slowly and clearly"
+assets/voice,we_see_a_rainbow_after_the_rain.mp3,We see a rainbow after the rain.,"sentence, read slowly and clearly"
+assets/voice,we_have_a_picnic_on_the_grass.mp3,We have a picnic on the grass.,"sentence, read slowly and clearly"
+assets/voice,today_is_my_birthday_party.mp3,Today is my birthday party!,"sentence, read slowly and clearly"
+assets/voice,the_monkey_eats_a_yellow_banana.mp3,The monkey eats a yellow banana.,"sentence, read slowly and clearly"
+assets/voice,i_look_out_of_the_window_at_the_rain.mp3,I look out of the window at the rain.,"sentence, read slowly and clearly"
+assets/voice,the_giraffe_has_a_very_long_neck.mp3,The giraffe has a very long neck.,"sentence, read slowly and clearly"
+assets/voice,kick_the_red_ball.mp3,Kick the red ball!,"short sentence (age 4), read slowly and clearly"
+assets/voice,we_eat_the_cake.mp3,We eat the cake.,"short sentence (age 4), read slowly and clearly"
+assets/voice,my_dog_can_run.mp3,My dog can run.,"short sentence (age 4), read slowly and clearly"
+assets/voice,i_eat_an_apple.mp3,I eat an apple.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_fish_can_swim.mp3,The fish can swim.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_sun_is_up.mp3,The sun is up.,"short sentence (age 4), read slowly and clearly"
+assets/voice,jump_over_the_box.mp3,Jump over the box!,"short sentence (age 4), read slowly and clearly"
+assets/voice,my_kite_is_up.mp3,My kite is up!,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_moon_is_out.mp3,The moon is out.,"short sentence (age 4), read slowly and clearly"
+assets/voice,a_big_bear_sat.mp3,A big bear sat.,"short sentence (age 4), read slowly and clearly"
+assets/voice,her_hat_is_red.mp3,Her hat is red.,"short sentence (age 4), read slowly and clearly"
+assets/voice,we_run_fast.mp3,We run fast.,"short sentence (age 4), read slowly and clearly"
+assets/voice,come_and_play.mp3,Come and play!,"short sentence (age 4), read slowly and clearly"
+assets/voice,look_at_the_cat.mp3,Look at the cat.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_cat_naps.mp3,The cat naps.,"short sentence (age 4), read slowly and clearly"
+assets/voice,his_hat_blew_off.mp3,His hat blew off.,"short sentence (age 4), read slowly and clearly"
+assets/voice,i_go_to_bed.mp3,I go to bed.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_box_is_blue.mp3,The box is blue.,"short sentence (age 4), read slowly and clearly"
+assets/voice,my_cup_is_full.mp3,My cup is full.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_bus_stops.mp3,The bus stops.,"short sentence (age 4), read slowly and clearly"
+assets/voice,a_pig_likes_mud.mp3,A pig likes mud.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_hen_has_eggs.mp3,The hen has eggs.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_tree_has_a_nest.mp3,The tree has a nest.,"short sentence (age 4), read slowly and clearly"
+assets/voice,dad_reads_a_book.mp3,Dad reads a book.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_kitten_drinks_milk.mp3,The kitten drinks milk.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_frog_hops.mp3,The frog hops.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_duck_swims.mp3,The duck swims.,"short sentence (age 4), read slowly and clearly"
+assets/voice,i_see_a_star.mp3,I see a star.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_rain_comes_down.mp3,The rain comes down.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_bird_can_sing.mp3,The bird can sing.,"short sentence (age 4), read slowly and clearly"
+assets/voice,open_the_door.mp3,Open the door!,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_ant_is_small.mp3,The ant is small.,"short sentence (age 4), read slowly and clearly"
+assets/voice,my_bag_is_red.mp3,My bag is red.,"short sentence (age 4), read slowly and clearly"
+assets/voice,i_see_a_bug.mp3,I see a bug.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_fox_hid.mp3,The fox hid.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_jet_is_fast.mp3,The jet is fast.,"short sentence (age 4), read slowly and clearly"
+assets/voice,look_at_the_map.mp3,Look at the map.,"short sentence (age 4), read slowly and clearly"
+assets/voice,i_like_jam.mp3,I like jam.,"short sentence (age 4), read slowly and clearly"
+assets/voice,i_have_a_pen.mp3,I have a pen.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_van_is_big.mp3,The van is big.,"short sentence (age 4), read slowly and clearly"
+assets/voice,i_see_a_web.mp3,I see a web.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_nut_is_brown.mp3,The nut is brown.,"short sentence (age 4), read slowly and clearly"
+assets/voice,i_eat_an_egg.mp3,I eat an egg.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_bee_can_buzz.mp3,The bee can buzz.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_car_is_green.mp3,The car is green.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_cow_says_moo.mp3,The cow says moo.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_owl_can_hoot.mp3,The owl can hoot.,"short sentence (age 4), read slowly and clearly"
+assets/voice,ring_the_bell.mp3,Ring the bell!,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_boat_can_float.mp3,The boat can float.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_goat_can_climb.mp3,The goat can climb.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_ship_sails.mp3,The ship sails.,"short sentence (age 4), read slowly and clearly"
+assets/voice,where_is_my_sock.mp3,Where is my sock?,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_leaf_falls.mp3,The leaf falls.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_snow_is_cold.mp3,The snow is cold.,"short sentence (age 4), read slowly and clearly"
+assets/voice,i_ride_my_bike.mp3,I ride my bike.,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_crab_walks.mp3,The crab walks.,"short sentence (age 4), read slowly and clearly"
+assets/voice,bang_the_drum.mp3,Bang the drum!,"short sentence (age 4), read slowly and clearly"
+assets/voice,this_gift_is_for_you.mp3,This gift is for you.,"short sentence (age 4), read slowly and clearly"
+assets/voice,wave_your_hand.mp3,Wave your hand!,"short sentence (age 4), read slowly and clearly"
+assets/voice,the_lamp_is_on.mp3,The lamp is on.,"short sentence (age 4), read slowly and clearly"
+assets/voice,birds_sit_in_the_nest.mp3,Birds sit in the nest.,"short sentence (age 4), read slowly and clearly"
+assets/voice,we_have_a_tent.mp3,We have a tent.,"short sentence (age 4), read slowly and clearly"
+assets/voice,i_am_happy_because_you_came_to_play_with_me.mp3,I am happy because you came to play with me.,"long sentence (age 6), read slowly and clearly"
+assets/voice,my_friend_gave_me_a_blue_hat_to_keep_me_warm.mp3,My friend gave me a blue hat to keep me warm.,"long sentence (age 6), read slowly and clearly"
+assets/voice,we_stay_inside_and_play_games_because_it_is_wet_outside.mp3,We stay inside and play games because it is wet outside.,"long sentence (age 6), read slowly and clearly"
+assets/voice,a_little_mouse_hides_under_the_chair_where_it_feels_safe.mp3,A little mouse hides under the chair where it feels safe.,"long sentence (age 6), read slowly and clearly"
+assets/voice,plants_need_water_and_sun_to_grow_tall_and_strong.mp3,Plants need water and sun to grow tall and strong.,"long sentence (age 6), read slowly and clearly"
+assets/voice,the_green_leaves_turn_brown_in_fall_and_drop_to_the_ground.mp3,The green leaves turn brown in fall and drop to the ground.,"long sentence (age 6), read slowly and clearly"
+assets/voice,she_picked_a_pretty_yellow_flower_to_give_to_mom.mp3,She picked a pretty yellow flower to give to Mom.,"long sentence (age 6), read slowly and clearly"
+assets/voice,the_funny_clown_made_us_all_laugh_and_clap_our_hands.mp3,The funny clown made us all laugh and clap our hands.,"long sentence (age 6), read slowly and clearly"
+assets/voice,the_ball_rolled_under_the_big_table_where_i_cannot_reach.mp3,The ball rolled under the big table where I cannot reach.,"long sentence (age 6), read slowly and clearly"
+assets/voice,please_read_that_story_to_me_again_before_i_go_to_sleep.mp3,Please read that story to me again before I go to sleep.,"long sentence (age 6), read slowly and clearly"
+assets/voice,we_walk_to_school_every_morning_with_our_bags_on_our_backs.mp3,We walk to school every morning with our bags on our backs.,"long sentence (age 6), read slowly and clearly"
+assets/voice,my_mother_bakes_warm_bread_for_the_family_on_sunday.mp3,My mother bakes warm bread for the family on Sunday.,"long sentence (age 6), read slowly and clearly"
+assets/voice,my_father_fixes_the_old_bike_so_i_can_ride_it.mp3,My father fixes the old bike so I can ride it.,"long sentence (age 6), read slowly and clearly"
+assets/voice,i_always_brush_my_teeth_at_night_before_i_go_to_bed.mp3,I always brush my teeth at night before I go to bed.,"long sentence (age 6), read slowly and clearly"
+assets/voice,which_animal_has_a_very_long_neck_and_eats_from_tall_trees.mp3,Which animal has a very long neck and eats from tall trees?,"long sentence (age 6), read slowly and clearly"
+assets/voice,grandma_grows_green_beans_in_her_garden_behind_the_house.mp3,Grandma grows green beans in her garden behind the house.,"long sentence (age 6), read slowly and clearly"
+assets/voice,bears_sleep_in_a_dark_cave_all_winter_until_spring_comes.mp3,Bears sleep in a dark cave all winter until spring comes.,"long sentence (age 6), read slowly and clearly"
+assets/voice,we_all_laugh_out_loud_when_the_baby_makes_funny_faces.mp3,We all laugh out loud when the baby makes funny faces.,"long sentence (age 6), read slowly and clearly"
+assets/voice,the_wheel_is_round_and_it_spins_fast_when_we_ride.mp3,The wheel is round and it spins fast when we ride.,"long sentence (age 6), read slowly and clearly"
+assets/voice,many_people_wait_at_the_station_for_the_morning_train.mp3,Many people wait at the station for the morning train.,"long sentence (age 6), read slowly and clearly"
+assets/voice,my_whole_family_eats_dinner_at_the_table_at_six.mp3,My whole family eats dinner at the table at six.,"long sentence (age 6), read slowly and clearly"
+assets/voice,it_snows_here_every_single_winter_and_we_build_a_snowman.mp3,It snows here every single winter and we build a snowman.,"long sentence (age 6), read slowly and clearly"
+assets/voice,the_happy_dog_runs_around_the_yard_all_day_long.mp3,The happy dog runs around the yard all day long.,"long sentence (age 6), read slowly and clearly"
+assets/voice,i_feel_much_better_after_a_long_nap_in_the_afternoon.mp3,I feel much better after a long nap in the afternoon.,"long sentence (age 6), read slowly and clearly"
+assets/voice,turn_on_the_light_so_we_can_see_in_the_dark_room.mp3,Turn on the light so we can see in the dark room.,"long sentence (age 6), read slowly and clearly"
+assets/voice,owls_hunt_at_night_when_it_is_quiet_and_everyone_is_asleep.mp3,Owls hunt at night when it is quiet and everyone is asleep.,"long sentence (age 6), read slowly and clearly"
+assets/voice,we_thank_the_kind_driver_and_wave_goodbye_as_we_leave.mp3,We thank the kind driver and wave goodbye as we leave.,"long sentence (age 6), read slowly and clearly"
+assets/voice,we_build_a_tall_tower_together_with_all_of_our_blocks.mp3,We build a tall tower together with all of our blocks.,"long sentence (age 6), read slowly and clearly"
+assets/voice,i_write_my_name_with_a_pencil_on_the_first_page.mp3,I write my name with a pencil on the first page.,"long sentence (age 6), read slowly and clearly"
+assets/voice,i_pick_a_shiny_red_apple_from_the_tree_and_bite_it.mp3,I pick a shiny red apple from the tree and bite it.,"long sentence (age 6), read slowly and clearly"
+assets/voice,we_share_a_loaf_of_warm_bread_with_butter_at_lunch_time.mp3,We share a loaf of warm bread with butter at lunch time.,"long sentence (age 6), read slowly and clearly"
+assets/voice,the_clock_on_the_wall_says_it_is_time_to_go_home.mp3,The clock on the wall says it is time to go home.,"long sentence (age 6), read slowly and clearly"
+assets/voice,a_white_fluffy_cloud_floats_slowly_across_the_bright_blue_sky.mp3,A white fluffy cloud floats slowly across the bright blue sky.,"long sentence (age 6), read slowly and clearly"
+assets/voice,our_little_house_has_a_red_door_and_a_garden_in_front.mp3,Our little house has a red door and a garden in front.,"long sentence (age 6), read slowly and clearly"
+assets/voice,a_small_gray_mouse_sneaks_out_to_eat_some_yellow_cheese.mp3,A small gray mouse sneaks out to eat some yellow cheese.,"long sentence (age 6), read slowly and clearly"
+assets/voice,every_morning_i_give_my_plant_some_water_so_it_can_grow.mp3,Every morning I give my plant some water so it can grow.,"long sentence (age 6), read slowly and clearly"
+assets/voice,the_fluffy_sheep_has_soft_white_wool_that_keeps_it_warm.mp3,The fluffy sheep has soft white wool that keeps it warm.,"long sentence (age 6), read slowly and clearly"
+assets/voice,the_long_green_snake_slides_quietly_through_the_tall_grass_to_hide.mp3,The long green snake slides quietly through the tall grass to hide.,"long sentence (age 6), read slowly and clearly"
+assets/voice,the_long_red_train_goes_down_the_track_and_blows_its_whistle.mp3,The long red train goes down the track and blows its whistle.,"long sentence (age 6), read slowly and clearly"
+assets/voice,the_yellow_truck_carries_rocks_up_the_hill_to_build_a_road.mp3,The yellow truck carries rocks up the hill to build a road.,"long sentence (age 6), read slowly and clearly"
+assets/voice,the_tiger_has_bright_orange_fur_with_black_stripes_on_its_back.mp3,The tiger has bright orange fur with black stripes on its back.,"long sentence (age 6), read slowly and clearly"
+assets/voice,a_zebra_with_black_and_white_stripes_runs_across_the_wide_field.mp3,A zebra with black and white stripes runs across the wide field.,"long sentence (age 6), read slowly and clearly"
+assets/voice,the_white_rabbit_hops_into_the_garden_to_nibble_a_crunchy_carrot.mp3,The white rabbit hops into the garden to nibble a crunchy carrot.,"long sentence (age 6), read slowly and clearly"
+assets/voice,the_cheeky_monkey_swings_from_a_long_vine_and_grabs_a_banana.mp3,The cheeky monkey swings from a long vine and grabs a banana.,"long sentence (age 6), read slowly and clearly"
+assets/voice,the_shiny_rocket_blasts_off_into_space_and_flies_to_the_moon.mp3,The shiny rocket blasts off into space and flies to the moon.,"long sentence (age 6), read slowly and clearly"
+assets/voice,a_pink_flower_grows_in_the_sun_and_a_bee_visits_it.mp3,A pink flower grows in the sun and a bee visits it.,"long sentence (age 6), read slowly and clearly"
+assets/voice,the_old_turtle_walks_very_slowly_back_to_the_pond_to_swim.mp3,The old turtle walks very slowly back to the pond to swim.,"long sentence (age 6), read slowly and clearly"
+assets/voice,i_pull_a_long_orange_carrot_out_of_the_ground.mp3,I pull a long orange carrot out of the ground.,"long sentence (age 6), read slowly and clearly"
+assets/voice,we_see_a_bright_rainbow_in_the_sky_after_the_rain_stops.mp3,We see a bright rainbow in the sky after the rain stops.,"long sentence (age 6), read slowly and clearly"
+assets/voice,we_have_a_picnic_on_the_grass_with_sandwiches_and_cold_lemonade.mp3,We have a picnic on the grass with sandwiches and cold lemonade.,"long sentence (age 6), read slowly and clearly"
+assets/voice,today_is_my_birthday_and_all_my_friends_come_to_my_party.mp3,Today is my birthday and all my friends come to my party.,"long sentence (age 6), read slowly and clearly"
+assets/voice,the_hungry_monkey_peels_a_yellow_banana_and_eats_it_all_up.mp3,The hungry monkey peels a yellow banana and eats it all up.,"long sentence (age 6), read slowly and clearly"
+assets/voice,i_look_out_of_the_window_and_watch_the_rain_fall.mp3,I look out of the window and watch the rain fall.,"long sentence (age 6), read slowly and clearly"
+assets/voice,the_tall_giraffe_has_a_long_neck_to_eat_leaves_from_trees.mp3,The tall giraffe has a long neck to eat leaves from trees.,"long sentence (age 6), read slowly and clearly"
+assets/voice,two.mp3,two,number
+assets/voice,four.mp3,four,number
+assets/voice,five.mp3,five,number
+assets/voice,seven.mp3,seven,number
+assets/voice,eight.mp3,eight,number
+assets/voice,nine.mp3,nine,number
+assets/voice,ten.mp3,ten,number
+assets/voice,eleven.mp3,eleven,number
+assets/voice,twelve.mp3,twelve,number
+assets/voice,thirteen.mp3,thirteen,number
+assets/voice,fourteen.mp3,fourteen,number
+assets/voice,fifteen.mp3,fifteen,number
+assets/voice,sixteen.mp3,sixteen,number
+assets/voice,seventeen.mp3,seventeen,number
+assets/voice,eighteen.mp3,eighteen,number
+assets/voice,nineteen.mp3,nineteen,number
+assets/voice,twenty.mp3,twenty,number
+assets/voice,twentyone.mp3,twenty-one,number
+assets/voice,twentytwo.mp3,twenty-two,number
+assets/voice,twentythree.mp3,twenty-three,number
+assets/voice,twentyfour.mp3,twenty-four,number
+assets/voice,twentyfive.mp3,twenty-five,number
+assets/voice,twentysix.mp3,twenty-six,number
+assets/voice,twentyseven.mp3,twenty-seven,number
+assets/voice,twentyeight.mp3,twenty-eight,number
+assets/voice,twentynine.mp3,twenty-nine,number
+assets/voice,thirty.mp3,thirty,number
+assets/voice,thirtyone.mp3,thirty-one,number
+assets/voice,thirtytwo.mp3,thirty-two,number
+assets/voice,thirtythree.mp3,thirty-three,number
+assets/voice,thirtyfour.mp3,thirty-four,number
+assets/voice,thirtyfive.mp3,thirty-five,number
+assets/voice,thirtysix.mp3,thirty-six,number
+assets/voice,thirtyseven.mp3,thirty-seven,number
+assets/voice,thirtyeight.mp3,thirty-eight,number
+assets/voice,thirtynine.mp3,thirty-nine,number
+assets/voice,forty.mp3,forty,number
+assets/voice,fortyone.mp3,forty-one,number
+assets/voice,fortytwo.mp3,forty-two,number
+assets/voice,fortythree.mp3,forty-three,number
+assets/voice,fortyfour.mp3,forty-four,number
+assets/voice,fortyfive.mp3,forty-five,number
+assets/voice,fortysix.mp3,forty-six,number
+assets/voice,fortyseven.mp3,forty-seven,number
+assets/voice,fortyeight.mp3,forty-eight,number
+assets/voice,fortynine.mp3,forty-nine,number
+assets/voice,fifty.mp3,fifty,number
+assets/voice,fiftyone.mp3,fifty-one,number
+assets/voice,fiftytwo.mp3,fifty-two,number
+assets/voice,fiftythree.mp3,fifty-three,number
+assets/voice,fiftyfour.mp3,fifty-four,number
+assets/voice,fiftyfive.mp3,fifty-five,number
+assets/voice,fiftysix.mp3,fifty-six,number
+assets/voice,fiftyseven.mp3,fifty-seven,number
+assets/voice,fiftyeight.mp3,fifty-eight,number
+assets/voice,fiftynine.mp3,fifty-nine,number
+assets/voice,sixty.mp3,sixty,number
+assets/voice,sixtyone.mp3,sixty-one,number
+assets/voice,sixtytwo.mp3,sixty-two,number
+assets/voice,sixtythree.mp3,sixty-three,number
+assets/voice,sixtyfour.mp3,sixty-four,number
+assets/voice,sixtyfive.mp3,sixty-five,number
+assets/voice,sixtysix.mp3,sixty-six,number
+assets/voice,sixtyseven.mp3,sixty-seven,number
+assets/voice,sixtyeight.mp3,sixty-eight,number
+assets/voice,sixtynine.mp3,sixty-nine,number
+assets/voice,seventy.mp3,seventy,number
+assets/voice,seventyone.mp3,seventy-one,number
+assets/voice,seventytwo.mp3,seventy-two,number
+assets/voice,seventythree.mp3,seventy-three,number
+assets/voice,seventyfour.mp3,seventy-four,number
+assets/voice,seventyfive.mp3,seventy-five,number
+assets/voice,seventysix.mp3,seventy-six,number
+assets/voice,seventyseven.mp3,seventy-seven,number
+assets/voice,seventyeight.mp3,seventy-eight,number
+assets/voice,seventynine.mp3,seventy-nine,number
+assets/voice,eighty.mp3,eighty,number
+assets/voice,eightyone.mp3,eighty-one,number
+assets/voice,eightytwo.mp3,eighty-two,number
+assets/voice,eightythree.mp3,eighty-three,number
+assets/voice,eightyfour.mp3,eighty-four,number
+assets/voice,eightyfive.mp3,eighty-five,number
+assets/voice,eightysix.mp3,eighty-six,number
+assets/voice,eightyseven.mp3,eighty-seven,number
+assets/voice,eightyeight.mp3,eighty-eight,number
+assets/voice,eightynine.mp3,eighty-nine,number
+assets/voice,ninety.mp3,ninety,number
+assets/voice,ninetyone.mp3,ninety-one,number
+assets/voice,ninetytwo.mp3,ninety-two,number
+assets/voice,ninetythree.mp3,ninety-three,number
+assets/voice,ninetyfour.mp3,ninety-four,number
+assets/voice,ninetyfive.mp3,ninety-five,number
+assets/voice,ninetysix.mp3,ninety-six,number
+assets/voice,ninetyseven.mp3,ninety-seven,number
+assets/voice,ninetyeight.mp3,ninety-eight,number
+assets/voice,ninetynine.mp3,ninety-nine,number
+assets/voice,one_hundred.mp3,one hundred,number
+assets/voice,zero.mp3,zero,number
+assets/voice,one_apple.mp3,one apple,"counting, clear and cheerful"
+assets/voice,one_shoe.mp3,one shoe,"counting, clear and cheerful"
+assets/voice,two_shoes.mp3,two shoes,"counting, clear and cheerful"
+assets/voice,one_banana.mp3,one banana,"counting, clear and cheerful"
+assets/voice,two_bananas.mp3,two bananas,"counting, clear and cheerful"
+assets/voice,three_bananas.mp3,three bananas,"counting, clear and cheerful"
+assets/voice,one_car.mp3,one car,"counting, clear and cheerful"
+assets/voice,two_cars.mp3,two cars,"counting, clear and cheerful"
+assets/voice,three_cars.mp3,three cars,"counting, clear and cheerful"
+assets/voice,four_cars.mp3,four cars,"counting, clear and cheerful"
+assets/voice,one_cup.mp3,one cup,"counting, clear and cheerful"
+assets/voice,two_cups.mp3,two cups,"counting, clear and cheerful"
+assets/voice,three_cups.mp3,three cups,"counting, clear and cheerful"
+assets/voice,four_cups.mp3,four cups,"counting, clear and cheerful"
+assets/voice,five_cups.mp3,five cups,"counting, clear and cheerful"
+assets/voice,one_balloon.mp3,one balloon,"counting, clear and cheerful"
+assets/voice,two_balloons.mp3,two balloons,"counting, clear and cheerful"
+assets/voice,three_balloons.mp3,three balloons,"counting, clear and cheerful"
+assets/voice,four_balloons.mp3,four balloons,"counting, clear and cheerful"
+assets/voice,five_balloons.mp3,five balloons,"counting, clear and cheerful"
+assets/voice,six_balloons.mp3,six balloons,"counting, clear and cheerful"
+assets/voice,one_leaf.mp3,one leaf,"counting, clear and cheerful"
+assets/voice,two_leaves.mp3,two leaves,"counting, clear and cheerful"
+assets/voice,three_leaves.mp3,three leaves,"counting, clear and cheerful"
+assets/voice,four_leaves.mp3,four leaves,"counting, clear and cheerful"
+assets/voice,five_leaves.mp3,five leaves,"counting, clear and cheerful"
+assets/voice,six_leaves.mp3,six leaves,"counting, clear and cheerful"
+assets/voice,seven_leaves.mp3,seven leaves,"counting, clear and cheerful"
+assets/voice,one_cookie.mp3,one cookie,"counting, clear and cheerful"
+assets/voice,two_cookies.mp3,two cookies,"counting, clear and cheerful"
+assets/voice,three_cookies.mp3,three cookies,"counting, clear and cheerful"
+assets/voice,four_cookies.mp3,four cookies,"counting, clear and cheerful"
+assets/voice,five_cookies.mp3,five cookies,"counting, clear and cheerful"
+assets/voice,six_cookies.mp3,six cookies,"counting, clear and cheerful"
+assets/voice,seven_cookies.mp3,seven cookies,"counting, clear and cheerful"
+assets/voice,eight_cookies.mp3,eight cookies,"counting, clear and cheerful"
+assets/voice,one_orange.mp3,one orange,"counting, clear and cheerful"
+assets/voice,two_oranges.mp3,two oranges,"counting, clear and cheerful"
+assets/voice,three_oranges.mp3,three oranges,"counting, clear and cheerful"
+assets/voice,four_oranges.mp3,four oranges,"counting, clear and cheerful"
+assets/voice,five_oranges.mp3,five oranges,"counting, clear and cheerful"
+assets/voice,six_oranges.mp3,six oranges,"counting, clear and cheerful"
+assets/voice,seven_oranges.mp3,seven oranges,"counting, clear and cheerful"
+assets/voice,eight_oranges.mp3,eight oranges,"counting, clear and cheerful"
+assets/voice,nine_oranges.mp3,nine oranges,"counting, clear and cheerful"
+assets/voice,one_star.mp3,one star,"counting, clear and cheerful"
+assets/voice,two_stars.mp3,two stars,"counting, clear and cheerful"
+assets/voice,three_stars.mp3,three stars,"counting, clear and cheerful"
+assets/voice,four_stars.mp3,four stars,"counting, clear and cheerful"
+assets/voice,five_stars.mp3,five stars,"counting, clear and cheerful"
+assets/voice,six_stars.mp3,six stars,"counting, clear and cheerful"
+assets/voice,seven_stars.mp3,seven stars,"counting, clear and cheerful"
+assets/voice,eight_stars.mp3,eight stars,"counting, clear and cheerful"
+assets/voice,nine_stars.mp3,nine stars,"counting, clear and cheerful"
+assets/voice,ten_stars.mp3,ten stars,"counting, clear and cheerful"
+assets/voice,words.mp3,Words,level name
+assets/voice,more_words.mp3,More words,level name
+assets/voice,letters.mp3,Letters,level name
+assets/voice,numbers.mp3,Numbers,level name
+assets/voice,sentences.mp3,Sentences,level name
+assets/voice,what_do_you_want_to_learn.mp3,What do you want to learn?,"question, warm and inviting"
+assets/voice,letter_a.mp3,A,letter name
+assets/voice,letter_b.mp3,B,letter name
+assets/voice,letter_c.mp3,C,letter name
+assets/voice,letter_d.mp3,D,letter name
+assets/voice,letter_e.mp3,E,letter name
+assets/voice,letter_f.mp3,F,letter name
+assets/voice,letter_g.mp3,G,letter name
+assets/voice,letter_h.mp3,H,letter name
+assets/voice,letter_i.mp3,I,letter name
+assets/voice,letter_j.mp3,J,letter name
+assets/voice,letter_k.mp3,K,letter name
+assets/voice,letter_l.mp3,L,letter name
+assets/voice,letter_m.mp3,M,letter name
+assets/voice,letter_n.mp3,N,letter name
+assets/voice,letter_o.mp3,O,letter name
+assets/voice,letter_p.mp3,P,letter name
+assets/voice,letter_q.mp3,Q,letter name
+assets/voice,letter_r.mp3,R,letter name
+assets/voice,letter_s.mp3,S,letter name
+assets/voice,letter_t.mp3,T,letter name
+assets/voice,letter_u.mp3,U,letter name
+assets/voice,letter_v.mp3,V,letter name
+assets/voice,letter_w.mp3,W,letter name
+assets/voice,letter_x.mp3,X,letter name
+assets/voice,letter_y.mp3,Y,letter name
+assets/voice,letter_z.mp3,Z,letter name
+assets/voice,a_is_for_ant.mp3,A is for ant.,letter and its word
+assets/voice,b_is_for_ball.mp3,B is for ball.,letter and its word
+assets/voice,c_is_for_cake.mp3,C is for cake.,letter and its word
+assets/voice,d_is_for_dog.mp3,D is for dog.,letter and its word
+assets/voice,e_is_for_egg.mp3,E is for egg.,letter and its word
+assets/voice,f_is_for_fish.mp3,F is for fish.,letter and its word
+assets/voice,g_is_for_goat.mp3,G is for goat.,letter and its word
+assets/voice,h_is_for_hat.mp3,H is for hat.,letter and its word
+assets/voice,j_is_for_jump.mp3,J is for jump.,letter and its word
+assets/voice,k_is_for_kite.mp3,K is for kite.,letter and its word
+assets/voice,l_is_for_look.mp3,L is for look.,letter and its word
+assets/voice,m_is_for_moon.mp3,M is for moon.,letter and its word
+assets/voice,n_is_for_nut.mp3,N is for nut.,letter and its word
+assets/voice,p_is_for_pig.mp3,P is for pig.,letter and its word
+assets/voice,r_is_for_red.mp3,R is for red.,letter and its word
+assets/voice,s_is_for_sun.mp3,S is for sun.,letter and its word
+assets/voice,t_is_for_tree.mp3,T is for tree.,letter and its word
+assets/voice,v_is_for_van.mp3,V is for van.,letter and its word
+assets/voice,w_is_for_web.mp3,W is for web.,letter and its word
+assets/voice,y_is_for_yellow.mp3,Y is for yellow.,letter and its word
+assets/voice,z_is_for_zebra.mp3,Z is for zebra.,letter and its word
+assets/voice,put_the_letters_back.mp3,Put the letters back!,"instruction, warm and encouraging"
+assets/voice,put_the_letter_back.mp3,Put the letter back!,"instruction, warm and encouraging"
+assets/voice,put_the_words_in_the_sentence.mp3,Put the words in the sentence!,"instruction, warm and encouraging"
+assets/voice,put_the_number_back.mp3,Put the number back!,"instruction, warm and encouraging"
+assets/voice,put_them_all_in_the_shapes.mp3,Put them all in the shapes!,"instruction, warm and encouraging"
+assets/voice,good_job.mp3,Good job!,"praise, excited and happy"
+assets/voice,well_done.mp3,Well done!,"praise, excited and happy"
+assets/voice,yay.mp3,Yay!,"praise, excited and happy"
+assets/voice,amazing.mp3,Amazing!,"praise, excited and happy"
+assets/voice,lovely.mp3,Lovely!,"praise, excited and happy"
+assets/voice,clever.mp3,Clever!,"praise, excited and happy"
+assets/voice,you_did_it.mp3,You did it!,"praise, excited and happy"
+assets/voice,super.mp3,Super!,"praise, excited and happy"
+assets/voice,beautiful.mp3,Beautiful!,"praise, excited and happy"
+assets/voice,i_love_it.mp3,I love it!,"praise, excited and happy"
+assets/voice,you_are_special.mp3,You are special!,"praise, excited and happy"
+assets/voice,you_are_amazing.mp3,You are amazing!,"praise, excited and happy"
+assets/voice,wonderful.mp3,Wonderful!,"praise, excited and happy"
+assets/voice,fantastic.mp3,Fantastic!,"praise, excited and happy"
+assets/voice,excellent.mp3,Excellent!,"praise, excited and happy"
+assets/voice,good_thinking.mp3,Good thinking!,"praise, excited and happy"
+assets/voice,thats_beautiful.mp3,That's beautiful!,"praise, excited and happy"
+assets/voice,very_nice.mp3,Very nice!,"praise, excited and happy"
+assets/voice,i_am_proud_of_you.mp3,I am proud of you!,"praise, excited and happy"
+assets/voice,great_effort.mp3,Great effort!,"praise, excited and happy"
+assets/voice,what_a_lovely_idea.mp3,What a lovely idea!,"praise, excited and happy"
+assets/voice,brilliant.mp3,Brilliant!,"praise, excited and happy"
+assets/voice,outstanding.mp3,Outstanding!,"praise, excited and happy"
+assets/voice,super_effort.mp3,Super effort!,"praise, excited and happy"
+assets/voice,you_are_a_problemsolver.mp3,You are a problem-solver!,"praise, excited and happy"
+assets/voice,i_like_how_you_tried.mp3,I like how you tried!,"praise, excited and happy"
+assets/voice,you_did_that_all_by_yourself.mp3,You did that all by yourself!,"praise, excited and happy"
+assets/voice,keep_it_up.mp3,Keep it up!,"praise, excited and happy"
+assets/voice,you_should_be_proud.mp3,You should be proud!,"praise, excited and happy"
+assets/voice,incredible.mp3,Incredible!,"praise, excited and happy"
+assets/voice,magnificent.mp3,Magnificent!,"praise, excited and happy"
+assets/voice,spectacular.mp3,Spectacular!,"praise, excited and happy"
+assets/voice,you_are_a_star.mp3,You are a star!,"praise, excited and happy"
+assets/voice,you_are_a_fast_learner.mp3,You are a fast learner!,"praise, excited and happy"
+assets/voice,you_are_so_talented.mp3,You are so talented!,"praise, excited and happy"
+assets/voice,your_hard_work_paid_off.mp3,Your hard work paid off!,"praise, excited and happy"
+assets/voice,you_made_great_progress.mp3,You made great progress!,"praise, excited and happy"
+assets/voice,believe_in_yourself.mp3,Believe in yourself!,"praise, excited and happy"
+assets/voice,exceptional_work.mp3,Exceptional work!,"praise, excited and happy"
+assets/voice,remarkable_effort.mp3,Remarkable effort!,"praise, excited and happy"
+assets/voice,you_are_capable.mp3,You are capable!,"praise, excited and happy"
+assets/voice,you_are_independent.mp3,You are independent!,"praise, excited and happy"
+assets/voice,you_showed_determination.mp3,You showed determination!,"praise, excited and happy"
+assets/voice,you_handled_that_beautifully.mp3,You handled that beautifully!,"praise, excited and happy"
+assets/voice,your_patience_is_impressive.mp3,Your patience is impressive!,"praise, excited and happy"
+assets/voice,you_have_a_wonderful_attitude.mp3,You have a wonderful attitude!,"praise, excited and happy"
+assets/voice,you_are_becoming_stronger_every_day.mp3,You are becoming stronger every day!,"praise, excited and happy"
+assets/voice,be_proud_of_your_achievements.mp3,Be proud of your achievements!,"praise, excited and happy"
+assets/voice,i_believe_in_you.mp3,I believe in you.,"praise, excited and happy"
+assets/voice,i_love_your_effort.mp3,I love your effort.,"praise, excited and happy"
+assets/voice,you_make_me_smile.mp3,You make me smile.,"praise, excited and happy"
+assets/voice,i_am_proud_of_your_effort.mp3,I am proud of your effort.,"praise, excited and happy"
+assets/voice,every_day_you_learn_something_new.mp3,Every day you learn something new.,"praise, excited and happy"
+assets/voice,you_can_do_hard_things.mp3,You can do hard things.,"praise, excited and happy"
+assets/phonemes,sh.wav,sh,"letter sound /ʃ/ as in ship, held; no added 'uh'"
+assets/phonemes,ch.wav,ch,"letter sound /tʃ/ as in chip, short; no added 'uh'"
+assets/phonemes,th.wav,th,"letter sound /θ/ as in thank (unvoiced), held; no added 'uh'"
+assets/phonemes,th_v.wav,th_v,"letter sound /ð/ as in mother (voiced), held; no added 'uh'"
+assets/phonemes,ng.wav,ng,"letter sound /ŋ/ as in sing, held; no added 'uh'"
+assets/phonemes,ay.wav,ay,letter sound /eɪ/ as in play; no added 'uh'
+assets/phonemes,ee.wav,ee,letter sound /iː/ as in tree; no added 'uh'
+assets/phonemes,igh.wav,igh,letter sound /aɪ/ as in light; no added 'uh'
+assets/phonemes,oa.wav,oa,letter sound /oʊ/ as in boat; no added 'uh'
+assets/phonemes,oo.wav,oo,letter sound /uː/ as in moon; no added 'uh'
+assets/phonemes,oo_short.wav,oo_short,letter sound /ʊ/ as in book; no added 'uh'
+assets/phonemes,ue.wav,ue,letter sound /juː/ as in cue; no added 'uh'
+assets/phonemes,ar.wav,ar,letter sound /ɑːr/ as in star; no added 'uh'
+assets/phonemes,or.wav,or,letter sound /ɔːr/ as in fork; no added 'uh'
+assets/phonemes,er.wav,er,letter sound /ɜːr/ as in her; no added 'uh'
+assets/phonemes,ow.wav,ow,letter sound /aʊ/ as in cow; no added 'uh'
+assets/phonemes,aw.wav,aw,letter sound /ɔː/ as in saw; no added 'uh'
+assets/phonemes,uh.wav,uh,letter sound /ə/ as in the first sound of again (schwa); no added 'uh'

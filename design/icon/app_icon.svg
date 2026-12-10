@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<rect width="1024" height="1024" rx="224" fill="#F7C531"/>
+<circle cx="170" cy="200" r="26" fill="#FFFFFF" opacity="0.7"/><circle cx="860" cy="820" r="34" fill="#FFFFFF" opacity="0.7"/>
+<polygon points="850,150 870,196 916,216 870,236 850,282 830,236 784,216 830,196" fill="#FFFFFF" opacity="0.8"/>
+<polygon points="150,410 258,410 322,668 400,410 624,410 702,668 766,410 874,410 760,838 652,838 512,470 372,838 264,838" fill="#27356B" transform="translate(14 18)" opacity="0.25"/>
+<polygon points="150,410 258,410 322,668 400,410 624,410 702,668 766,410 874,410 760,838 652,838 512,470 372,838 264,838" fill="#E8452C"/>
+<g transform="translate(512 372) scale(3.1)">
+<polygon points="-30,0 30,0 0,-66" fill="#2B6FD6"/><polygon points="-21,-20 21,-20 15,-33 -15,-33" fill="#FFFFFF" opacity="0.9"/>
+<ellipse cx="0" cy="0" rx="32" ry="7" fill="#FFFFFF"/><circle cx="0" cy="-68" r="10" fill="#FFFFFF"/></g>
+<circle cx="452" cy="560" r="30" fill="#FFFFFF"/><circle cx="572" cy="560" r="30" fill="#FFFFFF"/>
+<circle cx="458" cy="564" r="15" fill="#1D2433"/><circle cx="578" cy="564" r="15" fill="#1D2433"/>
+</svg>

@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reader Animation Brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#fbfaf6; --panel:#fff; --ink:#1f2a44; --soft:#4b5468; --line:#e4e0d6; --accent:#2f7fb7;
+    --amber:#f0a500; --red:#e2463a; --chip:#f1ece2; --code:#f4f1ea; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#151a24; --panel:#1d2431; --ink:#eef1f6;
+    --soft:#b3bccb; --line:#2e3748; --chip:#2a3242; --code:#232b39; } }
+  :root[data-theme="dark"] { --bg:#151a24; --panel:#1d2431; --ink:#eef1f6; --soft:#b3bccb; --line:#2e3748; --chip:#2a3242; --code:#232b39; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:1040px; margin:0 auto; padding:32px 16px 80px; }
+  h1,h2,h3 { font-family:Fredoka,-apple-system,sans-serif; line-height:1.2; }
+  h1 { font-size:40px; margin:0 0 6px; } h2 { font-size:28px; margin:44px 0 10px; padding-top:12px; border-top:2px solid var(--line); }
+  h3 { font-size:20px; margin:24px 0 8px; }
+  .lead { color:var(--soft); font-size:18px; max-width:780px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin:16px 0; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:14px 16px; }
+  .card b { display:block; font-family:Fredoka,sans-serif; font-size:18px; margin-bottom:4px; }
+  table { width:100%; border-collapse:collapse; margin:12px 0; background:var(--panel); border:1px solid var(--line);
+    border-radius:12px; overflow:hidden; display:block; overflow-x:auto; }
+  th,td { text-align:left; vertical-align:top; padding:9px 12px; border-bottom:1px solid var(--line); }
+  th { background:var(--chip); font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--soft); white-space:nowrap; }
+  tr:last-child td { border-bottom:0; }
+  td.word { font-family:Fredoka,sans-serif; font-size:20px; font-weight:700; white-space:nowrap; }
+  code,.file { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:13.5px; background:var(--code); padding:1px 6px; border-radius:6px; }
+  pre { background:var(--code); border:1px solid var(--line); border-radius:12px; padding:14px 16px; white-space:pre-wrap;
+    font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace; }
+  ul { padding-left:22px; } li { margin:4px 0; }
+  .note { border-left:4px solid var(--amber); background:var(--panel); padding:10px 14px; border-radius:0 10px 10px 0; margin:14px 0; }
+  .rule { border-left-color:var(--red); }
+  .tag { display:inline-block; font-size:12px; font-weight:700; padding:2px 8px; border-radius:999px; background:var(--chip); color:var(--soft); vertical-align:2px; }
+  @media (max-width:640px) { h1 { font-size:32px; } }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Reader: animation brief (Lottie)</h1>
+<p class="lead">All the animated art Reader needs, for every word, letter and number, free and premium, delivered as <b>Lottie animated JSON</b> files. When a child finishes a word, the word turns into the real thing and comes alive: "cat" grows fur, ears and a swishing tail. The animals run, cheer and pull faces, and celebrations burst across the screen.</p>
+
+<div class="grid">
+  <div class="card"><b>60 words</b>Every word in the app, free and premium: it turns into the thing it spells, then moves in a loop.</div>
+  <div class="card"><b>26 letters</b>A to Z: each letter turns into a thing that starts with it ("B is for ball").</div>
+  <div class="card"><b>Numbers 1–10</b>Each number turns into that many things, plus the object counted; digits for 11–100.</div>
+  <div class="card"><b>8 animals × 10 moves</b>Run, cheer, jump, wave, peek, laugh, oops, sleep…</div>
+  <div class="card"><b>Celebrations</b>Puff, star burst, confetti, balloons, banner, sticker, unlock gift.</div>
+  <div class="card"><b>Premium</b>Treasure chest, and a sleeping padlock that wakes up.</div>
+</div>
+
+<div class="note rule"><b>Original work only.</b> Endless Reader is the inspiration for the feel, but nothing may be copied, traced or closely imitated from it or any other app. We must own the work or hold a licence for commercial use in a paid app.</div>
+
+<h2>1. Rules for every file</h2>
+<ul>
+  <li><b>Format:</b> Lottie JSON (Bodymovin 5.x), exported from After Effects with Bodymovin, or from LottieFiles / Lottie Creator. Plain <code>.json</code>, not <code>.lottie</code>.</li>
+  <li><b>Frame rate:</b> 30 fps (60 is fine too).</li>
+  <li><b>Shapes only.</b> No embedded images, no text layers (turn letters into shapes), no expressions, and no layer effects (blur, glow, drop shadow, fill effects). These don't play on phones. Gradients are fine. Use masks and mattes sparingly.</li>
+  <li><b>Transparent background</b> (no background layer).</li>
+  <li><b>Two named markers</b> for anything that keeps moving: <code>intro</code> (plays once, for example the word turning into the thing) and <code>loop</code> (repeats seamlessly; its last frame must flow into its first). One-shot animations need no markers.</li>
+  <li><b>Size:</b> words under 150 KB, animals under 250 KB, effects under 200 KB. Keep layers and points to what's needed, so it plays smoothly on cheap phones.</li>
+  <li><b>Colours</b> from the app palette: red #E8452C, blue #2B6FD6, amber #F0A500, green #2E9E6B, purple #7B3FA0, magenta #B01479, lime #7CB342, navy #28346A, star yellow #F7C531, paper #FBFAF6.</li>
+  <li><b>Style:</b> bright, flat, rounded and friendly, like the 5 word drawings and the bear in the test batch. Big eyes, rosy cheeks, never scary.</li>
+  <li><b>Check every file</b> in the LottieFiles preview before sending, and send a short MP4 or GIF of each with it.</li>
+</ul>
+
+<h2>2. Words: the word becomes the real thing <span class="tag">Must have</span></h2>
+<p>One file per word: <span class="file">words/&lt;word&gt;/word.json</span>. The app plays it at the moment a child finishes the word, under a yellow puff, exactly where the plain letters were. So:</p>
+<ul>
+  <li><b>Canvas:</b> 480 px tall. Width = the word's width + 40 px on each side.</li>
+  <li><b>Letters:</b> the word in lowercase, <b>Fredoka Bold at 300 px</b>, sitting along the bottom 300 px of the canvas, with <b>15 px</b> between letters. Thin letters (i, j, l, t, f) take up at least <b>135 px</b> each, centred in that space. The top 180 px is room for ears, candles, leaves and so on.</li>
+  <li><b><code>intro</code> (about 0.6 s):</b> the letters turn into the thing (fur grows, ears pop up, the icing drips), with a little squash-and-stretch pop.</li>
+  <li><b><code>loop</code> (2–3 s, seamless):</b> the thing is alive: tails swish, wheels turn, steam rises, and the whole word bobs or wobbles a little. The word must stay easy to read the whole time.</li>
+</ul>
+<h3>All 60 words (free and premium)</h3>
+<p>In the order the app lists them. "Has a drawing" means a still drawing already exists in the app; redo it as Lottie so every word matches. "Abstract" words aren't things you can hold, so they turn into a little scene that shows the meaning.</p>
+<table>
+<thead><tr><th>Word</th><th>Turns into (intro)</th><th>Keeps moving (loop)</th><th></th></tr></thead>
+<tbody>
+<tr><td class="word">ball</td><td>Red, white, blue and yellow beach-ball stripes, with a shine</td><td>A small ball bounces on each l, the word bounces too</td><td><span class="tag">has a drawing</span></td></tr>
+<tr><td class="word">cake</td><td>Sponge layers, a cream band, pink icing dripping over the tops</td><td>A candle on every letter, flames flickering; the cake jiggles</td><td><span class="tag">has a drawing</span></td></tr>
+<tr><td class="word">dog</td><td>Golden fur, a red collar band with a tag; floppy ears on the d</td><td>The tail on the g wags, ears flop, the word wiggles</td><td><span class="tag">has a drawing</span></td></tr>
+<tr><td class="word">eat</td><td>Letters made of a sandwich and fruit; a fork and spoon appear</td><td>Bites appear in the letters and fill back in, crumbs fall</td><td></td></tr>
+<tr><td class="word">fish</td><td>Blue scales, a fin on the f, a tail fin from the h</td><td>Bubbles rise, the word swims from side to side</td><td><span class="tag">has a drawing</span></td></tr>
+<tr><td class="word">sun</td><td>Warm yellow-orange glow, rays all round, a smile in the u</td><td>Rays turn slowly, the sun pulses</td><td><span class="tag">has a drawing</span></td></tr>
+<tr><td class="word">jump</td><td>Letters on springs</td><td>The letters jump one after another, a frog hops over them</td><td></td></tr>
+<tr><td class="word">kite</td><td>Diamond kite fabric; a string from the k; a bow tail from the e</td><td>The word sways in the wind, the bow tail flutters</td><td></td></tr>
+<tr><td class="word">moon</td><td>Pale silver-yellow with craters; a sleepy cap on the m</td><td>Stars twinkle, the moon rocks sleepily, the cap's tassel swings</td><td></td></tr>
+<tr><td class="word">big</td><td>Letters puff up huge, like balloons</td><td>They swell even bigger and spring back, wobbling</td><td></td></tr>
+<tr><td class="word">red</td><td>Shiny red, with cherries and a strawberry</td><td>The cherries swing, a red ball bounces past</td><td></td></tr>
+<tr><td class="word">run</td><td>Running shoes grow under the letters</td><td>The legs run on the spot, dust puffs, speed lines</td><td></td></tr>
+<tr><td class="word">play</td><td>Toy blocks and a yo-yo</td><td>Blocks stack up and tumble, the yo-yo spins</td><td></td></tr>
+<tr><td class="word">look</td><td>The two o's become big round eyes</td><td>The eyes look left and right and blink; a magnifying glass passes</td><td></td></tr>
+<tr><td class="word">cat</td><td>Orange tabby fur and stripes; ears pop up on the c; a tail curls out of the t</td><td>Tail swishes, ears twitch, whiskers wiggle, a slow blink</td><td></td></tr>
+<tr><td class="word">hat</td><td>Striped party-hat fabric; pompoms pop onto the h and t</td><td>Pompoms bounce, the letters bob</td><td></td></tr>
+<tr><td class="word">bed</td><td>A patchwork quilt; a pillow on the b; a teddy peeks out</td><td>"z z z" shapes float up, the quilt breathes slowly</td><td></td></tr>
+<tr><td class="word">box</td><td>Cardboard with a tape stripe; the flaps open</td><td>Flaps flap; a spring surprise pops out and back</td><td></td></tr>
+<tr><td class="word">cup</td><td>Shiny mug letters; a handle on the p</td><td>Steam curls rise, a little splash</td><td></td></tr>
+<tr><td class="word">bus</td><td>A yellow bus with a band of windows; wheels under the b and s</td><td>Wheels turn, the bus bounces gently, a puff from the back</td><td></td></tr>
+<tr><td class="word">pig</td><td>Pink with soft spots; ears and a snout appear</td><td>Curly tail spins, snout wiggles, ears flap</td><td></td></tr>
+<tr><td class="word">hen</td><td>White and brown feathers; a red comb on the h; a chick by the n</td><td>The hen pecks, the chick hops, a feather floats down</td><td></td></tr>
+<tr><td class="word">tree</td><td>Bark below, a leafy canopy on top; apples; a bird on the t</td><td>Leaves sway, an apple bounces, the bird hops</td><td></td></tr>
+<tr><td class="word">book</td><td>Open pages (two-tone stripes); a ribbon bookmark on the k</td><td>A page turns, the bookmark flutters</td><td></td></tr>
+<tr><td class="word">milk</td><td>White milk in carton colours, cow spots</td><td>The milk sloshes, a drop splashes into a crown</td><td></td></tr>
+<tr><td class="word">frog</td><td>Green with spots, a pale belly band; big eyes pop up on the o</td><td>Eyes blink, the tongue flicks at a fly, the letters hop</td><td></td></tr>
+<tr><td class="word">duck</td><td>Yellow feathers; an orange beak on the d; water below</td><td>Bobs on the water, ripples, splash drops</td><td></td></tr>
+<tr><td class="word">star</td><td>Shining gold</td><td>Sparkles twinkle at the tips, the letters pulse and gleam</td><td></td></tr>
+<tr><td class="word">rain</td><td>Grey-blue clouds sit on the letters</td><td>Raindrops fall, puddles ripple, an umbrella pops open</td><td></td></tr>
+<tr><td class="word">bird</td><td>Soft feathers; a little bird with wings on the b</td><td>Wings flap, the beak chirps open, a feather floats</td><td></td></tr>
+<tr><td class="word">happy</td><td>Rainbow colours, a smiley face in each round letter</td><td>Faces blink and grin wider, confetti falls</td><td></td></tr>
+<tr><td class="word">friend</td><td>Little arms join the letters hand in hand</td><td>They swing their hands and give a squeeze</td><td></td></tr>
+<tr><td class="word">because</td><td>A thought bubble rises from the letters</td><td>A light bulb switches on ("aha!"), a question mark becomes an exclamation mark</td><td><span class="tag">abstract</span></td></tr>
+<tr><td class="word">little</td><td>Tiny, cute letters; a little mouse</td><td>The mouse scurries along the letters, which tiptoe</td><td></td></tr>
+<tr><td class="word">water</td><td>Clear blue water with waves</td><td>Waves roll through the letters, drops drip and splash</td><td></td></tr>
+<tr><td class="word">green</td><td>Made of leaves and grass</td><td>Sprouts grow and wave, a ladybird walks along the top</td><td></td></tr>
+<tr><td class="word">yellow</td><td>Sunny lemon yellow; a duckling appears</td><td>The duckling waddles along the tops of the letters</td><td></td></tr>
+<tr><td class="word">funny</td><td>Clown polka dots; red noses on the u and n's</td><td>Noses bounce, the letters wobble as if laughing</td><td></td></tr>
+<tr><td class="word">under</td><td>A little bridge over the letters</td><td>A kitten hides under the u and peeks out</td><td><span class="tag">abstract</span></td></tr>
+<tr><td class="word">again</td><td>Circle arrows around the letters</td><td>The arrows go round and round, the letters roll over and back</td><td><span class="tag">abstract</span></td></tr>
+<tr><td class="word">school</td><td>Red brick; a bell on top of the h; a pencil</td><td>The bell rings, the pencil writes a little squiggle</td><td></td></tr>
+<tr><td class="word">mother</td><td>Warm colours and a heart; a mother duck</td><td>Ducklings follow the mother duck along the word</td><td></td></tr>
+<tr><td class="word">father</td><td>A father bear with a cub</td><td>The father bear lifts the cub high, the cub giggles</td><td></td></tr>
+<tr><td class="word">always</td><td>The sun on one side, the moon on the other</td><td>Day and night swap over the word, again and again</td><td><span class="tag">abstract</span></td></tr>
+<tr><td class="word">animal</td><td>A different animal print on each letter (zebra, leopard, giraffe, tiger, cow, panda)</td><td>Little ears twitch, tails swish</td><td></td></tr>
+<tr><td class="word">garden</td><td>Soil at the bottom; flowers grow out of the letters</td><td>Flowers sway, a bee buzzes from flower to flower</td><td></td></tr>
+<tr><td class="word">open</td><td>The o becomes a little door (or a gift box)</td><td>It swings open, sparkles spill out, it closes and opens again</td><td></td></tr>
+<tr><td class="word">sleep</td><td>Soft night blue with stars; a nightcap on the s</td><td>"z z z" shapes float, the letters breathe slowly</td><td></td></tr>
+<tr><td class="word">laugh</td><td>Letters with laughing faces</td><td>They shake with giggles, tears of joy</td><td></td></tr>
+<tr><td class="word">round</td><td>Made of balls and wheels</td><td>The round shapes roll and spin</td><td></td></tr>
+<tr><td class="word">people</td><td>Each letter becomes a different little person (a child, a grandma, a firefighter…)</td><td>They wave hello one after another</td><td></td></tr>
+<tr><td class="word">family</td><td>A family of animals, big to small</td><td>They lean in for a hug and wave</td><td></td></tr>
+<tr><td class="word">every</td><td>Every letter a different colour and pattern</td><td>The colours pass from letter to letter, sparkling</td><td><span class="tag">abstract</span></td></tr>
+<tr><td class="word">around</td><td>A little train track runs round the word</td><td>The train chugs around the letters</td><td><span class="tag">abstract</span></td></tr>
+<tr><td class="word">better</td><td>A plaster on a droopy letter</td><td>The plaster pops off, the letters perk up with a thumbs-up and sparkles</td><td><span class="tag">abstract</span></td></tr>
+<tr><td class="word">light</td><td>Glowing warm yellow; the i becomes a light bulb</td><td>The bulb glows brighter and softer, rays shimmer</td><td></td></tr>
+<tr><td class="word">night</td><td>Dark blue letters with stars and a crescent moon</td><td>An owl blinks on the n, stars twinkle</td><td></td></tr>
+<tr><td class="word">thank</td><td>A heart and a bow</td><td>The letters bow, a heart floats up</td><td><span class="tag">abstract</span></td></tr>
+<tr><td class="word">together</td><td>The letters become puzzle pieces</td><td>They click together and cheer</td><td><span class="tag">abstract</span></td></tr>
+<tr><td class="word">write</td><td>A pencil appears</td><td>The pencil draws the word in a bright line, then flourishes</td><td></td></tr>
+</tbody>
+</table>
+
+<h2>2b. Letters A to Z <span class="tag">Must have</span></h2>
+<p>In the Letters round a child puts a letter back together; then the app says "B says /b/… B is for ball", and the letter turns into its thing. One file per letter: <span class="file">letters/&lt;letter&gt;/letter.json</span>.</p>
+<ul>
+  <li><b>Canvas:</b> 480 px tall. Width = the two letters' width + 40 px on each side (from 242 px for "Ii" to 600 px for "Ww"). The capital and small letter together ("Bb") in Fredoka Bold at 300 px along the bottom 300 px, 15 px apart, centred; the top 180 px is room for what they turn into.</li>
+  <li><b><code>intro</code> (about 0.6 s):</b> the letters turn into the thing. <b><code>loop</code> (2–3 s):</b> the thing moves, and the letters stay readable.</li>
+  <li>Where the app already has a word for the letter, use that word's thing, so it matches what's said. For the 8 marked "new", I'll record "E is for egg" and the rest in the app's voice.</li>
+</ul>
+<table>
+<thead><tr><th>Letter</th><th>Is for</th><th>Idea</th></tr></thead>
+<tbody>
+<tr><td class="word">Aa</td><td>animal</td><td>Animal-print letters with little ears; a tail swishes</td></tr>
+<tr><td class="word">Bb</td><td>ball</td><td>Beach-ball stripes; the letters bounce like balls</td></tr>
+<tr><td class="word">Cc</td><td>cake</td><td>Cake layers with icing; a candle flickers on top</td></tr>
+<tr><td class="word">Dd</td><td>dog</td><td>Golden fur, floppy ears; a tail wags</td></tr>
+<tr><td class="word">Ee</td><td><b>egg</b> (new)</td><td>A speckled egg that wobbles, cracks, and a chick peeps out</td></tr>
+<tr><td class="word">Ff</td><td>fish</td><td>Blue scales, fins; bubbles rise as it swims</td></tr>
+<tr><td class="word">Gg</td><td>green</td><td>Leafy green; sprouts wave</td></tr>
+<tr><td class="word">Hh</td><td>hat</td><td>Party-hat stripes; a pompom bounces</td></tr>
+<tr><td class="word">Ii</td><td><b>insect</b> (new)</td><td>A friendly ladybird walks up the I; the dot of the i is its head</td></tr>
+<tr><td class="word">Jj</td><td>jump</td><td>On springs; the letters jump in turn</td></tr>
+<tr><td class="word">Kk</td><td>kite</td><td>Kite fabric; a bow tail flutters in the wind</td></tr>
+<tr><td class="word">Ll</td><td>look</td><td>Googly eyes appear on the letters, looking around</td></tr>
+<tr><td class="word">Mm</td><td>moon</td><td>Silver moon with craters; stars twinkle</td></tr>
+<tr><td class="word">Nn</td><td>night</td><td>Night blue with stars; an owl blinks</td></tr>
+<tr><td class="word">Oo</td><td><b>octopus</b> (new)</td><td>The O becomes an octopus's head; arms wave from the bottom</td></tr>
+<tr><td class="word">Pp</td><td>pig</td><td>Pink with a snout; the curly tail spins</td></tr>
+<tr><td class="word">Qq</td><td><b>queen</b> (new)</td><td>A jewelled crown lands on the Q; it sparkles</td></tr>
+<tr><td class="word">Rr</td><td>red</td><td>Shiny red with cherries swinging</td></tr>
+<tr><td class="word">Ss</td><td>sun</td><td>Warm yellow with turning rays</td></tr>
+<tr><td class="word">Tt</td><td>tree</td><td>Bark trunk, leafy top; leaves sway</td></tr>
+<tr><td class="word">Uu</td><td><b>umbrella</b> (new)</td><td>The U flips into an umbrella; rain bounces off it</td></tr>
+<tr><td class="word">Vv</td><td><b>van</b> (new)</td><td>A little van with wheels; it drives on the spot</td></tr>
+<tr><td class="word">Ww</td><td>water</td><td>Clear water; waves roll through it</td></tr>
+<tr><td class="word">Xx</td><td><b>box</b> (new; x is at the end, as in "box")</td><td>Cardboard; the flaps open and a surprise pops out</td></tr>
+<tr><td class="word">Yy</td><td>yellow</td><td>Lemon yellow; a duckling waddles along</td></tr>
+<tr><td class="word">Zz</td><td><b>zebra</b> (new)</td><td>Zebra stripes; a tail swishes, ears twitch</td></tr>
+</tbody>
+</table>
+
+<h2>2c. Numbers <span class="tag">Must have</span></h2>
+<p>In the Numbers round a child places the number, then counts that many objects into place, and the number is celebrated. Children aged 5–6 go up to 100.</p>
+<h3>1 to 10: the number becomes that many things</h3>
+<p>One file per number: <span class="file">numbers/&lt;n&gt;/number.json</span>. The canvas is 640 × 480 px; the numeral is Fredoka Bold at 300 px along the bottom 300 px, centred (for 10, the two digits 15 px apart), with room all round for the things it turns into. <code>intro</code>: the numeral turns into a character, and exactly that many things pop out around it. <code>loop</code>: they all move, and you can still count them.</p>
+<p>Also, for each number, <b>the object that is counted</b>: <span class="file">numbers/&lt;n&gt;/item.json</span>, 300 × 300, a small loop (it wiggles while waiting, and is dragged into place). It should match the number's things.</p>
+<table>
+<thead><tr><th>Number</th><th>Things</th><th>Idea</th></tr></thead>
+<tbody>
+<tr><td class="word">1</td><td>1 sun</td><td>The 1 gets a sunny face; one sun rises and smiles</td></tr>
+<tr><td class="word">2</td><td>2 balls</td><td>Two balls bounce in turn</td></tr>
+<tr><td class="word">3</td><td>3 ducks</td><td>Three ducks waddle past in a row</td></tr>
+<tr><td class="word">4</td><td>4 frogs</td><td>Four frogs hop on and off</td></tr>
+<tr><td class="word">5</td><td>5 stars</td><td>Five stars twinkle in a ring</td></tr>
+<tr><td class="word">6</td><td>6 fish</td><td>Six fish swim around the 6</td></tr>
+<tr><td class="word">7</td><td>7 ladybirds</td><td>Seven ladybirds walk along the 7</td></tr>
+<tr><td class="word">8</td><td>8 balloons</td><td>Eight balloons float and bob</td></tr>
+<tr><td class="word">9</td><td>9 bubbles</td><td>Nine bubbles float up and pop, then refill</td></tr>
+<tr><td class="word">10</td><td>10 flowers</td><td>Ten flowers grow around the 1 and 0 and sway</td></tr>
+</tbody>
+</table>
+<h3>11 to 100: digit characters <span class="tag">Should have</span></h3>
+<p>Bigger numbers are built from digits. Make each digit <b>0–9</b> a little character, so any number can celebrate: <span class="file">numbers/digits/&lt;d&gt;.json</span>, 300 × 480. Each is the digit in Fredoka Bold at 300 px with a face and little arms and feet. <code>intro</code>: the face pops on. <code>loop</code>: it bounces and waves; give each digit its own little dance.</p>
+
+<h2>3. The animals <span class="tag">Must have</span></h2>
+<p>The same 8 party-hat animals: <b>bear, elephant, fox, owl, penguin, rabbit, snail, turtle</b>. They run in the parade that knocks the letters away, cheer at the end, and count as the items in Numbers. One file per move: <span class="file">characters/&lt;animal&gt;/&lt;move&gt;.json</span>.</p>
+<ul>
+  <li><b>Canvas:</b> 400 × 450 px. Feet on the line y = 430, the animal centred, the same size in every move (so moves can follow each other without a jump).</li>
+</ul>
+<table>
+<thead><tr><th>Move</th><th>Kind</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><b>run</b></td><td>loop, ~0.5 s</td><td>A full run cycle facing right, for the parade (it replaces today's two still frames)</td></tr>
+<tr><td><b>idle</b></td><td>loop, 3 s</td><td>Breathing, a blink, a small look around</td></tr>
+<tr><td><b>wave</b></td><td>loop, 1 s</td><td>Waves hello, smiling</td></tr>
+<tr><td><b>cheer</b></td><td>loop, 1 s</td><td>Arms up, bouncing, big laugh</td></tr>
+<tr><td><b>jump</b></td><td>loop, 1.1 s</td><td>Jumps for joy, squash on landing</td></tr>
+<tr><td><b>peek</b></td><td>intro + loop</td><td>Head and paws pop up over the bottom edge, then a blink and a wink</td></tr>
+<tr><td><b>laugh</b></td><td>one-shot, 1 s</td><td>A big belly laugh</td></tr>
+<tr><td><b>oops</b></td><td>one-shot, 1 s</td><td>A gentle, funny "oops" (worried brows, then a smile): never sad</td></tr>
+<tr><td><b>sleep</b></td><td>loop, 3 s</td><td>Dozes off, with "z z z" shapes</td></tr>
+<tr><td><b>signature</b></td><td>one-shot, 1.5–2 s</td><td>Bear: hug and belly drum · Elephant: trumpets · Fox: chases its tail · Owl: turns its head right round · Penguin: belly slide · Rabbit: three quick hops · Snail: shell spin · Turtle: hides in its shell and pops out</td></tr>
+</tbody>
+</table>
+<p>The faces change inside the moves (happy, laugh, wow, wink, blink, oops, sleepy, talking), as in the bear test batch.</p>
+
+<h2>4. Celebrations and effects <span class="tag">Must have</span></h2>
+<table>
+<thead><tr><th>File</th><th>Kind</th><th>Canvas</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><span class="file">fx/puff.json</span></td><td>one-shot, 0.5 s</td><td>400×400</td><td>A soft yellow puff swells over the word and bursts (the word art appears under it)</td></tr>
+<tr><td><span class="file">fx/stars.json</span></td><td>one-shot, 2.5 s</td><td>1280×720</td><td>Soft yellow stars and sparkles burst from the centre, fly out, drift down and fade</td></tr>
+<tr><td><span class="file">fx/confetti.json</span></td><td>one-shot, 3 s</td><td>1280×720</td><td>Confetti in the app colours falls from the top, for a finished sentence</td></tr>
+<tr><td><span class="file">fx/balloons.json</span></td><td>one-shot, 3 s</td><td>1280×720</td><td>4 balloons float up from the bottom, strings swaying</td></tr>
+<tr><td><span class="file">fx/banner.json</span></td><td>intro + loop</td><td>800×240</td><td>A ribbon banner unfurls, with no text (the app writes "Hooray!" on it)</td></tr>
+<tr><td><span class="file">fx/sticker.json</span></td><td>one-shot, 0.6 s</td><td>160×160</td><td>A smiling star sticker pops onto a finished card</td></tr>
+<tr><td><span class="file">fx/unlock.json</span></td><td>one-shot, 3 s</td><td>600×600</td><td>A gift box wobbles, the lid pops off, stars burst out (when the app is unlocked)</td></tr>
+</tbody>
+</table>
+
+<h2>5. Premium <span class="tag">Should have</span></h2>
+<table>
+<thead><tr><th>File</th><th>Kind</th><th>Canvas</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><span class="file">premium/chest.json</span></td><td>loop, 2 s</td><td>400×400</td><td>A treasure chest that wiggles, its lid lifting a little, sparkles peeking out (for the Get Premium card)</td></tr>
+<tr><td><span class="file">premium/lock_sleep.json</span></td><td>loop, 3 s</td><td>160×160</td><td>A cute padlock character, eyes closed, "z z z" floating (on locked words)</td></tr>
+<tr><td><span class="file">premium/lock_open.json</span></td><td>one-shot, 1 s</td><td>160×160</td><td>The padlock wakes up, smiles, its shackle pops open, and it bounces away</td></tr>
+</tbody>
+</table>
+
+<h2>6. Prompts to paste</h2>
+<p>For an animator, or for an AI Lottie tool to make first drafts. Check every draft against the rules in section 1.</p>
+<h3>A word</h3>
+<pre>Lottie animation (Bodymovin JSON, 30 fps, shape layers only, no images, no text layers, no expressions, no effects, transparent background) for a preschool reading app.
+Canvas: [word width + 80] x 480 px. The lowercase word "cat" in Fredoka Bold at 300 px, letters along the bottom 300 px, 15 px between letters; thin letters (i, j, l, t, f) take up at least 135 px each.
+Marker "intro" (0.6 s): the letters turn into a cat: orange tabby fur with stripes covers them, pointy ears pop up on the c, a tail curls out of the t, with a squash-and-stretch pop.
+Marker "loop" (2.5 s, seamless): the tail swishes, the ears twitch, the whiskers wiggle, a slow blink, the whole word bobs gently. The word stays easy to read throughout.
+Style: bright, flat, rounded and friendly; colours from #E8452C #2B6FD6 #F0A500 #2E9E6B #7B3FA0 #F7C531; original design, not copying any existing app.</pre>
+<p>For the other words, change the word and the two marker lines using the table in section 2. For a letter, use the capital and small letter ("Bb") on a 480 px tall canvas (the letters' width + 80 px wide) and its idea from section 2b. For a number, use the numeral and its things from section 2c.</p>
+<h3>An animal move</h3>
+<pre>Lottie animation (Bodymovin JSON, 30 fps, shape layers only, no images, no expressions, no effects, transparent background) for a preschool reading app.
+Canvas 400 x 450 px, feet on y = 430, character centred. A friendly cartoon bear in a striped party hat with a blue pompom (same design as the attached bear).
+Move: "run": a seamless 0.5 s run cycle facing right, arms swinging, ears bouncing, a happy face.
+Style: flat, rounded, bright, big eyes, rosy cheeks, kind and funny. Same size and design in every move.</pre>
+<p>Change the animal and the move line using section 3.</p>
+<h3>An effect</h3>
+<pre>Lottie animation (Bodymovin JSON, 30 fps, shape layers only, no images, no effects, transparent background), one-shot, 2.5 s, canvas 1280 x 720.
+Soft yellow stars and sparkles (#F7C531, #FBE795, #F6D04F, a few small white ones) burst from the centre, fly out across the screen, drift down slowly, twinkle and fade out. For a children's app celebration.</pre>
+
+<h2>7. Sending them, and order</h2>
+<ol>
+  <li><b>First, as a test:</b> <span class="file">words/cat/word.json</span>, <span class="file">letters/b/letter.json</span>, <span class="file">numbers/3/number.json</span>, <span class="file">characters/bear/run.json</span> and <span class="file">fx/puff.json</span>. I'll add Lottie playback to the app and check them on screen before the rest is made.</li>
+  <li><b>Then:</b> the rest of the 60 words; all 26 letters; numbers 1–10 with their counted objects; all 8 animals' <b>run</b>, <b>cheer</b> and <b>peek</b>; and the celebrations.</li>
+  <li><b>Then:</b> digits 0–9, the remaining animal moves, and the premium animations.</li>
+</ol>
+<p>Put the files in one folder with the names above (<span class="file">words/</span>, <span class="file">characters/</span>, <span class="file">fx/</span>, <span class="file">premium/</span>), each with its MP4 or GIF preview, plus a short licence note saying the work is original and licensed for commercial use.</p>
+
+</main>
+</body>
+</html>

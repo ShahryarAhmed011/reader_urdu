@@ -1,0 +1,3169 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "starter",
+      "title": "Starter words",
+      "level": 1
+    },
+    {
+      "id": "level_1_b",
+      "title": "Level 1 pack B",
+      "level": 1
+    },
+    {
+      "id": "level_1_c",
+      "title": "Level 1 pack C",
+      "level": 1
+    },
+    {
+      "id": "level_1_d",
+      "title": "Level 1 pack D",
+      "level": 1
+    },
+    {
+      "id": "level_2_a",
+      "title": "Level 2 pack A",
+      "level": 2
+    },
+    {
+      "id": "level_2_b",
+      "title": "Level 2 pack B",
+      "level": 2
+    },
+    {
+      "id": "level_2_c",
+      "title": "Level 2 pack C",
+      "level": 2
+    },
+    {
+      "id": "level_1_e",
+      "title": "Level 1 pack E",
+      "level": 1
+    },
+    {
+      "id": "level_2_d",
+      "title": "Level 2 pack D",
+      "level": 2
+    }
+  ],
+  "young": [
+    "dog",
+    "sun",
+    "cat",
+    "hat",
+    "pig",
+    "hen",
+    "bed",
+    "cup",
+    "bus",
+    "box",
+    "red",
+    "big",
+    "run",
+    "ant",
+    "bag",
+    "bug",
+    "fox",
+    "jet",
+    "map",
+    "jam",
+    "pen",
+    "van",
+    "web",
+    "nut",
+    "egg",
+    "duck",
+    "fish",
+    "ball",
+    "moon",
+    "book",
+    "bird",
+    "eat",
+    "rain",
+    "look",
+    "bee",
+    "car",
+    "cow",
+    "owl",
+    "bell",
+    "boat",
+    "goat",
+    "ship",
+    "sock",
+    "leaf",
+    "snow",
+    "cake",
+    "kite",
+    "bike",
+    "tree",
+    "star",
+    "frog",
+    "milk",
+    "jump",
+    "crab",
+    "drum",
+    "gift",
+    "hand",
+    "lamp",
+    "nest",
+    "tent",
+    "open"
+  ],
+  "words": [
+    {
+      "id": "ball",
+      "text": "ball",
+      "pack": "starter",
+      "sounds": [
+        "b",
+        "aw",
+        "l",
+        "="
+      ],
+      "sentence": {
+        "text": "The dog can kick the red ball far!",
+        "blanks": [
+          "can",
+          "red",
+          "ball"
+        ]
+      },
+      "sentenceShort": {
+        "text": "Kick the red ball!",
+        "blanks": [
+          "red",
+          "ball"
+        ]
+      }
+    },
+    {
+      "id": "cake",
+      "text": "cake",
+      "pack": "starter",
+      "sounds": [
+        "k",
+        "ay",
+        "k",
+        ""
+      ],
+      "sentence": {
+        "text": "We will eat the big cake now.",
+        "blanks": [
+          "eat",
+          "big",
+          "cake"
+        ]
+      },
+      "sentenceShort": {
+        "text": "We eat the cake.",
+        "blanks": [
+          "eat",
+          "cake"
+        ]
+      }
+    },
+    {
+      "id": "dog",
+      "text": "dog",
+      "pack": "starter",
+      "sentence": {
+        "text": "My dog likes to run and play.",
+        "blanks": [
+          "dog",
+          "run",
+          "play"
+        ]
+      },
+      "sentenceShort": {
+        "text": "My dog can run.",
+        "blanks": [
+          "dog",
+          "run"
+        ]
+      }
+    },
+    {
+      "id": "eat",
+      "text": "eat",
+      "pack": "starter",
+      "sounds": [
+        "ee",
+        "=",
+        "t"
+      ],
+      "sentence": {
+        "text": "I like to eat a green apple.",
+        "blanks": [
+          "like",
+          "eat",
+          "green"
+        ]
+      },
+      "sentenceShort": {
+        "text": "I eat an apple.",
+        "blanks": [
+          "eat",
+          "apple"
+        ]
+      }
+    },
+    {
+      "id": "fish",
+      "text": "fish",
+      "pack": "starter",
+      "sounds": [
+        "f",
+        "i",
+        "sh",
+        "="
+      ],
+      "sentence": {
+        "text": "The little fish can swim fast.",
+        "blanks": [
+          "little",
+          "fish",
+          "can"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The fish can swim.",
+        "blanks": [
+          "fish",
+          "swim"
+        ]
+      }
+    },
+    {
+      "id": "sun",
+      "text": "sun",
+      "pack": "starter",
+      "sentence": {
+        "text": "The sun is up in the sky.",
+        "blanks": [
+          "sun",
+          "up",
+          "sky"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The sun is up.",
+        "blanks": [
+          "sun",
+          "up"
+        ]
+      }
+    },
+    {
+      "id": "jump",
+      "text": "jump",
+      "pack": "level_1_b",
+      "sentence": {
+        "text": "Can you jump over the box?",
+        "blanks": [
+          "you",
+          "jump",
+          "over"
+        ]
+      },
+      "sentenceShort": {
+        "text": "Jump over the box!",
+        "blanks": [
+          "jump",
+          "box"
+        ]
+      }
+    },
+    {
+      "id": "kite",
+      "text": "kite",
+      "pack": "level_1_b",
+      "sounds": [
+        "k",
+        "igh",
+        "t",
+        ""
+      ],
+      "sentence": {
+        "text": "Look at my kite go up!",
+        "blanks": [
+          "look",
+          "kite",
+          "up"
+        ]
+      },
+      "sentenceShort": {
+        "text": "My kite is up!",
+        "blanks": [
+          "kite",
+          "up"
+        ]
+      }
+    },
+    {
+      "id": "moon",
+      "text": "moon",
+      "pack": "level_1_b",
+      "sounds": [
+        "m",
+        "oo",
+        "=",
+        "n"
+      ],
+      "sentence": {
+        "text": "The moon is out at night.",
+        "blanks": [
+          "moon",
+          "out",
+          "night"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The moon is out.",
+        "blanks": [
+          "moon",
+          "out"
+        ]
+      }
+    },
+    {
+      "id": "big",
+      "text": "big",
+      "pack": "level_1_b",
+      "sentence": {
+        "text": "A big bear sat on my bed.",
+        "blanks": [
+          "big",
+          "bear",
+          "bed"
+        ]
+      },
+      "sentenceShort": {
+        "text": "A big bear sat.",
+        "blanks": [
+          "big",
+          "bear"
+        ]
+      }
+    },
+    {
+      "id": "red",
+      "text": "red",
+      "pack": "level_1_b",
+      "sentence": {
+        "text": "She has a red hat on.",
+        "blanks": [
+          "she",
+          "red",
+          "hat"
+        ]
+      },
+      "sentenceShort": {
+        "text": "Her hat is red.",
+        "blanks": [
+          "hat",
+          "red"
+        ]
+      }
+    },
+    {
+      "id": "run",
+      "text": "run",
+      "pack": "level_1_b",
+      "sentence": {
+        "text": "We run to the park and back.",
+        "blanks": [
+          "run",
+          "park",
+          "back"
+        ]
+      },
+      "sentenceShort": {
+        "text": "We run fast.",
+        "blanks": [
+          "run",
+          "fast"
+        ]
+      }
+    },
+    {
+      "id": "play",
+      "text": "play",
+      "pack": "level_1_b",
+      "sounds": [
+        "p",
+        "l",
+        "ay",
+        "="
+      ],
+      "sentence": {
+        "text": "Come and play a game with me.",
+        "blanks": [
+          "come",
+          "play",
+          "game"
+        ]
+      },
+      "sentenceShort": {
+        "text": "Come and play!",
+        "blanks": [
+          "come",
+          "play"
+        ]
+      }
+    },
+    {
+      "id": "look",
+      "text": "look",
+      "pack": "level_1_b",
+      "sounds": [
+        "l",
+        "oo_short",
+        "=",
+        "k"
+      ],
+      "sentence": {
+        "text": "Please look at the funny cat.",
+        "blanks": [
+          "look",
+          "funny",
+          "cat"
+        ]
+      },
+      "sentenceShort": {
+        "text": "Look at the cat.",
+        "blanks": [
+          "look",
+          "cat"
+        ]
+      }
+    },
+    {
+      "id": "cat",
+      "text": "cat",
+      "pack": "level_1_c",
+      "sentence": {
+        "text": "The cat naps on a soft rug.",
+        "blanks": [
+          "cat",
+          "naps",
+          "soft"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The cat naps.",
+        "blanks": [
+          "cat",
+          "naps"
+        ]
+      }
+    },
+    {
+      "id": "hat",
+      "text": "hat",
+      "pack": "level_1_c",
+      "sentence": {
+        "text": "His hat blew off in the wind.",
+        "blanks": [
+          "hat",
+          "off",
+          "wind"
+        ]
+      },
+      "sentenceShort": {
+        "text": "His hat blew off.",
+        "blanks": [
+          "hat",
+          "off"
+        ]
+      }
+    },
+    {
+      "id": "bed",
+      "text": "bed",
+      "pack": "level_1_c",
+      "sentence": {
+        "text": "I go to bed when it is dark.",
+        "blanks": [
+          "go",
+          "bed",
+          "dark"
+        ]
+      },
+      "sentenceShort": {
+        "text": "I go to bed.",
+        "blanks": [
+          "go",
+          "bed"
+        ]
+      }
+    },
+    {
+      "id": "box",
+      "text": "box",
+      "pack": "level_1_c",
+      "sentence": {
+        "text": "What is in the blue box?",
+        "blanks": [
+          "what",
+          "blue",
+          "box"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The box is blue.",
+        "blanks": [
+          "box",
+          "blue"
+        ]
+      }
+    },
+    {
+      "id": "cup",
+      "text": "cup",
+      "pack": "level_1_c",
+      "sentence": {
+        "text": "My cup is full of cold milk.",
+        "blanks": [
+          "cup",
+          "full",
+          "milk"
+        ]
+      },
+      "sentenceShort": {
+        "text": "My cup is full.",
+        "blanks": [
+          "cup",
+          "full"
+        ]
+      }
+    },
+    {
+      "id": "bus",
+      "text": "bus",
+      "pack": "level_1_c",
+      "sentence": {
+        "text": "The yellow bus stops for us.",
+        "blanks": [
+          "yellow",
+          "bus",
+          "stops"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The bus stops.",
+        "blanks": [
+          "bus",
+          "stops"
+        ]
+      }
+    },
+    {
+      "id": "pig",
+      "text": "pig",
+      "pack": "level_1_c",
+      "sentence": {
+        "text": "A pink pig rolls in the mud.",
+        "blanks": [
+          "pink",
+          "pig",
+          "mud"
+        ]
+      },
+      "sentenceShort": {
+        "text": "A pig likes mud.",
+        "blanks": [
+          "pig",
+          "mud"
+        ]
+      }
+    },
+    {
+      "id": "hen",
+      "text": "hen",
+      "pack": "level_1_c",
+      "sentence": {
+        "text": "The hen sat on six eggs.",
+        "blanks": [
+          "hen",
+          "six",
+          "eggs"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The hen has eggs.",
+        "blanks": [
+          "hen",
+          "eggs"
+        ]
+      }
+    },
+    {
+      "id": "tree",
+      "text": "tree",
+      "pack": "level_1_d",
+      "sounds": [
+        "t",
+        "r",
+        "ee",
+        "="
+      ],
+      "sentence": {
+        "text": "A bird made a nest in the tree.",
+        "blanks": [
+          "bird",
+          "nest",
+          "tree"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The tree has a nest.",
+        "blanks": [
+          "tree",
+          "nest"
+        ]
+      }
+    },
+    {
+      "id": "book",
+      "text": "book",
+      "pack": "level_1_d",
+      "sounds": [
+        "b",
+        "oo_short",
+        "=",
+        "k"
+      ],
+      "sentence": {
+        "text": "Dad reads a good book to me.",
+        "blanks": [
+          "reads",
+          "good",
+          "book"
+        ]
+      },
+      "sentenceShort": {
+        "text": "Dad reads a book.",
+        "blanks": [
+          "reads",
+          "book"
+        ]
+      }
+    },
+    {
+      "id": "milk",
+      "text": "milk",
+      "pack": "level_1_d",
+      "sentence": {
+        "text": "The kitten drinks warm milk.",
+        "blanks": [
+          "kitten",
+          "warm",
+          "milk"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The kitten drinks milk.",
+        "blanks": [
+          "kitten",
+          "milk"
+        ]
+      }
+    },
+    {
+      "id": "frog",
+      "text": "frog",
+      "pack": "level_1_d",
+      "sentence": {
+        "text": "A green frog hops into the pond.",
+        "blanks": [
+          "green",
+          "frog",
+          "pond"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The frog hops.",
+        "blanks": [
+          "frog",
+          "hops"
+        ]
+      }
+    },
+    {
+      "id": "duck",
+      "text": "duck",
+      "pack": "level_1_d",
+      "sounds": [
+        "d",
+        "u",
+        "k",
+        "="
+      ],
+      "sentence": {
+        "text": "The duck swims with her babies.",
+        "blanks": [
+          "duck",
+          "swims",
+          "babies"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The duck swims.",
+        "blanks": [
+          "duck",
+          "swims"
+        ]
+      }
+    },
+    {
+      "id": "star",
+      "text": "star",
+      "pack": "level_1_d",
+      "sounds": [
+        "s",
+        "t",
+        "ar",
+        "="
+      ],
+      "sentence": {
+        "text": "I see one bright star tonight.",
+        "blanks": [
+          "one",
+          "bright",
+          "star"
+        ]
+      },
+      "sentenceShort": {
+        "text": "I see a star.",
+        "blanks": [
+          "see",
+          "star"
+        ]
+      }
+    },
+    {
+      "id": "rain",
+      "text": "rain",
+      "pack": "level_1_d",
+      "sounds": [
+        "r",
+        "ay",
+        "=",
+        "n"
+      ],
+      "sentence": {
+        "text": "We splash when the rain comes down.",
+        "blanks": [
+          "splash",
+          "rain",
+          "down"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The rain comes down.",
+        "blanks": [
+          "rain",
+          "down"
+        ]
+      }
+    },
+    {
+      "id": "bird",
+      "text": "bird",
+      "pack": "level_1_d",
+      "sounds": [
+        "b",
+        "er",
+        "=",
+        "d"
+      ],
+      "sentence": {
+        "text": "That small bird can sing a song.",
+        "blanks": [
+          "small",
+          "bird",
+          "song"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The bird can sing.",
+        "blanks": [
+          "bird",
+          "sing"
+        ]
+      }
+    },
+    {
+      "id": "happy",
+      "text": "happy",
+      "pack": "level_2_a",
+      "sounds": [
+        "h",
+        "a",
+        "p",
+        "=",
+        "ee"
+      ],
+      "sentence": {
+        "text": "I am happy because you came.",
+        "blanks": [
+          "happy",
+          "because",
+          "came"
+        ]
+      },
+      "sentenceLong": {
+        "text": "I am happy because you came to play with me.",
+        "blanks": [
+          "happy",
+          "because",
+          "play"
+        ]
+      }
+    },
+    {
+      "id": "friend",
+      "text": "friend",
+      "pack": "level_2_a",
+      "sounds": [
+        "f",
+        "r",
+        "e",
+        "=",
+        "n",
+        "d"
+      ],
+      "sentence": {
+        "text": "My friend gave me a blue hat.",
+        "blanks": [
+          "friend",
+          "gave",
+          "blue"
+        ]
+      },
+      "sentenceLong": {
+        "text": "My friend gave me a blue hat to keep me warm.",
+        "blanks": [
+          "friend",
+          "gave",
+          "warm"
+        ]
+      }
+    },
+    {
+      "id": "because",
+      "text": "because",
+      "pack": "level_2_a",
+      "abstract": true,
+      "sounds": [
+        "b",
+        "ee",
+        "k",
+        "u",
+        "=",
+        "z",
+        ""
+      ],
+      "sentence": {
+        "text": "We stay inside because it is wet.",
+        "blanks": [
+          "stay",
+          "because",
+          "wet"
+        ]
+      },
+      "sentenceLong": {
+        "text": "We stay inside and play games because it is wet outside.",
+        "blanks": [
+          "stay",
+          "because",
+          "outside"
+        ]
+      }
+    },
+    {
+      "id": "little",
+      "text": "little",
+      "pack": "level_2_a",
+      "sounds": [
+        "l",
+        "i",
+        "t",
+        "=",
+        "l",
+        ""
+      ],
+      "sentence": {
+        "text": "A little mouse hides under the chair.",
+        "blanks": [
+          "little",
+          "hides",
+          "chair"
+        ]
+      },
+      "sentenceLong": {
+        "text": "A little mouse hides under the chair where it feels safe.",
+        "blanks": [
+          "little",
+          "hides",
+          "safe"
+        ]
+      }
+    },
+    {
+      "id": "water",
+      "text": "water",
+      "pack": "level_2_a",
+      "sounds": [
+        "w",
+        "aw",
+        "t",
+        "er",
+        "="
+      ],
+      "sentence": {
+        "text": "Plants need water and sun to grow.",
+        "blanks": [
+          "need",
+          "water",
+          "grow"
+        ]
+      },
+      "sentenceLong": {
+        "text": "Plants need water and sun to grow tall and strong.",
+        "blanks": [
+          "water",
+          "grow",
+          "strong"
+        ]
+      }
+    },
+    {
+      "id": "green",
+      "text": "green",
+      "pack": "level_2_a",
+      "sounds": [
+        "g",
+        "r",
+        "ee",
+        "=",
+        "n"
+      ],
+      "sentence": {
+        "text": "The green leaves turn brown in fall.",
+        "blanks": [
+          "green",
+          "leaves",
+          "brown"
+        ]
+      },
+      "sentenceLong": {
+        "text": "The green leaves turn brown in fall and drop to the ground.",
+        "blanks": [
+          "green",
+          "brown",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "yellow",
+      "text": "yellow",
+      "pack": "level_2_a",
+      "sounds": [
+        "y",
+        "e",
+        "l",
+        "=",
+        "oa",
+        "="
+      ],
+      "sentence": {
+        "text": "She picked a yellow flower for Mom.",
+        "blanks": [
+          "picked",
+          "yellow",
+          "flower"
+        ]
+      },
+      "sentenceLong": {
+        "text": "She picked a pretty yellow flower to give to Mom.",
+        "blanks": [
+          "picked",
+          "yellow",
+          "flower"
+        ]
+      }
+    },
+    {
+      "id": "funny",
+      "text": "funny",
+      "pack": "level_2_a",
+      "sounds": [
+        "f",
+        "u",
+        "n",
+        "=",
+        "ee"
+      ],
+      "sentence": {
+        "text": "The funny clown made us all laugh.",
+        "blanks": [
+          "funny",
+          "clown",
+          "laugh"
+        ]
+      },
+      "sentenceLong": {
+        "text": "The funny clown made us all laugh and clap our hands.",
+        "blanks": [
+          "funny",
+          "laugh",
+          "clap"
+        ]
+      }
+    },
+    {
+      "id": "under",
+      "text": "under",
+      "pack": "level_2_a",
+      "abstract": true,
+      "sounds": [
+        "u",
+        "n",
+        "d",
+        "er",
+        "="
+      ],
+      "sentence": {
+        "text": "The ball rolled under the big table.",
+        "blanks": [
+          "rolled",
+          "under",
+          "table"
+        ]
+      },
+      "sentenceLong": {
+        "text": "The ball rolled under the big table where I cannot reach.",
+        "blanks": [
+          "rolled",
+          "under",
+          "reach"
+        ]
+      }
+    },
+    {
+      "id": "again",
+      "text": "again",
+      "pack": "level_2_a",
+      "abstract": true,
+      "sounds": [
+        "uh",
+        "g",
+        "e",
+        "=",
+        "n"
+      ],
+      "sentence": {
+        "text": "Please read that story to me again.",
+        "blanks": [
+          "read",
+          "story",
+          "again"
+        ]
+      },
+      "sentenceLong": {
+        "text": "Please read that story to me again before I go to sleep.",
+        "blanks": [
+          "read",
+          "story",
+          "again"
+        ]
+      }
+    },
+    {
+      "id": "school",
+      "text": "school",
+      "pack": "level_2_b",
+      "sounds": [
+        "s",
+        "k",
+        "=",
+        "oo",
+        "=",
+        "l"
+      ],
+      "sentence": {
+        "text": "We walk to school every morning.",
+        "blanks": [
+          "walk",
+          "school",
+          "morning"
+        ]
+      },
+      "sentenceLong": {
+        "text": "We walk to school every morning with our bags on our backs.",
+        "blanks": [
+          "walk",
+          "school",
+          "bags"
+        ]
+      }
+    },
+    {
+      "id": "mother",
+      "text": "mother",
+      "pack": "level_2_b",
+      "sounds": [
+        "m",
+        "u",
+        "th_v",
+        "=",
+        "er",
+        "="
+      ],
+      "sentence": {
+        "text": "My mother bakes bread on Sunday.",
+        "blanks": [
+          "mother",
+          "bakes",
+          "bread"
+        ]
+      },
+      "sentenceLong": {
+        "text": "My mother bakes warm bread for the family on Sunday.",
+        "blanks": [
+          "mother",
+          "bakes",
+          "bread"
+        ]
+      }
+    },
+    {
+      "id": "father",
+      "text": "father",
+      "pack": "level_2_b",
+      "sounds": [
+        "f",
+        "ah",
+        "th_v",
+        "=",
+        "er",
+        "="
+      ],
+      "sentence": {
+        "text": "My father fixes the old bike.",
+        "blanks": [
+          "father",
+          "fixes",
+          "bike"
+        ]
+      },
+      "sentenceLong": {
+        "text": "My father fixes the old bike so I can ride it.",
+        "blanks": [
+          "father",
+          "fixes",
+          "ride"
+        ]
+      }
+    },
+    {
+      "id": "always",
+      "text": "always",
+      "pack": "level_2_b",
+      "abstract": true,
+      "sounds": [
+        "aw",
+        "l",
+        "w",
+        "ay",
+        "=",
+        "z"
+      ],
+      "sentence": {
+        "text": "I always brush my teeth at night.",
+        "blanks": [
+          "always",
+          "brush",
+          "teeth"
+        ]
+      },
+      "sentenceLong": {
+        "text": "I always brush my teeth at night before I go to bed.",
+        "blanks": [
+          "always",
+          "brush",
+          "teeth"
+        ]
+      }
+    },
+    {
+      "id": "animal",
+      "text": "animal",
+      "pack": "level_2_b",
+      "sounds": [
+        "a",
+        "n",
+        "i",
+        "m",
+        "uh",
+        "l"
+      ],
+      "sentence": {
+        "text": "Which animal has a very long neck?",
+        "blanks": [
+          "animal",
+          "long",
+          "neck"
+        ]
+      },
+      "sentenceLong": {
+        "text": "Which animal has a very long neck and eats from tall trees?",
+        "blanks": [
+          "animal",
+          "neck",
+          "trees"
+        ]
+      }
+    },
+    {
+      "id": "garden",
+      "text": "garden",
+      "pack": "level_2_b",
+      "sounds": [
+        "g",
+        "ar",
+        "=",
+        "d",
+        "uh",
+        "n"
+      ],
+      "sentence": {
+        "text": "Grandma grows beans in her garden.",
+        "blanks": [
+          "grows",
+          "beans",
+          "garden"
+        ]
+      },
+      "sentenceLong": {
+        "text": "Grandma grows green beans in her garden behind the house.",
+        "blanks": [
+          "grows",
+          "beans",
+          "garden"
+        ]
+      }
+    },
+    {
+      "id": "open",
+      "text": "open",
+      "pack": "level_2_b",
+      "sounds": [
+        "oa",
+        "p",
+        "uh",
+        "n"
+      ],
+      "sentence": {
+        "text": "Please open the door for the puppy.",
+        "blanks": [
+          "open",
+          "door",
+          "puppy"
+        ]
+      },
+      "sentenceShort": {
+        "text": "Open the door!",
+        "blanks": [
+          "open",
+          "door"
+        ]
+      }
+    },
+    {
+      "id": "sleep",
+      "text": "sleep",
+      "pack": "level_2_b",
+      "sounds": [
+        "s",
+        "l",
+        "ee",
+        "=",
+        "p"
+      ],
+      "sentence": {
+        "text": "Bears sleep in a cave all winter.",
+        "blanks": [
+          "sleep",
+          "cave",
+          "winter"
+        ]
+      },
+      "sentenceLong": {
+        "text": "Bears sleep in a dark cave all winter until spring comes.",
+        "blanks": [
+          "sleep",
+          "cave",
+          "spring"
+        ]
+      }
+    },
+    {
+      "id": "laugh",
+      "text": "laugh",
+      "pack": "level_2_b",
+      "sounds": [
+        "l",
+        "a",
+        "=",
+        "f",
+        "="
+      ],
+      "sentence": {
+        "text": "We laugh when the baby makes faces.",
+        "blanks": [
+          "laugh",
+          "baby",
+          "faces"
+        ]
+      },
+      "sentenceLong": {
+        "text": "We all laugh out loud when the baby makes funny faces.",
+        "blanks": [
+          "laugh",
+          "baby",
+          "faces"
+        ]
+      }
+    },
+    {
+      "id": "round",
+      "text": "round",
+      "pack": "level_2_b",
+      "sounds": [
+        "r",
+        "ow",
+        "=",
+        "n",
+        "d"
+      ],
+      "sentence": {
+        "text": "The wheel is round and it spins.",
+        "blanks": [
+          "wheel",
+          "round",
+          "spins"
+        ]
+      },
+      "sentenceLong": {
+        "text": "The wheel is round and it spins fast when we ride.",
+        "blanks": [
+          "wheel",
+          "round",
+          "spins"
+        ]
+      }
+    },
+    {
+      "id": "people",
+      "text": "people",
+      "pack": "level_2_c",
+      "sounds": [
+        "p",
+        "ee",
+        "=",
+        "p",
+        "l",
+        ""
+      ],
+      "sentence": {
+        "text": "Many people wait for the train.",
+        "blanks": [
+          "people",
+          "wait",
+          "train"
+        ]
+      },
+      "sentenceLong": {
+        "text": "Many people wait at the station for the morning train.",
+        "blanks": [
+          "people",
+          "wait",
+          "train"
+        ]
+      }
+    },
+    {
+      "id": "family",
+      "text": "family",
+      "pack": "level_2_c",
+      "sounds": [
+        "f",
+        "a",
+        "m",
+        "i",
+        "l",
+        "ee"
+      ],
+      "sentence": {
+        "text": "My family eats dinner at six.",
+        "blanks": [
+          "family",
+          "dinner",
+          "six"
+        ]
+      },
+      "sentenceLong": {
+        "text": "My whole family eats dinner at the table at six.",
+        "blanks": [
+          "family",
+          "dinner",
+          "table"
+        ]
+      }
+    },
+    {
+      "id": "every",
+      "text": "every",
+      "pack": "level_2_c",
+      "abstract": true,
+      "sounds": [
+        "e",
+        "v",
+        "",
+        "r",
+        "ee"
+      ],
+      "sentence": {
+        "text": "It snows here every single winter.",
+        "blanks": [
+          "snows",
+          "every",
+          "winter"
+        ]
+      },
+      "sentenceLong": {
+        "text": "It snows here every single winter and we build a snowman.",
+        "blanks": [
+          "snows",
+          "every",
+          "snowman"
+        ]
+      }
+    },
+    {
+      "id": "around",
+      "text": "around",
+      "pack": "level_2_c",
+      "abstract": true,
+      "sounds": [
+        "uh",
+        "r",
+        "ow",
+        "=",
+        "n",
+        "d"
+      ],
+      "sentence": {
+        "text": "The dog runs around the yard.",
+        "blanks": [
+          "runs",
+          "around",
+          "yard"
+        ]
+      },
+      "sentenceLong": {
+        "text": "The happy dog runs around the yard all day long.",
+        "blanks": [
+          "runs",
+          "around",
+          "yard"
+        ]
+      }
+    },
+    {
+      "id": "better",
+      "text": "better",
+      "pack": "level_2_c",
+      "abstract": true,
+      "sounds": [
+        "b",
+        "e",
+        "t",
+        "=",
+        "er",
+        "="
+      ],
+      "sentence": {
+        "text": "I feel better after a long nap.",
+        "blanks": [
+          "feel",
+          "better",
+          "nap"
+        ]
+      },
+      "sentenceLong": {
+        "text": "I feel much better after a long nap in the afternoon.",
+        "blanks": [
+          "feel",
+          "better",
+          "nap"
+        ]
+      }
+    },
+    {
+      "id": "light",
+      "text": "light",
+      "pack": "level_2_c",
+      "sounds": [
+        "l",
+        "igh",
+        "=",
+        "=",
+        "t"
+      ],
+      "sentence": {
+        "text": "Turn on the light so we can see.",
+        "blanks": [
+          "light",
+          "we",
+          "see"
+        ]
+      },
+      "sentenceLong": {
+        "text": "Turn on the light so we can see in the dark room.",
+        "blanks": [
+          "light",
+          "see",
+          "dark"
+        ]
+      }
+    },
+    {
+      "id": "night",
+      "text": "night",
+      "pack": "level_2_c",
+      "sounds": [
+        "n",
+        "igh",
+        "=",
+        "=",
+        "t"
+      ],
+      "sentence": {
+        "text": "Owls hunt at night when it is quiet.",
+        "blanks": [
+          "hunt",
+          "night",
+          "quiet"
+        ]
+      },
+      "sentenceLong": {
+        "text": "Owls hunt at night when it is quiet and everyone is asleep.",
+        "blanks": [
+          "hunt",
+          "night",
+          "asleep"
+        ]
+      }
+    },
+    {
+      "id": "thank",
+      "text": "thank",
+      "pack": "level_2_c",
+      "abstract": true,
+      "sounds": [
+        "th",
+        "=",
+        "a",
+        "n",
+        "k"
+      ],
+      "sentence": {
+        "text": "We thank the driver and wave goodbye.",
+        "blanks": [
+          "thank",
+          "driver",
+          "wave"
+        ]
+      },
+      "sentenceLong": {
+        "text": "We thank the kind driver and wave goodbye as we leave.",
+        "blanks": [
+          "thank",
+          "driver",
+          "wave"
+        ]
+      }
+    },
+    {
+      "id": "together",
+      "text": "together",
+      "pack": "level_2_c",
+      "abstract": true,
+      "sounds": [
+        "t",
+        "uh",
+        "g",
+        "e",
+        "th_v",
+        "=",
+        "er",
+        "="
+      ],
+      "sentence": {
+        "text": "We build a tall tower together.",
+        "blanks": [
+          "build",
+          "tower",
+          "together"
+        ]
+      },
+      "sentenceLong": {
+        "text": "We build a tall tower together with all of our blocks.",
+        "blanks": [
+          "build",
+          "tower",
+          "together"
+        ]
+      }
+    },
+    {
+      "id": "write",
+      "text": "write",
+      "pack": "level_2_c",
+      "sounds": [
+        "",
+        "r",
+        "igh",
+        "t",
+        ""
+      ],
+      "sentence": {
+        "text": "I write my name with a pencil.",
+        "blanks": [
+          "write",
+          "name",
+          "pencil"
+        ]
+      },
+      "sentenceLong": {
+        "text": "I write my name with a pencil on the first page.",
+        "blanks": [
+          "write",
+          "name",
+          "pencil"
+        ]
+      }
+    },
+    {
+      "id": "ant",
+      "text": "ant",
+      "pack": "level_1_e",
+      "sounds": [
+        "a",
+        "n",
+        "t"
+      ],
+      "sentence": {
+        "text": "The ant can carry a big leaf.",
+        "blanks": [
+          "ant",
+          "carry",
+          "leaf"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The ant is small.",
+        "blanks": [
+          "ant",
+          "small"
+        ]
+      }
+    },
+    {
+      "id": "bag",
+      "text": "bag",
+      "pack": "level_1_e",
+      "sounds": [
+        "b",
+        "a",
+        "g"
+      ],
+      "sentence": {
+        "text": "Put your book in the red bag.",
+        "blanks": [
+          "book",
+          "red",
+          "bag"
+        ]
+      },
+      "sentenceShort": {
+        "text": "My bag is red.",
+        "blanks": [
+          "bag",
+          "red"
+        ]
+      }
+    },
+    {
+      "id": "bug",
+      "text": "bug",
+      "pack": "level_1_e",
+      "sounds": [
+        "b",
+        "u",
+        "g"
+      ],
+      "sentence": {
+        "text": "A tiny bug sat on the rose.",
+        "blanks": [
+          "tiny",
+          "bug",
+          "rose"
+        ]
+      },
+      "sentenceShort": {
+        "text": "I see a bug.",
+        "blanks": [
+          "see",
+          "bug"
+        ]
+      }
+    },
+    {
+      "id": "fox",
+      "text": "fox",
+      "pack": "level_1_e",
+      "sounds": [
+        "f",
+        "o",
+        "x"
+      ],
+      "sentence": {
+        "text": "The fox hid in the tall grass.",
+        "blanks": [
+          "fox",
+          "hid",
+          "grass"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The fox hid.",
+        "blanks": [
+          "fox",
+          "hid"
+        ]
+      }
+    },
+    {
+      "id": "jet",
+      "text": "jet",
+      "pack": "level_1_e",
+      "sounds": [
+        "j",
+        "e",
+        "t"
+      ],
+      "sentence": {
+        "text": "The jet flies high over the town.",
+        "blanks": [
+          "jet",
+          "high",
+          "town"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The jet is fast.",
+        "blanks": [
+          "jet",
+          "fast"
+        ]
+      }
+    },
+    {
+      "id": "map",
+      "text": "map",
+      "pack": "level_1_e",
+      "sounds": [
+        "m",
+        "a",
+        "p"
+      ],
+      "sentence": {
+        "text": "We use a map to find the park.",
+        "blanks": [
+          "map",
+          "find",
+          "park"
+        ]
+      },
+      "sentenceShort": {
+        "text": "Look at the map.",
+        "blanks": [
+          "look",
+          "map"
+        ]
+      }
+    },
+    {
+      "id": "jam",
+      "text": "jam",
+      "pack": "level_1_e",
+      "sounds": [
+        "j",
+        "a",
+        "m"
+      ],
+      "sentence": {
+        "text": "Mom puts jam on my toast.",
+        "blanks": [
+          "puts",
+          "jam",
+          "toast"
+        ]
+      },
+      "sentenceShort": {
+        "text": "I like jam.",
+        "blanks": [
+          "like",
+          "jam"
+        ]
+      }
+    },
+    {
+      "id": "pen",
+      "text": "pen",
+      "pack": "level_1_e",
+      "sounds": [
+        "p",
+        "e",
+        "n"
+      ],
+      "sentence": {
+        "text": "I draw a cat with my blue pen.",
+        "blanks": [
+          "draw",
+          "blue",
+          "pen"
+        ]
+      },
+      "sentenceShort": {
+        "text": "I have a pen.",
+        "blanks": [
+          "have",
+          "pen"
+        ]
+      }
+    },
+    {
+      "id": "van",
+      "text": "van",
+      "pack": "level_1_e",
+      "sounds": [
+        "v",
+        "a",
+        "n"
+      ],
+      "sentence": {
+        "text": "The van takes us to the beach.",
+        "blanks": [
+          "van",
+          "takes",
+          "beach"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The van is big.",
+        "blanks": [
+          "van",
+          "big"
+        ]
+      }
+    },
+    {
+      "id": "web",
+      "text": "web",
+      "pack": "level_1_e",
+      "sounds": [
+        "w",
+        "e",
+        "b"
+      ],
+      "sentence": {
+        "text": "A little spider spins a shiny web.",
+        "blanks": [
+          "spider",
+          "spins",
+          "web"
+        ]
+      },
+      "sentenceShort": {
+        "text": "I see a web.",
+        "blanks": [
+          "see",
+          "web"
+        ]
+      }
+    },
+    {
+      "id": "nut",
+      "text": "nut",
+      "pack": "level_1_e",
+      "sounds": [
+        "n",
+        "u",
+        "t"
+      ],
+      "sentence": {
+        "text": "The squirrel hides a nut in the tree.",
+        "blanks": [
+          "squirrel",
+          "hides",
+          "nut"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The nut is brown.",
+        "blanks": [
+          "nut",
+          "brown"
+        ]
+      }
+    },
+    {
+      "id": "egg",
+      "text": "egg",
+      "pack": "level_1_e",
+      "sounds": [
+        "e",
+        "g",
+        "="
+      ],
+      "sentence": {
+        "text": "I eat an egg for my breakfast.",
+        "blanks": [
+          "eat",
+          "egg",
+          "breakfast"
+        ]
+      },
+      "sentenceShort": {
+        "text": "I eat an egg.",
+        "blanks": [
+          "eat",
+          "egg"
+        ]
+      }
+    },
+    {
+      "id": "bee",
+      "text": "bee",
+      "pack": "level_1_e",
+      "sounds": [
+        "b",
+        "ee",
+        "="
+      ],
+      "sentence": {
+        "text": "A busy bee makes sweet honey.",
+        "blanks": [
+          "busy",
+          "bee",
+          "honey"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The bee can buzz.",
+        "blanks": [
+          "bee",
+          "buzz"
+        ]
+      }
+    },
+    {
+      "id": "car",
+      "text": "car",
+      "pack": "level_1_e",
+      "sounds": [
+        "k",
+        "ar",
+        "="
+      ],
+      "sentence": {
+        "text": "Dad drives the green car to work.",
+        "blanks": [
+          "drives",
+          "car",
+          "work"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The car is green.",
+        "blanks": [
+          "car",
+          "green"
+        ]
+      }
+    },
+    {
+      "id": "cow",
+      "text": "cow",
+      "pack": "level_1_e",
+      "sounds": [
+        "k",
+        "ow",
+        "="
+      ],
+      "sentence": {
+        "text": "The cow eats grass on the farm.",
+        "blanks": [
+          "cow",
+          "grass",
+          "farm"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The cow says moo.",
+        "blanks": [
+          "cow",
+          "moo"
+        ]
+      }
+    },
+    {
+      "id": "owl",
+      "text": "owl",
+      "pack": "level_1_e",
+      "sounds": [
+        "ow",
+        "=",
+        "l"
+      ],
+      "sentence": {
+        "text": "The owl sits on a branch at night.",
+        "blanks": [
+          "owl",
+          "branch",
+          "night"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The owl can hoot.",
+        "blanks": [
+          "owl",
+          "hoot"
+        ]
+      }
+    },
+    {
+      "id": "bell",
+      "text": "bell",
+      "pack": "level_1_e",
+      "sounds": [
+        "b",
+        "e",
+        "l",
+        "="
+      ],
+      "sentence": {
+        "text": "Ring the bell when you get home.",
+        "blanks": [
+          "ring",
+          "bell",
+          "home"
+        ]
+      },
+      "sentenceShort": {
+        "text": "Ring the bell!",
+        "blanks": [
+          "ring",
+          "bell"
+        ]
+      }
+    },
+    {
+      "id": "boat",
+      "text": "boat",
+      "pack": "level_1_e",
+      "sounds": [
+        "b",
+        "oa",
+        "=",
+        "t"
+      ],
+      "sentence": {
+        "text": "We sail a little boat on the lake.",
+        "blanks": [
+          "sail",
+          "boat",
+          "lake"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The boat can float.",
+        "blanks": [
+          "boat",
+          "float"
+        ]
+      }
+    },
+    {
+      "id": "goat",
+      "text": "goat",
+      "pack": "level_1_e",
+      "sounds": [
+        "g",
+        "oa",
+        "=",
+        "t"
+      ],
+      "sentence": {
+        "text": "The goat climbs up the big rock.",
+        "blanks": [
+          "goat",
+          "climbs",
+          "rock"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The goat can climb.",
+        "blanks": [
+          "goat",
+          "climb"
+        ]
+      }
+    },
+    {
+      "id": "ship",
+      "text": "ship",
+      "pack": "level_1_e",
+      "sounds": [
+        "sh",
+        "=",
+        "i",
+        "p"
+      ],
+      "sentence": {
+        "text": "A big ship sails across the sea.",
+        "blanks": [
+          "ship",
+          "sails",
+          "sea"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The ship sails.",
+        "blanks": [
+          "ship",
+          "sails"
+        ]
+      }
+    },
+    {
+      "id": "sock",
+      "text": "sock",
+      "pack": "level_1_e",
+      "sounds": [
+        "s",
+        "o",
+        "k",
+        "="
+      ],
+      "sentence": {
+        "text": "I found my red sock under the bed.",
+        "blanks": [
+          "found",
+          "sock",
+          "bed"
+        ]
+      },
+      "sentenceShort": {
+        "text": "Where is my sock?",
+        "blanks": [
+          "where",
+          "sock"
+        ]
+      }
+    },
+    {
+      "id": "leaf",
+      "text": "leaf",
+      "pack": "level_1_e",
+      "sounds": [
+        "l",
+        "ee",
+        "=",
+        "f"
+      ],
+      "sentence": {
+        "text": "A yellow leaf falls from the tree.",
+        "blanks": [
+          "yellow",
+          "leaf",
+          "falls"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The leaf falls.",
+        "blanks": [
+          "leaf",
+          "falls"
+        ]
+      }
+    },
+    {
+      "id": "snow",
+      "text": "snow",
+      "pack": "level_1_e",
+      "sounds": [
+        "s",
+        "n",
+        "oa",
+        "="
+      ],
+      "sentence": {
+        "text": "We play in the soft white snow.",
+        "blanks": [
+          "play",
+          "white",
+          "snow"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The snow is cold.",
+        "blanks": [
+          "snow",
+          "cold"
+        ]
+      }
+    },
+    {
+      "id": "bike",
+      "text": "bike",
+      "pack": "level_1_e",
+      "sounds": [
+        "b",
+        "igh",
+        "k",
+        ""
+      ],
+      "sentence": {
+        "text": "I ride my bike to the park.",
+        "blanks": [
+          "ride",
+          "bike",
+          "park"
+        ]
+      },
+      "sentenceShort": {
+        "text": "I ride my bike.",
+        "blanks": [
+          "ride",
+          "bike"
+        ]
+      }
+    },
+    {
+      "id": "crab",
+      "text": "crab",
+      "pack": "level_1_e",
+      "sounds": [
+        "k",
+        "r",
+        "a",
+        "b"
+      ],
+      "sentence": {
+        "text": "A red crab walks on the sand.",
+        "blanks": [
+          "crab",
+          "walks",
+          "sand"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The crab walks.",
+        "blanks": [
+          "crab",
+          "walks"
+        ]
+      }
+    },
+    {
+      "id": "drum",
+      "text": "drum",
+      "pack": "level_1_e",
+      "sounds": [
+        "d",
+        "r",
+        "u",
+        "m"
+      ],
+      "sentence": {
+        "text": "Bear bangs his drum very loud.",
+        "blanks": [
+          "bangs",
+          "drum",
+          "loud"
+        ]
+      },
+      "sentenceShort": {
+        "text": "Bang the drum!",
+        "blanks": [
+          "bang",
+          "drum"
+        ]
+      }
+    },
+    {
+      "id": "gift",
+      "text": "gift",
+      "pack": "level_1_e",
+      "sounds": [
+        "g",
+        "i",
+        "f",
+        "t"
+      ],
+      "sentence": {
+        "text": "I made a gift for my best friend.",
+        "blanks": [
+          "made",
+          "gift",
+          "friend"
+        ]
+      },
+      "sentenceShort": {
+        "text": "This gift is for you.",
+        "blanks": [
+          "gift",
+          "you"
+        ]
+      }
+    },
+    {
+      "id": "hand",
+      "text": "hand",
+      "pack": "level_1_e",
+      "sounds": [
+        "h",
+        "a",
+        "n",
+        "d"
+      ],
+      "sentence": {
+        "text": "Wave your hand to say hello.",
+        "blanks": [
+          "wave",
+          "hand",
+          "hello"
+        ]
+      },
+      "sentenceShort": {
+        "text": "Wave your hand!",
+        "blanks": [
+          "wave",
+          "hand"
+        ]
+      }
+    },
+    {
+      "id": "lamp",
+      "text": "lamp",
+      "pack": "level_1_e",
+      "sounds": [
+        "l",
+        "a",
+        "m",
+        "p"
+      ],
+      "sentence": {
+        "text": "Turn on the lamp so I can read.",
+        "blanks": [
+          "turn",
+          "lamp",
+          "read"
+        ]
+      },
+      "sentenceShort": {
+        "text": "The lamp is on.",
+        "blanks": [
+          "lamp",
+          "on"
+        ]
+      }
+    },
+    {
+      "id": "nest",
+      "text": "nest",
+      "pack": "level_1_e",
+      "sounds": [
+        "n",
+        "e",
+        "s",
+        "t"
+      ],
+      "sentence": {
+        "text": "Three baby birds sleep in the nest.",
+        "blanks": [
+          "three",
+          "birds",
+          "nest"
+        ]
+      },
+      "sentenceShort": {
+        "text": "Birds sit in the nest.",
+        "blanks": [
+          "birds",
+          "nest"
+        ]
+      }
+    },
+    {
+      "id": "tent",
+      "text": "tent",
+      "pack": "level_1_e",
+      "sounds": [
+        "t",
+        "e",
+        "n",
+        "t"
+      ],
+      "sentence": {
+        "text": "We sleep in a tent in the woods.",
+        "blanks": [
+          "sleep",
+          "tent",
+          "woods"
+        ]
+      },
+      "sentenceShort": {
+        "text": "We have a tent.",
+        "blanks": [
+          "have",
+          "tent"
+        ]
+      }
+    },
+    {
+      "id": "apple",
+      "text": "apple",
+      "pack": "level_2_d",
+      "sounds": [
+        "a",
+        "p",
+        "=",
+        "l",
+        ""
+      ],
+      "sentence": {
+        "text": "I pick a red apple from the tree.",
+        "blanks": [
+          "pick",
+          "red",
+          "apple"
+        ]
+      },
+      "sentenceLong": {
+        "text": "I pick a shiny red apple from the tree and bite it.",
+        "blanks": [
+          "pick",
+          "apple",
+          "bite"
+        ]
+      }
+    },
+    {
+      "id": "bread",
+      "text": "bread",
+      "pack": "level_2_d",
+      "sounds": [
+        "b",
+        "r",
+        "e",
+        "=",
+        "d"
+      ],
+      "sentence": {
+        "text": "We share warm bread at lunch.",
+        "blanks": [
+          "share",
+          "bread",
+          "lunch"
+        ]
+      },
+      "sentenceLong": {
+        "text": "We share a loaf of warm bread with butter at lunch time.",
+        "blanks": [
+          "share",
+          "bread",
+          "butter"
+        ]
+      }
+    },
+    {
+      "id": "clock",
+      "text": "clock",
+      "pack": "level_2_d",
+      "sounds": [
+        "k",
+        "l",
+        "o",
+        "k",
+        "="
+      ],
+      "sentence": {
+        "text": "The clock on the wall says it is time.",
+        "blanks": [
+          "clock",
+          "wall",
+          "time"
+        ]
+      },
+      "sentenceLong": {
+        "text": "The clock on the wall says it is time to go home.",
+        "blanks": [
+          "clock",
+          "wall",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "cloud",
+      "text": "cloud",
+      "pack": "level_2_d",
+      "sounds": [
+        "k",
+        "l",
+        "ow",
+        "=",
+        "d"
+      ],
+      "sentence": {
+        "text": "A fluffy cloud floats in the sky.",
+        "blanks": [
+          "fluffy",
+          "cloud",
+          "sky"
+        ]
+      },
+      "sentenceLong": {
+        "text": "A white fluffy cloud floats slowly across the bright blue sky.",
+        "blanks": [
+          "fluffy",
+          "cloud",
+          "across"
+        ]
+      }
+    },
+    {
+      "id": "house",
+      "text": "house",
+      "pack": "level_2_d",
+      "sounds": [
+        "h",
+        "ow",
+        "=",
+        "s",
+        ""
+      ],
+      "sentence": {
+        "text": "Our house has a red door.",
+        "blanks": [
+          "our",
+          "house",
+          "door"
+        ]
+      },
+      "sentenceLong": {
+        "text": "Our little house has a red door and a garden in front.",
+        "blanks": [
+          "house",
+          "door",
+          "front"
+        ]
+      }
+    },
+    {
+      "id": "mouse",
+      "text": "mouse",
+      "pack": "level_2_d",
+      "sounds": [
+        "m",
+        "ow",
+        "=",
+        "s",
+        ""
+      ],
+      "sentence": {
+        "text": "A small mouse eats a bit of cheese.",
+        "blanks": [
+          "small",
+          "mouse",
+          "cheese"
+        ]
+      },
+      "sentenceLong": {
+        "text": "A small gray mouse sneaks out to eat some yellow cheese.",
+        "blanks": [
+          "mouse",
+          "sneaks",
+          "cheese"
+        ]
+      }
+    },
+    {
+      "id": "plant",
+      "text": "plant",
+      "pack": "level_2_d",
+      "sounds": [
+        "p",
+        "l",
+        "a",
+        "n",
+        "t"
+      ],
+      "sentence": {
+        "text": "I give my plant some water.",
+        "blanks": [
+          "give",
+          "plant",
+          "water"
+        ]
+      },
+      "sentenceLong": {
+        "text": "Every morning I give my plant some water so it can grow.",
+        "blanks": [
+          "give",
+          "plant",
+          "grow"
+        ]
+      }
+    },
+    {
+      "id": "sheep",
+      "text": "sheep",
+      "pack": "level_2_d",
+      "sounds": [
+        "sh",
+        "=",
+        "ee",
+        "=",
+        "p"
+      ],
+      "sentence": {
+        "text": "The sheep has soft white wool.",
+        "blanks": [
+          "sheep",
+          "soft",
+          "wool"
+        ]
+      },
+      "sentenceLong": {
+        "text": "The fluffy sheep has soft white wool that keeps it warm.",
+        "blanks": [
+          "sheep",
+          "wool",
+          "warm"
+        ]
+      }
+    },
+    {
+      "id": "snake",
+      "text": "snake",
+      "pack": "level_2_d",
+      "sounds": [
+        "s",
+        "n",
+        "ay",
+        "k",
+        ""
+      ],
+      "sentence": {
+        "text": "The long snake hides in the grass.",
+        "blanks": [
+          "long",
+          "snake",
+          "grass"
+        ]
+      },
+      "sentenceLong": {
+        "text": "The long green snake slides quietly through the tall grass to hide.",
+        "blanks": [
+          "snake",
+          "slides",
+          "grass"
+        ]
+      }
+    },
+    {
+      "id": "train",
+      "text": "train",
+      "pack": "level_2_d",
+      "sounds": [
+        "t",
+        "r",
+        "ay",
+        "=",
+        "n"
+      ],
+      "sentence": {
+        "text": "The train goes fast down the track.",
+        "blanks": [
+          "train",
+          "fast",
+          "track"
+        ]
+      },
+      "sentenceLong": {
+        "text": "The long red train goes down the track and blows its whistle.",
+        "blanks": [
+          "train",
+          "track",
+          "whistle"
+        ]
+      }
+    },
+    {
+      "id": "truck",
+      "text": "truck",
+      "pack": "level_2_d",
+      "sounds": [
+        "t",
+        "r",
+        "u",
+        "k",
+        "="
+      ],
+      "sentence": {
+        "text": "The big truck carries heavy rocks.",
+        "blanks": [
+          "truck",
+          "carries",
+          "rocks"
+        ]
+      },
+      "sentenceLong": {
+        "text": "The yellow truck carries rocks up the hill to build a road.",
+        "blanks": [
+          "truck",
+          "rocks",
+          "road"
+        ]
+      }
+    },
+    {
+      "id": "tiger",
+      "text": "tiger",
+      "pack": "level_2_d",
+      "sounds": [
+        "t",
+        "igh",
+        "g",
+        "er",
+        "="
+      ],
+      "sentence": {
+        "text": "The tiger has orange and black stripes.",
+        "blanks": [
+          "tiger",
+          "orange",
+          "stripes"
+        ]
+      },
+      "sentenceLong": {
+        "text": "The tiger has bright orange fur with black stripes on its back.",
+        "blanks": [
+          "tiger",
+          "fur",
+          "stripes"
+        ]
+      }
+    },
+    {
+      "id": "zebra",
+      "text": "zebra",
+      "pack": "level_2_d",
+      "sounds": [
+        "z",
+        "ee",
+        "b",
+        "r",
+        "uh"
+      ],
+      "sentence": {
+        "text": "A zebra runs across the field.",
+        "blanks": [
+          "zebra",
+          "runs",
+          "field"
+        ]
+      },
+      "sentenceLong": {
+        "text": "A zebra with black and white stripes runs across the wide field.",
+        "blanks": [
+          "zebra",
+          "stripes",
+          "field"
+        ]
+      }
+    },
+    {
+      "id": "rabbit",
+      "text": "rabbit",
+      "pack": "level_2_d",
+      "sounds": [
+        "r",
+        "a",
+        "b",
+        "=",
+        "i",
+        "t"
+      ],
+      "sentence": {
+        "text": "The rabbit hops into the garden.",
+        "blanks": [
+          "rabbit",
+          "hops",
+          "garden"
+        ]
+      },
+      "sentenceLong": {
+        "text": "The white rabbit hops into the garden to nibble a crunchy carrot.",
+        "blanks": [
+          "rabbit",
+          "hops",
+          "carrot"
+        ]
+      }
+    },
+    {
+      "id": "monkey",
+      "text": "monkey",
+      "pack": "level_2_d",
+      "sounds": [
+        "m",
+        "u",
+        "n",
+        "k",
+        "ee",
+        "="
+      ],
+      "sentence": {
+        "text": "The monkey swings from a long vine.",
+        "blanks": [
+          "monkey",
+          "swings",
+          "vine"
+        ]
+      },
+      "sentenceLong": {
+        "text": "The cheeky monkey swings from a long vine and grabs a banana.",
+        "blanks": [
+          "monkey",
+          "vine",
+          "banana"
+        ]
+      }
+    },
+    {
+      "id": "rocket",
+      "text": "rocket",
+      "pack": "level_2_d",
+      "sounds": [
+        "r",
+        "o",
+        "k",
+        "=",
+        "i",
+        "t"
+      ],
+      "sentence": {
+        "text": "The rocket blasts up to the moon.",
+        "blanks": [
+          "rocket",
+          "blasts",
+          "moon"
+        ]
+      },
+      "sentenceLong": {
+        "text": "The shiny rocket blasts off into space and flies to the moon.",
+        "blanks": [
+          "rocket",
+          "space",
+          "moon"
+        ]
+      }
+    },
+    {
+      "id": "flower",
+      "text": "flower",
+      "pack": "level_2_d",
+      "sounds": [
+        "f",
+        "l",
+        "ow",
+        "=",
+        "er",
+        "="
+      ],
+      "sentence": {
+        "text": "A pretty flower grows in the sun.",
+        "blanks": [
+          "pretty",
+          "flower",
+          "grows"
+        ]
+      },
+      "sentenceLong": {
+        "text": "A pink flower grows in the sun and a bee visits it.",
+        "blanks": [
+          "flower",
+          "grows",
+          "bee"
+        ]
+      }
+    },
+    {
+      "id": "turtle",
+      "text": "turtle",
+      "pack": "level_2_d",
+      "sounds": [
+        "t",
+        "er",
+        "=",
+        "t",
+        "l",
+        ""
+      ],
+      "sentence": {
+        "text": "The turtle walks very slowly.",
+        "blanks": [
+          "turtle",
+          "walks",
+          "slowly"
+        ]
+      },
+      "sentenceLong": {
+        "text": "The old turtle walks very slowly back to the pond to swim.",
+        "blanks": [
+          "turtle",
+          "slowly",
+          "pond"
+        ]
+      }
+    },
+    {
+      "id": "carrot",
+      "text": "carrot",
+      "pack": "level_2_d",
+      "sounds": [
+        "k",
+        "a",
+        "r",
+        "=",
+        "uh",
+        "t"
+      ],
+      "sentence": {
+        "text": "I pull a carrot out of the ground.",
+        "blanks": [
+          "pull",
+          "carrot",
+          "ground"
+        ]
+      },
+      "sentenceLong": {
+        "text": "I pull a long orange carrot out of the ground.",
+        "blanks": [
+          "pull",
+          "carrot",
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": "rainbow",
+      "text": "rainbow",
+      "pack": "level_2_d",
+      "sounds": [
+        "r",
+        "ay",
+        "=",
+        "n",
+        "b",
+        "oa",
+        "="
+      ],
+      "sentence": {
+        "text": "We see a rainbow after the rain.",
+        "blanks": [
+          "see",
+          "rainbow",
+          "rain"
+        ]
+      },
+      "sentenceLong": {
+        "text": "We see a bright rainbow in the sky after the rain stops.",
+        "blanks": [
+          "rainbow",
+          "sky",
+          "stops"
+        ]
+      }
+    },
+    {
+      "id": "picnic",
+      "text": "picnic",
+      "pack": "level_2_d",
+      "sounds": [
+        "p",
+        "i",
+        "k",
+        "n",
+        "i",
+        "k"
+      ],
+      "sentence": {
+        "text": "We have a picnic on the grass.",
+        "blanks": [
+          "have",
+          "picnic",
+          "grass"
+        ]
+      },
+      "sentenceLong": {
+        "text": "We have a picnic on the grass with sandwiches and cold lemonade.",
+        "blanks": [
+          "picnic",
+          "grass",
+          "sandwiches"
+        ]
+      }
+    },
+    {
+      "id": "birthday",
+      "text": "birthday",
+      "pack": "level_2_d",
+      "sounds": [
+        "b",
+        "er",
+        "=",
+        "th",
+        "=",
+        "d",
+        "ay",
+        "="
+      ],
+      "sentence": {
+        "text": "Today is my birthday party!",
+        "blanks": [
+          "today",
+          "birthday",
+          "party"
+        ]
+      },
+      "sentenceLong": {
+        "text": "Today is my birthday and all my friends come to my party.",
+        "blanks": [
+          "birthday",
+          "friends",
+          "party"
+        ]
+      }
+    },
+    {
+      "id": "banana",
+      "text": "banana",
+      "pack": "level_2_d",
+      "sounds": [
+        "b",
+        "uh",
+        "n",
+        "ah",
+        "n",
+        "uh"
+      ],
+      "sentence": {
+        "text": "The monkey eats a yellow banana.",
+        "blanks": [
+          "monkey",
+          "yellow",
+          "banana"
+        ]
+      },
+      "sentenceLong": {
+        "text": "The hungry monkey peels a yellow banana and eats it all up.",
+        "blanks": [
+          "monkey",
+          "peels",
+          "banana"
+        ]
+      }
+    },
+    {
+      "id": "window",
+      "text": "window",
+      "pack": "level_2_d",
+      "sounds": [
+        "w",
+        "i",
+        "n",
+        "d",
+        "oa",
+        "="
+      ],
+      "sentence": {
+        "text": "I look out of the window at the rain.",
+        "blanks": [
+          "look",
+          "window",
+          "rain"
+        ]
+      },
+      "sentenceLong": {
+        "text": "I look out of the window and watch the rain fall.",
+        "blanks": [
+          "window",
+          "watch",
+          "rain"
+        ]
+      }
+    },
+    {
+      "id": "giraffe",
+      "text": "giraffe",
+      "pack": "level_2_d",
+      "sounds": [
+        "j",
+        "uh",
+        "r",
+        "a",
+        "f",
+        "=",
+        ""
+      ],
+      "sentence": {
+        "text": "The giraffe has a very long neck.",
+        "blanks": [
+          "giraffe",
+          "long",
+          "neck"
+        ]
+      },
+      "sentenceLong": {
+        "text": "The tall giraffe has a long neck to eat leaves from trees.",
+        "blanks": [
+          "giraffe",
+          "neck",
+          "leaves"
+        ]
+      }
+    }
+  ]
+}

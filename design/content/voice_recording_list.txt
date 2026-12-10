@@ -1,0 +1,219 @@
+Word clips to record (words/<name>.mp3):
+again
+always
+animal
+around
+babies
+baby
+back
+bakes
+ball
+beans
+bear
+because
+bed
+better
+big
+bike
+bird
+blue
+book
+box
+bread
+bright
+brown
+brush
+build
+bus
+cake
+came
+can
+cat
+cave
+chair
+clown
+come
+cup
+dark
+dinner
+dog
+door
+down
+driver
+duck
+eat
+eggs
+every
+faces
+family
+father
+feel
+fish
+fixes
+flower
+friend
+frog
+full
+funny
+game
+garden
+gave
+go
+good
+green
+grow
+grows
+happy
+hat
+hen
+hides
+hunt
+jump
+kite
+kitten
+laugh
+leaves
+light
+like
+little
+long
+look
+milk
+moon
+morning
+mother
+mud
+name
+nap
+naps
+neck
+need
+nest
+night
+off
+one
+open
+out
+over
+park
+pencil
+people
+picked
+pig
+pink
+play
+pond
+puppy
+quiet
+rain
+read
+reads
+red
+rolled
+round
+run
+runs
+school
+see
+she
+six
+sky
+sleep
+small
+snows
+soft
+song
+spins
+splash
+star
+stay
+stops
+story
+sun
+swims
+table
+teeth
+thank
+together
+tower
+train
+tree
+under
+up
+wait
+walk
+warm
+water
+wave
+we
+wet
+what
+wheel
+wind
+winter
+write
+yard
+yellow
+you
+
+Sentence clips to record (sentences/<word>.mp3):
+ball: The dog can kick the red ball far!
+cake: We will eat the big cake now.
+dog: My dog likes to run and play.
+eat: I like to eat a green apple.
+fish: The little fish can swim fast.
+sun: The sun is up in the sky.
+jump: Can you jump over the box?
+kite: Look at my kite go up!
+moon: The moon is out at night.
+big: A big bear sat on my bed.
+red: She has a red hat on.
+run: We run to the park and back.
+play: Come and play a game with me.
+look: Please look at the funny cat.
+cat: The cat naps on a soft rug.
+hat: His hat blew off in the wind.
+bed: I go to bed when it is dark.
+box: What is in the blue box?
+cup: My cup is full of cold milk.
+bus: The yellow bus stops for us.
+pig: A pink pig rolls in the mud.
+hen: The hen sat on six eggs.
+tree: A bird made a nest in the tree.
+book: Dad reads a good book to me.
+milk: The kitten drinks warm milk.
+frog: A green frog hops into the pond.
+duck: The duck swims with her babies.
+star: I see one bright star tonight.
+rain: We splash when the rain comes down.
+bird: That small bird can sing a song.
+happy: I am happy because you came.
+friend: My friend gave me a blue hat.
+because: We stay inside because it is wet.
+little: A little mouse hides under the chair.
+water: Plants need water and sun to grow.
+green: The green leaves turn brown in fall.
+yellow: She picked a yellow flower for Mom.
+funny: The funny clown made us all laugh.
+under: The ball rolled under the big table.
+again: Please read that story to me again.
+school: We walk to school every morning.
+mother: My mother bakes bread on Sunday.
+father: My father fixes the old bike.
+always: I always brush my teeth at night.
+animal: Which animal has a very long neck?
+garden: Grandma grows beans in her garden.
+open: Please open the door for the puppy.
+sleep: Bears sleep in a cave all winter.
+laugh: We laugh when the baby makes faces.
+round: The wheel is round and it spins.
+people: Many people wait for the train.
+family: My family eats dinner at six.
+every: It snows here every single winter.
+around: The dog runs around the yard.
+better: I feel better after a long nap.
+light: Turn on the light so we can see.
+night: Owls hunt at night when it is quiet.
+thank: We thank the driver and wave goodbye.
+together: We build a tall tower together.
+write: I write my name with a pencil.
